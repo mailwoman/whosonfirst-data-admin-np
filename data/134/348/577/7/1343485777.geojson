@@ -29,6 +29,12 @@
     "lbl:bbox":"81.35677,29.05148,81.39677,29.09148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091322657479: \"9bdfcb30-51c8-4675-96a7-3404e66a9ae7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7952261
+        "gn:id":7952261,
+        "ovtr:id":"9bdfcb30-51c8-4675-96a7-3404e66a9ae7"
     },
     "wof:country":"NP",
     "wof:geomhash":"58d5a329de10f84385377ab60724d11a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343485777,
-    "wof:lastmodified":1566664864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chalsagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

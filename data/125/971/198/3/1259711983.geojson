@@ -29,6 +29,12 @@
     "lbl:bbox":"80.91186,29.46485,80.95186,29.50485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011957735711: \"4cf8dbf8-d1af-4982-82e0-2a9833257738\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7997074
+        "gn:id":7997074,
+        "ovtr:id":"4cf8dbf8-d1af-4982-82e0-2a9833257738"
     },
     "wof:country":"NP",
     "wof:geomhash":"f3efe5cef0ba4c788385ae6a37622019",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259711983,
-    "wof:lastmodified":1566670944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamkhet",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

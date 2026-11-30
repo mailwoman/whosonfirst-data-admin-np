@@ -29,6 +29,12 @@
     "lbl:bbox":"87.59744,27.44141,87.63744,27.48141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698779774734: \"07c23ea3-8c3e-4747-a86c-851387248350\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005616
+        "gn:id":8005616,
+        "ovtr:id":"07c23ea3-8c3e-4747-a86c-851387248350"
     },
     "wof:country":"NP",
     "wof:geomhash":"87e9f850e3912fee5590353a231da5ed",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260222177,
-    "wof:lastmodified":1566668751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lapsibot",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.34345,27.49414,85.38345,27.53414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626352184770: \"da700764-8d4d-46d2-98c7-ffc7f06e4488\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965432
+        "gn:id":7965432,
+        "ovtr:id":"da700764-8d4d-46d2-98c7-ffc7f06e4488"
     },
     "wof:country":"NP",
     "wof:geomhash":"dfb55d7483db40a1493598983636aace",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209362903,
-    "wof:lastmodified":1566667414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebaldanda",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

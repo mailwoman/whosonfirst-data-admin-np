@@ -29,6 +29,12 @@
     "lbl:bbox":"87.72492,27.29787,87.76492,27.33787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158658714699: \"6a5852d6-2ccc-4647-b2fa-92772bb2f4a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005726
+        "gn:id":8005726,
+        "ovtr:id":"6a5852d6-2ccc-4647-b2fa-92772bb2f4a4"
     },
     "wof:country":"NP",
     "wof:geomhash":"f6c6a7b5a7e2eb3e0931e04aa641bc89",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226384447,
-    "wof:lastmodified":1566671998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yamasimha",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

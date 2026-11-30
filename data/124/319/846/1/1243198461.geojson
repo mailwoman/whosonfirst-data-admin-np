@@ -29,6 +29,12 @@
     "lbl:bbox":"80.9088,29.24849,80.9488,29.28849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8228370207809: \"ec3614ab-b8a1-4bbe-8dec-5567023d324c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946355
+        "gn:id":7946355,
+        "ovtr:id":"ec3614ab-b8a1-4bbe-8dec-5567023d324c"
     },
     "wof:country":"NP",
     "wof:geomhash":"84c808b89b7a49d02432867618fde444",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243198461,
-    "wof:lastmodified":1566670737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kholi",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

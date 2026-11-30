@@ -29,6 +29,12 @@
     "lbl:bbox":"84.90225,27.87008,84.94225,27.91008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448586982229: \"30d3d930-acc5-47a4-acb5-896d029d3e45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7942493
+        "gn:id":7942493,
+        "ovtr:id":"30d3d930-acc5-47a4-acb5-896d029d3e45"
     },
     "wof:country":"NP",
     "wof:geomhash":"9853c65b23846572d48215161f5be4b0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327282387,
-    "wof:lastmodified":1566664352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhandkharka",
     "wof:parent_id":1092050661,
     "wof:placetype":"locality",

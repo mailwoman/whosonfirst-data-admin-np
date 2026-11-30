@@ -29,6 +29,12 @@
     "lbl:bbox":"82.11569,29.24195,82.15569,29.28195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305803471797: \"ef9d46dc-879c-40fa-b8ed-2e8dc6530887\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7956121
+        "gn:id":7956121,
+        "ovtr:id":"ef9d46dc-879c-40fa-b8ed-2e8dc6530887"
     },
     "wof:country":"NP",
     "wof:geomhash":"8c68649d33fd05e6d402dde5bc442baf",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309736407,
-    "wof:lastmodified":1566669944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shri Dhuska",
     "wof:parent_id":1092050797,
     "wof:placetype":"locality",

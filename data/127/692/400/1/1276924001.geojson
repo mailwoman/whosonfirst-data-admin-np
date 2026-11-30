@@ -29,6 +29,12 @@
     "lbl:bbox":"84.13945,28.18174,84.17945,28.22174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970856862064: \"72af40d9-2e06-454d-9bc8-daf32ba0813d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960614
+        "gn:id":7960614,
+        "ovtr:id":"72af40d9-2e06-454d-9bc8-daf32ba0813d"
     },
     "wof:country":"NP",
     "wof:geomhash":"b075d73295cc0a7798f726613af58157",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276924001,
-    "wof:lastmodified":1566666885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ojhagaun",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

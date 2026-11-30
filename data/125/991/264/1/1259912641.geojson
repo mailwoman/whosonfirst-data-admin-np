@@ -29,6 +29,12 @@
     "lbl:bbox":"81.29799,29.09833,81.33799,29.13833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485418188030: \"b34883e5-c502-4338-b73e-e58fdad0cc2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960323
+        "gn:id":7960323,
+        "ovtr:id":"b34883e5-c502-4338-b73e-e58fdad0cc2a"
     },
     "wof:country":"NP",
     "wof:geomhash":"4ee771e24f656ee1f1c7b121cce7f3ea",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259912641,
-    "wof:lastmodified":1566670794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thatikhand",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

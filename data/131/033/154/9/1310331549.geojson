@@ -29,6 +29,12 @@
     "lbl:bbox":"80.90295,29.16181,80.94295,29.20181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819408094639: \"7c6c884e-1956-4209-bdcf-bf751bfe1f78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946007
+        "gn:id":7946007,
+        "ovtr:id":"7c6c884e-1956-4209-bdcf-bf751bfe1f78"
     },
     "wof:country":"NP",
     "wof:geomhash":"d1246f94a6b4365f6575423bc7983230",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310331549,
-    "wof:lastmodified":1566669479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhatigaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

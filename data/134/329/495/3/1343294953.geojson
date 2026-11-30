@@ -29,6 +29,12 @@
     "lbl:bbox":"80.33477,29.07614,80.37477,29.11614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310666198980: \"5bc7d8dc-7934-4bd5-88f3-0844253e0cde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7936087
+        "gn:id":7936087,
+        "ovtr:id":"5bc7d8dc-7934-4bd5-88f3-0844253e0cde"
     },
     "wof:country":"NP",
     "wof:geomhash":"54f4f79b956a76e7b62783ad53b69cd1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343294953,
-    "wof:lastmodified":1566665397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beldangi",
     "wof:parent_id":1092048697,
     "wof:placetype":"locality",

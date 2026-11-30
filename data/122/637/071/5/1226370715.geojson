@@ -29,6 +29,12 @@
     "lbl:bbox":"81.08866,28.38179,81.12866,28.42179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520414450270: \"0694f0cd-d531-4d82-b282-cf8f9673f937\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009402
+        "gn:id":8009402,
+        "ovtr:id":"0694f0cd-d531-4d82-b282-cf8f9673f937"
     },
     "wof:country":"NP",
     "wof:geomhash":"60e84c5a67146543f855dad59df8f04d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226370715,
-    "wof:lastmodified":1566671896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhotki Bhimmapur",
     "wof:parent_id":1092048097,
     "wof:placetype":"locality",

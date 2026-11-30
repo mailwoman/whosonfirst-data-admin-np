@@ -29,6 +29,12 @@
     "lbl:bbox":"85.74637,27.72505,85.78637,27.76505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114851991484: \"ef534ead-39e6-4049-9b2e-0eec9ba94ffe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7994880
+        "gn:id":7994880,
+        "ovtr:id":"ef534ead-39e6-4049-9b2e-0eec9ba94ffe"
     },
     "wof:country":"NP",
     "wof:geomhash":"98297969a46c7a59fe7e159c96728aa5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193085487,
-    "wof:lastmodified":1566668274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godargaun",
     "wof:parent_id":1092049755,
     "wof:placetype":"locality",

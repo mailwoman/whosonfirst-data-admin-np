@@ -29,6 +29,12 @@
     "lbl:bbox":"87.31904,27.42152,87.35904,27.46152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705932942424: \"711111a1-1bc5-4640-bb84-1e9603eefff4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989856
+        "gn:id":7989856,
+        "ovtr:id":"711111a1-1bc5-4640-bb84-1e9603eefff4"
     },
     "wof:country":"NP",
     "wof:geomhash":"d13f689ee0e23a6f2f7943a7a2df4871",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360027337,
-    "wof:lastmodified":1566669744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khewaring",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

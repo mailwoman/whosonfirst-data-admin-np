@@ -29,6 +29,12 @@
     "lbl:bbox":"87.67692,27.34793,87.71692,27.38793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370283535011: \"bc61437b-889b-4e3d-b003-76cde96289fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005107
+        "gn:id":8005107,
+        "ovtr:id":"bc61437b-889b-4e3d-b003-76cde96289fa"
     },
     "wof:country":"NP",
     "wof:geomhash":"bc89a933d9b599f9ebd259a7d21e182a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343899939,
-    "wof:lastmodified":1566665429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Siddhidanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

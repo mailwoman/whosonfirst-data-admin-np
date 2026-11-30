@@ -29,6 +29,12 @@
     "lbl:bbox":"86.62059,27.87085,86.66059,27.91085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928111549894: \"505ab190-e62c-4116-8b9d-e0a785843eae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7997068
+        "gn:id":7997068,
+        "ovtr:id":"505ab190-e62c-4116-8b9d-e0a785843eae"
     },
     "wof:country":"NP",
     "wof:geomhash":"8b9e098d78a967303bb080dfa1d4f3ac",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327371559,
-    "wof:lastmodified":1566663390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marlung",
     "wof:parent_id":1092049841,
     "wof:placetype":"locality",

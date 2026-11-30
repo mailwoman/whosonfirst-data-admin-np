@@ -29,6 +29,12 @@
     "lbl:bbox":"82.6155,27.82095,82.6555,27.86095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896066979846: \"e4704223-3297-494f-b982-3950874d1adf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7939738
+        "gn:id":7939738,
+        "ovtr:id":"e4704223-3297-494f-b982-3950874d1adf"
     },
     "wof:country":"NP",
     "wof:geomhash":"d6e9b415a318739fd88406409254d4ba",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242706089,
-    "wof:lastmodified":1566670477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patthar Gadhwa",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

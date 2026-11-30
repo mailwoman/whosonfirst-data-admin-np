@@ -29,6 +29,12 @@
     "lbl:bbox":"84.07816,28.2404,84.11816,28.2804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388353886877: \"cae26603-be5b-4569-ae92-ca04c4bfd699\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7961800
+        "gn:id":7961800,
+        "ovtr:id":"cae26603-be5b-4569-ae92-ca04c4bfd699"
     },
     "wof:country":"NP",
     "wof:geomhash":"4aaedc31800b0ae3c951f7973c76eb55",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209763465,
-    "wof:lastmodified":1566667697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanjakot",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

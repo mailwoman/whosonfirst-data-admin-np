@@ -29,6 +29,12 @@
     "lbl:bbox":"84.31445,27.92127,84.35445,27.96127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037883644254: \"1adc0baa-0c5a-432e-b53b-05fdece0e75d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8004263
+        "gn:id":8004263,
+        "ovtr:id":"1adc0baa-0c5a-432e-b53b-05fdece0e75d"
     },
     "wof:country":"NP",
     "wof:geomhash":"1b4fc22976dd6db4c950f9a8eac36fb3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259621161,
-    "wof:lastmodified":1566670808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bel Bhanjyang",
     "wof:parent_id":1092050053,
     "wof:placetype":"locality",

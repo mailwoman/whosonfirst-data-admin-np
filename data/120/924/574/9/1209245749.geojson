@@ -29,6 +29,12 @@
     "lbl:bbox":"80.32435,29.31819,80.36435,29.35819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053099773984: \"6e6b41eb-ee96-4a60-8ce1-1b5755c56075\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7980986
+        "gn:id":7980986,
+        "ovtr:id":"6e6b41eb-ee96-4a60-8ce1-1b5755c56075"
     },
     "wof:country":"NP",
     "wof:geomhash":"82ea714a607eb09fccaafb1452d986e4",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209245749,
-    "wof:lastmodified":1566667634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tandkharka",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

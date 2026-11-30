@@ -29,6 +29,12 @@
     "lbl:bbox":"80.56351,29.80113,80.60351,29.84113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643786375248: \"eca35a26-0cf4-4a33-a6bf-4da83d750e5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940569
+        "gn:id":7940569,
+        "ovtr:id":"eca35a26-0cf4-4a33-a6bf-4da83d750e5f"
     },
     "wof:country":"NP",
     "wof:geomhash":"4876681a3c0b24e0baf36e043cf8c3cc",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1293318643,
-    "wof:lastmodified":1566665544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katai",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

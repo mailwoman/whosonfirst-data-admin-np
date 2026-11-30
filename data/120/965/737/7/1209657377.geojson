@@ -29,6 +29,12 @@
     "lbl:bbox":"85.67321,27.29167,85.71321,27.33167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326496551512: \"7d078de0-42a7-41be-b40c-dcfb2900b76e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993329
+        "gn:id":7993329,
+        "ovtr:id":"7d078de0-42a7-41be-b40c-dcfb2900b76e"
     },
     "wof:country":"NP",
     "wof:geomhash":"3a1d75260b66ac82407f3b569fea9c88",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209657377,
-    "wof:lastmodified":1566667444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalangadanda",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

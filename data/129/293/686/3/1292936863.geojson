@@ -29,6 +29,12 @@
     "lbl:bbox":"82.22291,28.8025,82.26291,28.8425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926454881895: \"6d7fac54-cd3a-4551-a775-c7f4f261e8cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7953431
+        "gn:id":7953431,
+        "ovtr:id":"6d7fac54-cd3a-4551-a775-c7f4f261e8cf"
     },
     "wof:country":"NP",
     "wof:geomhash":"bd68de193ecae5e34c8aeea6f99ba251",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292936863,
-    "wof:lastmodified":1566665768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thapla",
     "wof:parent_id":1092048763,
     "wof:placetype":"locality",

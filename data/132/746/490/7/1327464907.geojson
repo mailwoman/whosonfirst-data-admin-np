@@ -29,6 +29,12 @@
     "lbl:bbox":"82.41508,27.76627,82.45508,27.80627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718714506986: \"00328bf6-4aa4-4f16-b64a-3c656277dd41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7938192
+        "gn:id":7938192,
+        "ovtr:id":"00328bf6-4aa4-4f16-b64a-3c656277dd41"
     },
     "wof:country":"NP",
     "wof:geomhash":"5739e1ba36b05d0d5e9f00baaa5300c8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327464907,
-    "wof:lastmodified":1566663889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lomararikholagaun",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

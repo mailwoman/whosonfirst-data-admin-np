@@ -29,6 +29,12 @@
     "lbl:bbox":"80.84015,29.78564,80.88015,29.82564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297365651224: \"0a1c4540-45b4-4930-97a0-7826a82998e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940593
+        "gn:id":7940593,
+        "ovtr:id":"0a1c4540-45b4-4930-97a0-7826a82998e1"
     },
     "wof:country":"NP",
     "wof:geomhash":"19398c5778d3c6c3a8a57c338e072c48",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243482653,
-    "wof:lastmodified":1566670297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Markholagaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

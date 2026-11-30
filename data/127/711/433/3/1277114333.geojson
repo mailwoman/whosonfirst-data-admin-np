@@ -29,6 +29,12 @@
     "lbl:bbox":"87.21973,26.54579,87.25973,26.58579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965113983866: \"6a690512-ea01-4fba-9ad6-c4718d46611a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7998428
+        "gn:id":7998428,
+        "ovtr:id":"6a690512-ea01-4fba-9ad6-c4718d46611a"
     },
     "wof:country":"NP",
     "wof:geomhash":"641e42a876b3c17e5c5a01585a31d553",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277114333,
-    "wof:lastmodified":1566667397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghopa Chariya",
     "wof:parent_id":1092049923,
     "wof:placetype":"locality",

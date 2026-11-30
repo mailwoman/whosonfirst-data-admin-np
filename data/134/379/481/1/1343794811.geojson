@@ -29,6 +29,12 @@
     "lbl:bbox":"80.42837,29.62621,80.46837,29.66621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347953348233: \"7e990eda-2ec6-47d7-8b49-e5dfd8558982\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940678
+        "gn:id":7940678,
+        "ovtr:id":"7e990eda-2ec6-47d7-8b49-e5dfd8558982"
     },
     "wof:country":"NP",
     "wof:geomhash":"84ef98e798b6b9b7d57af9b880a6b687",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343794811,
-    "wof:lastmodified":1566664820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gadagaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

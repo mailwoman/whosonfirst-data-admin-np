@@ -29,6 +29,12 @@
     "lbl:bbox":"80.89349,28.90043,80.93349,28.94043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450553251491: \"d2386483-4eab-48f4-b69e-04e07f73735e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957021
+        "gn:id":7957021,
+        "ovtr:id":"d2386483-4eab-48f4-b69e-04e07f73735e"
     },
     "wof:country":"NP",
     "wof:geomhash":"75afd2d57fb30bdb64bd6ea7841d00e8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243487041,
-    "wof:lastmodified":1566670290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banspani",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

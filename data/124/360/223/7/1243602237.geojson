@@ -29,6 +29,12 @@
     "lbl:bbox":"88.04591,26.73875,88.08591,26.77875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414259329126: \"8c7c5bb8-318f-45cf-bb9b-e516ba838abf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955281
+        "gn:id":7955281,
+        "ovtr:id":"8c7c5bb8-318f-45cf-bb9b-e516ba838abf"
     },
     "wof:country":"NP",
     "wof:geomhash":"a3cb2c80128b475e607a6674f2e7f6e6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243602237,
-    "wof:lastmodified":1566670460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gairigaun",
     "wof:parent_id":1092050367,
     "wof:placetype":"locality",

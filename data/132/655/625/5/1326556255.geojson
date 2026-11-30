@@ -29,6 +29,12 @@
     "lbl:bbox":"81.05202,29.22228,81.09202,29.26228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525622672698: \"23c6e26a-72ce-4b9c-b4f8-1406eff93f37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946617
+        "gn:id":7946617,
+        "ovtr:id":"23c6e26a-72ce-4b9c-b4f8-1406eff93f37"
     },
     "wof:country":"NP",
     "wof:geomhash":"4a6b50c0dea608cadaa223fb07cc4ceb",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326556255,
-    "wof:lastmodified":1566664144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simalgaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

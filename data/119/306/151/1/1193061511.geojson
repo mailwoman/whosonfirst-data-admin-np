@@ -29,6 +29,12 @@
     "lbl:bbox":"87.8673,27.28764,87.9073,27.32764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763727722931: \"b3097334-576c-46f1-9196-198d8a476659\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8004990
+        "gn:id":8004990,
+        "ovtr:id":"b3097334-576c-46f1-9196-198d8a476659"
     },
     "wof:country":"NP",
     "wof:geomhash":"ad9932be5e9cfdd3c952619c2e326eee",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193061511,
-    "wof:lastmodified":1566668286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kharkagaun",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

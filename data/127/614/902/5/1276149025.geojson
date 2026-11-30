@@ -29,6 +29,12 @@
     "lbl:bbox":"81.19283,28.93629,81.23283,28.97629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166708765752: \"4d15f02a-7e4f-4220-8a57-958526fadb78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7937317
+        "gn:id":7937317,
+        "ovtr:id":"4d15f02a-7e4f-4220-8a57-958526fadb78"
     },
     "wof:country":"NP",
     "wof:geomhash":"f38c0064f1a6536b77368f5b63e9b60c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276149025,
-    "wof:lastmodified":1566666989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhwak dhwake banj",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

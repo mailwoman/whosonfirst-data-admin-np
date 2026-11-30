@@ -29,6 +29,12 @@
     "lbl:bbox":"81.02473,29.01651,81.06473,29.05651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8053605360478: \"dfa79bb1-51fb-4caa-bed4-95ed4bd4a101\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946847
+        "gn:id":7946847,
+        "ovtr:id":"dfa79bb1-51fb-4caa-bed4-95ed4bd4a101"
     },
     "wof:country":"NP",
     "wof:geomhash":"7c70c54a61f9256e257650650c111604",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343984273,
-    "wof:lastmodified":1566664529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bichachalis",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

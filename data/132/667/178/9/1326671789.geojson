@@ -29,6 +29,12 @@
     "lbl:bbox":"87.55019,27.35837,87.59019,27.39837",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452063237618: \"65f090ab-76c0-4904-a70c-4edd3ef322e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005765
+        "gn:id":8005765,
+        "ovtr:id":"65f090ab-76c0-4904-a70c-4edd3ef322e8"
     },
     "wof:country":"NP",
     "wof:geomhash":"0f0fd71b4a17bb3e53f41569ae8cc7e5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326671789,
-    "wof:lastmodified":1566663696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahabung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

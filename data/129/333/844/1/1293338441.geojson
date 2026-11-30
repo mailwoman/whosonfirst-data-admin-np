@@ -29,6 +29,12 @@
     "lbl:bbox":"87.87288,27.35473,87.91288,27.39473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768464879719: \"1468ac4d-5c7a-4062-844f-ce44d755d1d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005203
+        "gn:id":8005203,
+        "ovtr:id":"1468ac4d-5c7a-4062-844f-ce44d755d1d9"
     },
     "wof:country":"NP",
     "wof:geomhash":"424ac6e803a29c234ae866a30fcda912",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293338441,
-    "wof:lastmodified":1566666330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banketar",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

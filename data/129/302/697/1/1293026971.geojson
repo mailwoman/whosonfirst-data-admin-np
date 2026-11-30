@@ -29,6 +29,12 @@
     "lbl:bbox":"81.26047,28.91314,81.30047,28.95314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221039745859: \"8407fb9c-dd3a-498d-9c82-ee26f956da5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7973998
+        "gn:id":7973998,
+        "ovtr:id":"8407fb9c-dd3a-498d-9c82-ee26f956da5a"
     },
     "wof:country":"NP",
     "wof:geomhash":"946f743be1d10cf1404be2dd89fbc917",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293026971,
-    "wof:lastmodified":1566666376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kheripani",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

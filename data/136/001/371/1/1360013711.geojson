@@ -29,6 +29,12 @@
     "lbl:bbox":"80.45581,29.65895,80.49581,29.69895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237635074607: \"61df67ec-a9a9-45ef-8a29-e596879b0cf1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940819
+        "gn:id":7940819,
+        "ovtr:id":"61df67ec-a9a9-45ef-8a29-e596879b0cf1"
     },
     "wof:country":"NP",
     "wof:geomhash":"914dd50f8ecfb88f7379ca99957fb28b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360013711,
-    "wof:lastmodified":1566669638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ritha",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"84.20947,28.14222,84.24947,28.18222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209316085449: \"c446e85d-11a0-4075-b507-4ed432efcb1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7966606,
+        "ovtr:id":"c446e85d-11a0-4075-b507-4ed432efcb1d",
         "wk:page":"Karaputar"
     },
     "wof:country":"NP",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1326677747,
-    "wof:lastmodified":1566663696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karaputar",
     "wof:parent_id":1092050009,
     "wof:placetype":"locality",

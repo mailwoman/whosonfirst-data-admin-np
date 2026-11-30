@@ -29,6 +29,12 @@
     "lbl:bbox":"80.49939,29.59431,80.53939,29.63431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635756875704: \"d67f11a9-b83c-4cf1-91ce-f9baa6bd786e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7970850
+        "gn:id":7970850,
+        "ovtr:id":"d67f11a9-b83c-4cf1-91ce-f9baa6bd786e"
     },
     "wof:country":"NP",
     "wof:geomhash":"c4f321162342c5d0f262e9b3d861014b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343790073,
-    "wof:lastmodified":1566664808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sittad",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

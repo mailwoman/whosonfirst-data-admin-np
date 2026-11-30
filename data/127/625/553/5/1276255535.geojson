@@ -29,6 +29,12 @@
     "lbl:bbox":"81.45428,29.50504,81.49428,29.54504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171394807158: \"b6b42259-9f2f-4d8c-a082-c79e97f0c17e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8001376
+        "gn:id":8001376,
+        "ovtr:id":"b6b42259-9f2f-4d8c-a082-c79e97f0c17e"
     },
     "wof:country":"NP",
     "wof:geomhash":"d9c981e44e6da207041d8682c3b50a15",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276255535,
-    "wof:lastmodified":1566667018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phokhara",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

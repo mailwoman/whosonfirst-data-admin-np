@@ -29,6 +29,12 @@
     "lbl:bbox":"80.55992,29.68944,80.59992,29.72944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276624960165: \"02995ce4-392a-4983-b197-f44a3e67be11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940780
+        "gn:id":7940780,
+        "ovtr:id":"02995ce4-392a-4983-b197-f44a3e67be11"
     },
     "wof:country":"NP",
     "wof:geomhash":"1c97fd1e4a9b717cf632ee02b61fea1f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259611561,
-    "wof:lastmodified":1566671020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mallo Kandapari",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

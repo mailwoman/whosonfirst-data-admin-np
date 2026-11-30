@@ -29,6 +29,12 @@
     "lbl:bbox":"85.94323,26.91441,85.98323,26.95441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595056822037: \"bb64a20e-ec8e-48b9-8e4c-ea70f4d8316f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7943686
+        "gn:id":7943686,
+        "ovtr:id":"bb64a20e-ec8e-48b9-8e4c-ea70f4d8316f"
     },
     "wof:country":"NP",
     "wof:geomhash":"3cc7815932d4841c0c34028e79970b68",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276487333,
-    "wof:lastmodified":1566667171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayantol Kemalipur",
     "wof:parent_id":1092048127,
     "wof:placetype":"locality",

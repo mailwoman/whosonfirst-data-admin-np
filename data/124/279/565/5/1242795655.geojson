@@ -29,6 +29,12 @@
     "lbl:bbox":"85.3595,28.2568,85.3995,28.2968",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036464459234: \"4a07a599-a481-45f4-9dae-1057a5739477\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1282857,
+        "ovtr:id":"4a07a599-a481-45f4-9dae-1057a5739477",
         "wk:page":"Rasua_Garhi"
     },
     "wof:concordances_alt":{
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1242795655,
-    "wof:lastmodified":1706240555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasuwagadhi",
     "wof:parent_id":1092048409,
     "wof:placetype":"locality",

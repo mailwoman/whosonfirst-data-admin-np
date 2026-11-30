@@ -29,6 +29,12 @@
     "lbl:bbox":"82.6002,27.81415,82.6402,27.85415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677197998750: \"8a8beae7-d54b-4351-b3d0-d35dc140cff8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7939756
+        "gn:id":7939756,
+        "ovtr:id":"8a8beae7-d54b-4351-b3d0-d35dc140cff8"
     },
     "wof:country":"NP",
     "wof:geomhash":"68284d91125d2b7ac788ad158834437c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276255335,
-    "wof:lastmodified":1566667004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhagawanpur",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

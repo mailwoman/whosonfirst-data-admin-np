@@ -29,6 +29,12 @@
     "lbl:bbox":"80.58744,29.52075,80.62744,29.56075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195735963135: \"ee189ff0-c5fd-4742-a83d-7460d15d39cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7979386
+        "gn:id":7979386,
+        "ovtr:id":"ee189ff0-c5fd-4742-a83d-7460d15d39cf"
     },
     "wof:country":"NP",
     "wof:geomhash":"359827a19266b418eceaf909865e0973",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277010545,
-    "wof:lastmodified":1566666560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harichan",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

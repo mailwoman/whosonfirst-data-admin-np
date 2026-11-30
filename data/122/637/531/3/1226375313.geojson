@@ -29,6 +29,12 @@
     "lbl:bbox":"81.23923,28.70557,81.27923,28.74557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804988885670: \"1c258edc-5b2e-4e9c-b0e9-68c33a7ff450\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957794
+        "gn:id":7957794,
+        "ovtr:id":"1c258edc-5b2e-4e9c-b0e9-68c33a7ff450"
     },
     "wof:country":"NP",
     "wof:geomhash":"711c99cf000f4411146b9399276680af",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226375313,
-    "wof:lastmodified":1566671903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panikholagaun",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

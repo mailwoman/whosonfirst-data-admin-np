@@ -29,6 +29,12 @@
     "lbl:bbox":"81.4045,29.46947,81.4445,29.50947",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480638275151: \"9b6b847c-004f-426a-a662-45fb6e171845\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002527
+        "gn:id":8002527,
+        "ovtr:id":"9b6b847c-004f-426a-a662-45fb6e171845"
     },
     "wof:country":"NP",
     "wof:geomhash":"7af654c70bb423caefcc4a43beb99e05",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260211823,
-    "wof:lastmodified":1566668909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dauregaun",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

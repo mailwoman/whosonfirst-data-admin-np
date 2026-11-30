@@ -29,6 +29,12 @@
     "lbl:bbox":"80.58604,29.63678,80.62604,29.67678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533931325196: \"e2bc28e1-4edd-4d85-a7af-ccc9ec83c623\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7971608
+        "gn:id":7971608,
+        "ovtr:id":"e2bc28e1-4edd-4d85-a7af-ccc9ec83c623"
     },
     "wof:country":"NP",
     "wof:geomhash":"3e2a1909ade252564fcdf8a85e3939b2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243487145,
-    "wof:lastmodified":1566670287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majakatai",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.3593,27.47113,85.3993,27.51113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108372577270: \"a79e13ca-45a0-4d92-b7a1-79eed573449d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965753
+        "gn:id":7965753,
+        "ovtr:id":"a79e13ca-45a0-4d92-b7a1-79eed573449d"
     },
     "wof:country":"NP",
     "wof:geomhash":"8545aacde605e8ea9aab8688e3a4e433",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327172039,
-    "wof:lastmodified":1566664306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puranogaun",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

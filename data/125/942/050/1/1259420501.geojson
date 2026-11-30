@@ -29,6 +29,12 @@
     "lbl:bbox":"84.39289,28.11038,84.43289,28.15038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8122481979531: \"57f7cbd3-4b04-43d8-890b-eead8a066fa8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967037
+        "gn:id":7967037,
+        "ovtr:id":"57f7cbd3-4b04-43d8-890b-eead8a066fa8"
     },
     "wof:country":"NP",
     "wof:geomhash":"4773c71555519396e16ca6b1c35e9d96",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259420501,
-    "wof:lastmodified":1566671158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sundar Bajar",
     "wof:parent_id":1092050009,
     "wof:placetype":"locality",

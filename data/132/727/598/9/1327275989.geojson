@@ -29,6 +29,12 @@
     "lbl:bbox":"85.43824,27.63607,85.47824,27.67607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917749703739: \"0b5b5e3a-9687-47b6-acc8-faac1f480e3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8010165
+        "gn:id":8010165,
+        "ovtr:id":"0b5b5e3a-9687-47b6-acc8-faac1f480e3c"
     },
     "wof:country":"NP",
     "wof:geomhash":"87c5bad24ba3f91690bf4ff85aa3620a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327275989,
-    "wof:lastmodified":1566664437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shantigaun",
     "wof:parent_id":1092048853,
     "wof:placetype":"locality",

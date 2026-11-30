@@ -29,6 +29,12 @@
     "lbl:bbox":"87.36798,26.9986,87.40798,27.0386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621212082892: \"8caffe4c-f639-4317-ba26-5e682eb5d00e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7943456
+        "gn:id":7943456,
+        "ovtr:id":"8caffe4c-f639-4317-ba26-5e682eb5d00e"
     },
     "wof:country":"NP",
     "wof:geomhash":"8308085d4b86f600e79b997b4dfa99af",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243496171,
-    "wof:lastmodified":1566670326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhandarigaun",
     "wof:parent_id":1092049207,
     "wof:placetype":"locality",

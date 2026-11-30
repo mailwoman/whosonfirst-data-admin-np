@@ -29,6 +29,12 @@
     "lbl:bbox":"81.18732,29.54446,81.22732,29.58446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955987500876: \"5687f269-a93d-44d2-a027-3679543a31c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7988061
+        "gn:id":7988061,
+        "ovtr:id":"5687f269-a93d-44d2-a027-3679543a31c1"
     },
     "wof:country":"NP",
     "wof:geomhash":"e5b9b1cf6264f49c7f1fad81c66c664f",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226175285,
-    "wof:lastmodified":1566671277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dandagaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.71648,28.97411,80.75648,29.01411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131543546085: \"12a6cff8-e331-4f66-9871-8c7991de8dd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957106
+        "gn:id":7957106,
+        "ovtr:id":"12a6cff8-e331-4f66-9871-8c7991de8dd4"
     },
     "wof:country":"NP",
     "wof:geomhash":"22df38d19b3d56757e02a54ab13c11c6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276902817,
-    "wof:lastmodified":1566667199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalikholagaun",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

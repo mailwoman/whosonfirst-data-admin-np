@@ -29,6 +29,12 @@
     "lbl:bbox":"80.22194,29.09152,80.26194,29.13152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455661409177: \"4ae315d7-2b90-4a0a-85f8-a19d35b734ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7935986
+        "gn:id":7935986,
+        "ovtr:id":"4ae315d7-2b90-4a0a-85f8-a19d35b734ea"
     },
     "wof:country":"NP",
     "wof:geomhash":"906eed685c216d373f472dfb90fc1655",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277100917,
-    "wof:lastmodified":1566667345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadanigaun",
     "wof:parent_id":1092048697,
     "wof:placetype":"locality",

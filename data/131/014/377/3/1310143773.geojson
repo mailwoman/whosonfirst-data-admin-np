@@ -29,6 +29,12 @@
     "lbl:bbox":"85.26549,27.55481,85.30549,27.59481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275499231848: \"130ea281-797a-482d-afcb-827fc4d3b558\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965497
+        "gn:id":7965497,
+        "ovtr:id":"130ea281-797a-482d-afcb-827fc4d3b558"
     },
     "wof:country":"NP",
     "wof:geomhash":"da27e5b18cdc10ffbb9e478c579b4835",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310143773,
-    "wof:lastmodified":1566669105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarangidanda",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

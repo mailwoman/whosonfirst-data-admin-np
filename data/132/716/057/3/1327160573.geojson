@@ -29,6 +29,12 @@
     "lbl:bbox":"81.08431,28.42885,81.12431,28.46885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933112843467: \"80b2e1e9-688a-472f-b7cd-29804c148f86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009961
+        "gn:id":8009961,
+        "ovtr:id":"80b2e1e9-688a-472f-b7cd-29804c148f86"
     },
     "wof:country":"NP",
     "wof:geomhash":"59e86664c197b45e4673f5d739ecad24",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327160573,
-    "wof:lastmodified":1566664401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakkapur",
     "wof:parent_id":1092048097,
     "wof:placetype":"locality",

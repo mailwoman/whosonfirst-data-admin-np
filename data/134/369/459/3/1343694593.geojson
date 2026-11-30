@@ -29,6 +29,12 @@
     "lbl:bbox":"82.64697,27.78766,82.68697,27.82766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989710120204: \"d8e7394e-6e91-47ed-a330-ce4a7b877535\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7938577
+        "gn:id":7938577,
+        "ovtr:id":"d8e7394e-6e91-47ed-a330-ce4a7b877535"
     },
     "wof:country":"NP",
     "wof:geomhash":"01058fe7719efa2b2787da15831011d9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343694593,
-    "wof:lastmodified":1566665128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baghmaruwa",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

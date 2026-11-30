@@ -29,6 +29,12 @@
     "lbl:bbox":"83.70513,28.26817,83.74513,28.30817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744404342513: \"6a52cb61-3bdd-4146-addc-ed87b9f8f3ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7978474
+        "gn:id":7978474,
+        "ovtr:id":"6a52cb61-3bdd-4146-addc-ed87b9f8f3ff"
     },
     "wof:country":"NP",
     "wof:geomhash":"356a787e3ee28de252c6b407c3419ed8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276805101,
-    "wof:lastmodified":1566666682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghurung Sera",
     "wof:parent_id":1092049297,
     "wof:placetype":"locality",

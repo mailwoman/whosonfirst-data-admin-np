@@ -29,6 +29,12 @@
     "lbl:bbox":"81.27201,29.04141,81.31201,29.08141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777920210425: \"852343c7-aa8a-455c-9b34-bd8b56c5f0a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7934815
+        "gn:id":7934815,
+        "ovtr:id":"852343c7-aa8a-455c-9b34-bd8b56c5f0a2"
     },
     "wof:country":"NP",
     "wof:geomhash":"80d14003022447c3031a8ac6ce0af14f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242810597,
-    "wof:lastmodified":1566670188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parigaudaya",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

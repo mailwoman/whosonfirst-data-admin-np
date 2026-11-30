@@ -29,6 +29,12 @@
     "lbl:bbox":"87.83842,27.54864,87.87842,27.58864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517821529979: \"e813c67a-e778-4186-99fb-2af3c5f88769\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005256
+        "gn:id":8005256,
+        "ovtr:id":"e813c67a-e778-4186-99fb-2af3c5f88769"
     },
     "wof:country":"NP",
     "wof:geomhash":"6933f0d7de2651259ed67d40bb68e9fd",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209352373,
-    "wof:lastmodified":1566667875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amjilosa",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

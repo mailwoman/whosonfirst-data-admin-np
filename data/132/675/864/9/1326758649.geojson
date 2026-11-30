@@ -29,6 +29,12 @@
     "lbl:bbox":"81.24094,29.58938,81.28094,29.62938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314533668443: \"e830dcf3-70e8-48d2-bdd2-58c4a52afd6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990679
+        "gn:id":7990679,
+        "ovtr:id":"e830dcf3-70e8-48d2-bdd2-58c4a52afd6c"
     },
     "wof:country":"NP",
     "wof:geomhash":"11f59e56381f863f11053fc3f0367329",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326758649,
-    "wof:lastmodified":1566663554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuwargaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

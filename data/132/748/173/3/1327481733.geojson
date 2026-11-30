@@ -29,6 +29,12 @@
     "lbl:bbox":"87.60194,27.36145,87.64194,27.40145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619057923733: \"43397e8e-546e-4a4b-ae21-f501200d5627\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005152
+        "gn:id":8005152,
+        "ovtr:id":"43397e8e-546e-4a4b-ae21-f501200d5627"
     },
     "wof:country":"NP",
     "wof:geomhash":"d6588a967efc9e3071d70a7f178cf886",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1327481733,
-    "wof:lastmodified":1566663866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khamlung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

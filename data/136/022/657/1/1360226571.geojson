@@ -29,6 +29,12 @@
     "lbl:bbox":"87.76271,27.66044,87.80271,27.70044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151329596365: \"14c30a03-a9a2-4d16-af94-5a41f9aff10d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005408
+        "gn:id":8005408,
+        "ovtr:id":"14c30a03-a9a2-4d16-af94-5a41f9aff10d"
     },
     "wof:country":"NP",
     "wof:geomhash":"ebdfe33e22bc62d6e58dfc612d13476e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360226571,
-    "wof:lastmodified":1566669584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olangchunggola",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

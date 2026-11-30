@@ -29,6 +29,12 @@
     "lbl:bbox":"86.69969,27.50566,86.73969,27.54566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344969237767: \"982f3249-0541-439f-b4f3-448a9de68286\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7996419
+        "gn:id":7996419,
+        "ovtr:id":"982f3249-0541-439f-b4f3-448a9de68286"
     },
     "wof:country":"NP",
     "wof:geomhash":"a6a741a3ee243c62a1d880c084184e19",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226284457,
-    "wof:lastmodified":1566671260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamaldanda",
     "wof:parent_id":1092049841,
     "wof:placetype":"locality",

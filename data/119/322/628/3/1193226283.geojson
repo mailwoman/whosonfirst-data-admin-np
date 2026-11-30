@@ -29,6 +29,12 @@
     "lbl:bbox":"85.64647,27.30898,85.68647,27.34898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969850733798: \"a1bfc3bf-c3ef-4dfa-a58a-51c48a121b6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993305
+        "gn:id":7993305,
+        "ovtr:id":"a1bfc3bf-c3ef-4dfa-a58a-51c48a121b6b"
     },
     "wof:country":"NP",
     "wof:geomhash":"c9f2dbd4924907d8c0d507db19f1f433",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193226283,
-    "wof:lastmodified":1566668362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panchghare",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

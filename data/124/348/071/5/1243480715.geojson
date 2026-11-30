@@ -29,6 +29,12 @@
     "lbl:bbox":"81.96395,28.36204,82.00395,28.40204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584337038310: \"d00901c1-47db-46a0-a77b-e512e675576d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989384
+        "gn:id":7989384,
+        "ovtr:id":"d00901c1-47db-46a0-a77b-e512e675576d"
     },
     "wof:country":"NP",
     "wof:geomhash":"a1a7f1343091225fe89c61d0033327b4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243480715,
-    "wof:lastmodified":1566670280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hatti Tauke",
     "wof:parent_id":1092049579,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.46315,29.60757,80.50315,29.64757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530405746631: \"de74f2e0-e74d-490c-b09a-82d0fd49a8b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940915
+        "gn:id":7940915,
+        "ovtr:id":"de74f2e0-e74d-490c-b09a-82d0fd49a8b0"
     },
     "wof:country":"NP",
     "wof:geomhash":"f67e6cc7b763702bc03aaf3d54fad80b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310527669,
-    "wof:lastmodified":1566669239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khetgaradi",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

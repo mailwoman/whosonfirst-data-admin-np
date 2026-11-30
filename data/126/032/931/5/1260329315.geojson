@@ -29,6 +29,12 @@
     "lbl:bbox":"87.36587,27.02803,87.40587,27.06803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046766154876: \"50bae9fd-191f-4526-8330-c8069d2b78fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7943457
+        "gn:id":7943457,
+        "ovtr:id":"50bae9fd-191f-4526-8330-c8069d2b78fe"
     },
     "wof:country":"NP",
     "wof:geomhash":"c4e782b43417892927954c3f5b21bdf4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260329315,
-    "wof:lastmodified":1566668910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limbugaun",
     "wof:parent_id":1092049207,
     "wof:placetype":"locality",

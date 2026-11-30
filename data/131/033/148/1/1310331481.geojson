@@ -29,6 +29,12 @@
     "lbl:bbox":"80.94424,29.19337,80.98424,29.23337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287448257893: \"63d2a94a-8be7-45f4-86c6-e933e859dab5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947484
+        "gn:id":7947484,
+        "ovtr:id":"63d2a94a-8be7-45f4-86c6-e933e859dab5"
     },
     "wof:country":"NP",
     "wof:geomhash":"0b5f22c285e34b290cfe4042d5ffd253",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310331481,
-    "wof:lastmodified":1566669487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buhargaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

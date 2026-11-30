@@ -29,6 +29,12 @@
     "lbl:bbox":"81.01846,29.44735,81.05846,29.48735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664310907770: \"b392da30-d1a9-4b82-a3e5-b5e2e239a3c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993319
+        "gn:id":7993319,
+        "ovtr:id":"b392da30-d1a9-4b82-a3e5-b5e2e239a3c5"
     },
     "wof:country":"NP",
     "wof:geomhash":"3f144c16c19a1ae4bb94edf6cb5ea86d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225872975,
-    "wof:lastmodified":1566671648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhatgaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

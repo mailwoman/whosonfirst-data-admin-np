@@ -29,6 +29,12 @@
     "lbl:bbox":"84.28383,28.2577,84.32383,28.2977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120377110799: \"a123cedf-684a-4b44-92e5-7592cbdda2fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967162
+        "gn:id":7967162,
+        "ovtr:id":"a123cedf-684a-4b44-92e5-7592cbdda2fd"
     },
     "wof:country":"NP",
     "wof:geomhash":"25114b43130f203e53cafc34f061dd7e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326567503,
-    "wof:lastmodified":1566663638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghalegaun",
     "wof:parent_id":1092050009,
     "wof:placetype":"locality",

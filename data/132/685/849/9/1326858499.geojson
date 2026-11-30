@@ -29,6 +29,12 @@
     "lbl:bbox":"80.43987,29.61442,80.47987,29.65442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875150749202: \"272b43d4-5253-461e-80b8-9e6793956cf9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940693
+        "gn:id":7940693,
+        "ovtr:id":"272b43d4-5253-461e-80b8-9e6793956cf9"
     },
     "wof:country":"NP",
     "wof:geomhash":"613a02ef13a5c927d8f6943a6456c96e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326858499,
-    "wof:lastmodified":1566663991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sugarkhali",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

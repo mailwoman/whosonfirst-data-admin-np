@@ -29,6 +29,12 @@
     "lbl:bbox":"87.71278,27.24346,87.75278,27.28346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444000830983: \"38fb35a7-3f93-4e59-ab6b-42b53d5f6f26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7977174
+        "gn:id":7977174,
+        "ovtr:id":"38fb35a7-3f93-4e59-ab6b-42b53d5f6f26"
     },
     "wof:country":"NP",
     "wof:geomhash":"27f9315305bc5dddf8148ae0c2b29a61",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343403023,
-    "wof:lastmodified":1566664972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rijalgaun",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

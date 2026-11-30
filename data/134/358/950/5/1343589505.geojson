@@ -29,6 +29,12 @@
     "lbl:bbox":"81.63092,29.52422,81.67092,29.56422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284726888033: \"92991161-02e2-4477-86c3-7a72601bccfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8003801
+        "gn:id":8003801,
+        "ovtr:id":"92991161-02e2-4477-86c3-7a72601bccfb"
     },
     "wof:country":"NP",
     "wof:geomhash":"bcf8c486b9f931d4d9e9bf7f739b4315",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343589505,
-    "wof:lastmodified":1566665149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Motedhunga",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

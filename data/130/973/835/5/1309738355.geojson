@@ -29,6 +29,12 @@
     "lbl:bbox":"82.36829,28.07102,82.40829,28.11102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139395093295: \"30aa8d2c-de96-4c4c-9bab-d6f3e238abfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7938235
+        "gn:id":7938235,
+        "ovtr:id":"30aa8d2c-de96-4c4c-9bab-d6f3e238abfb"
     },
     "wof:country":"NP",
     "wof:geomhash":"37060383d8acee36371bb73f528f3cdf",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309738355,
-    "wof:lastmodified":1566669938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayan Basti",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.81694,28.38133,81.85694,28.42133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225282280849: \"ad9577ee-e429-480e-8815-033c229cba3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7999941
+        "gn:id":7999941,
+        "ovtr:id":"ad9577ee-e429-480e-8815-033c229cba3b"
     },
     "wof:country":"NP",
     "wof:geomhash":"f1447232335396377298a6d744ffae54",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259709907,
-    "wof:lastmodified":1566670899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badakhulli",
     "wof:parent_id":1092049963,
     "wof:placetype":"locality",

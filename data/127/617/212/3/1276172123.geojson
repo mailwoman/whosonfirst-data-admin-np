@@ -29,6 +29,12 @@
     "lbl:bbox":"85.74477,26.81499,85.78477,26.85499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099714206128: \"6dac9570-2729-4336-909e-a17c7f161519\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967552
+        "gn:id":7967552,
+        "ovtr:id":"6dac9570-2729-4336-909e-a17c7f161519"
     },
     "wof:country":"NP",
     "wof:geomhash":"60978419478572add7fc1408bfdecac4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276172123,
-    "wof:lastmodified":1566666629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khairtol",
     "wof:parent_id":1092050709,
     "wof:placetype":"locality",

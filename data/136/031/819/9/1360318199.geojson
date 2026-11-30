@@ -29,6 +29,12 @@
     "lbl:bbox":"80.83607,29.58142,80.87607,29.62142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057568095055: \"44c33005-eebf-403a-8677-9ce7e77de9d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992656
+        "gn:id":7992656,
+        "ovtr:id":"44c33005-eebf-403a-8677-9ce7e77de9d2"
     },
     "wof:country":"NP",
     "wof:geomhash":"5dfc6b322a01b376b26829dc90e5a02c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360318199,
-    "wof:lastmodified":1566669610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khiratedi",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

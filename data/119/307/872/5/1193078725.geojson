@@ -29,6 +29,12 @@
     "lbl:bbox":"86.88246,27.52343,86.92246,27.56343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467765879812: \"b7363c99-5f88-4e72-8652-cf2caa5196e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7996566
+        "gn:id":7996566,
+        "ovtr:id":"b7363c99-5f88-4e72-8652-cf2caa5196e0"
     },
     "wof:country":"NP",
     "wof:geomhash":"770278b97cf0d0c0d92882a9245c5dd2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193078725,
-    "wof:lastmodified":1566668230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bokswanr",
     "wof:parent_id":1092049841,
     "wof:placetype":"locality",

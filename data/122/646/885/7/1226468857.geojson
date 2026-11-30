@@ -29,6 +29,12 @@
     "lbl:bbox":"81.33845,29.58533,81.37845,29.62533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767698157801: \"c9502738-10ce-484b-8564-19f0bbbe9329\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989445
+        "gn:id":7989445,
+        "ovtr:id":"c9502738-10ce-484b-8564-19f0bbbe9329"
     },
     "wof:country":"NP",
     "wof:geomhash":"c84bd043778d78eaf643f217ec529e29",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226468857,
-    "wof:lastmodified":1566671806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toligaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

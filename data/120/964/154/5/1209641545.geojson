@@ -29,6 +29,12 @@
     "lbl:bbox":"81.88183,28.35723,81.92183,28.39723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625679855597: \"67dbf369-7363-4b1f-b989-104eb84474b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8000267
+        "gn:id":8000267,
+        "ovtr:id":"67dbf369-7363-4b1f-b989-104eb84474b0"
     },
     "wof:country":"NP",
     "wof:geomhash":"01b1fdfa83d441d3e2b50bd950417dc5",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209641545,
-    "wof:lastmodified":1566667506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majuwa Khet",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

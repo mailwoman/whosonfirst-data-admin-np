@@ -29,6 +29,12 @@
     "lbl:bbox":"87.58361,27.40952,87.62361,27.44952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433670500872: \"de549eca-52d2-4b36-9990-2dab53211935\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005772
+        "gn:id":8005772,
+        "ovtr:id":"de549eca-52d2-4b36-9990-2dab53211935"
     },
     "wof:country":"NP",
     "wof:geomhash":"3496c75290545d15b4dcdc3270db4f8b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293049129,
-    "wof:lastmodified":1566666217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahasring",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

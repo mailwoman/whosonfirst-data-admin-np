@@ -29,6 +29,12 @@
     "lbl:bbox":"81.10798,29.13433,81.14798,29.17433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113680080058: \"82f4f743-d51c-4f0b-8ae1-5407c5aa667a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7935079
+        "gn:id":7935079,
+        "ovtr:id":"82f4f743-d51c-4f0b-8ae1-5407c5aa667a"
     },
     "wof:country":"NP",
     "wof:geomhash":"6c001b3f3cec06600b24eee743e3daec",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209448025,
-    "wof:lastmodified":1566668107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agrikholagaun",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

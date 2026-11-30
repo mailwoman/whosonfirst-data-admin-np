@@ -29,6 +29,12 @@
     "lbl:bbox":"85.33197,27.55709,85.37197,27.59709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055514494974: \"81ac8feb-e7ff-41f8-8406-9dda2b3aace3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965683
+        "gn:id":7965683,
+        "ovtr:id":"81ac8feb-e7ff-41f8-8406-9dda2b3aace3"
     },
     "wof:country":"NP",
     "wof:geomhash":"137f0637de1b6e8b83d24530cb3d2735",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209763951,
-    "wof:lastmodified":1566667701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahatgaun",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

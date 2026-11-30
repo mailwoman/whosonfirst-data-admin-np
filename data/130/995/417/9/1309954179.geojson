@@ -29,6 +29,12 @@
     "lbl:bbox":"84.76135,27.60896,84.80135,27.64896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927500002172: \"891500d0-f24a-4661-af6c-7d4565d52d0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7968593
+        "gn:id":7968593,
+        "ovtr:id":"891500d0-f24a-4661-af6c-7d4565d52d0d"
     },
     "wof:country":"NP",
     "wof:geomhash":"4625fbb154044027b238771d35f8a197",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309954179,
-    "wof:lastmodified":1566669860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jurthum",
     "wof:parent_id":1092049017,
     "wof:placetype":"locality",

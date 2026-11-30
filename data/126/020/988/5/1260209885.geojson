@@ -29,6 +29,12 @@
     "lbl:bbox":"81.28258,29.24276,81.32258,29.28276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8238455106683: \"4d0f6203-7946-42da-a7dc-89c3d7a9ff36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7948183
+        "gn:id":7948183,
+        "ovtr:id":"4d0f6203-7946-42da-a7dc-89c3d7a9ff36"
     },
     "wof:country":"NP",
     "wof:geomhash":"f8001a2534957835d2970e2775b87972",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260209885,
-    "wof:lastmodified":1566668853,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kategaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

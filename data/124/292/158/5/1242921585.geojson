@@ -29,6 +29,12 @@
     "lbl:bbox":"85.61012,27.29285,85.65012,27.33285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618057529248: \"699b0f94-211c-4945-bb7c-c220781f71d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993311
+        "gn:id":7993311,
+        "ovtr:id":"699b0f94-211c-4945-bb7c-c220781f71d3"
     },
     "wof:country":"NP",
     "wof:geomhash":"c41a2f082210e8d26fa77c61ebe16b62",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242921585,
-    "wof:lastmodified":1566670196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gauridanda",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.5143,27.11449,85.5543,27.15449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245249740397: \"a62b4a45-96fc-4fb5-8650-e7fc69c86fc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991686
+        "gn:id":7991686,
+        "ovtr:id":"a62b4a45-96fc-4fb5-8650-e7fc69c86fc8"
     },
     "wof:country":"NP",
     "wof:geomhash":"b69d8aeb0b3006b6702d8ed94b6fa87d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226586013,
-    "wof:lastmodified":1566671471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dapdanda",
     "wof:parent_id":1092049639,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"86.72818,26.43208,86.76818,26.47208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933116632936: \"cb1ab710-b97c-4793-9c71-a1ce50445641\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991146
+        "gn:id":7991146,
+        "ovtr:id":"cb1ab710-b97c-4793-9c71-a1ce50445641"
     },
     "wof:country":"NP",
     "wof:geomhash":"547cc58ea242bcbe7fd65d45d8410f9a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276697701,
-    "wof:lastmodified":1566666799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lalapatti",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

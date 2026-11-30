@@ -26,6 +26,12 @@
     "lbl:bbox":"85.39141,27.59631,85.43141,27.63631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717466960695: \"c17b3fd4-a3ae-493a-8c32-3c0df919d2cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10665679
+        "gn:id":10665679,
+        "ovtr:id":"c17b3fd4-a3ae-493a-8c32-3c0df919d2cf"
     },
     "wof:country":"NP",
     "wof:geomhash":"1d6fd20a9b9ab871b3482e2a0544b24d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243373219,
-    "wof:lastmodified":1566670088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lakuri Bhanjyan",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

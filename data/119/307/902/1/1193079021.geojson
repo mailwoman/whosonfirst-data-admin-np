@@ -29,6 +29,12 @@
     "lbl:bbox":"85.48017,27.74601,85.52017,27.78601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187695776194: \"65e26a2a-4b16-4118-8112-e4aef29dda4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7962328
+        "gn:id":7962328,
+        "ovtr:id":"65e26a2a-4b16-4118-8112-e4aef29dda4b"
     },
     "wof:country":"NP",
     "wof:geomhash":"072c2fd2f823392d0272dcf8caefbb4c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193079021,
-    "wof:lastmodified":1566668242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chauki Bhanjyang",
     "wof:parent_id":1092048931,
     "wof:placetype":"locality",

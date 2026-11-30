@@ -29,6 +29,12 @@
     "lbl:bbox":"82.35059,29.31831,82.39059,29.35831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787716311642: \"0aa287c2-9bbc-42d4-967c-ecf2b243a1a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955648
+        "gn:id":7955648,
+        "ovtr:id":"0aa287c2-9bbc-42d4-967c-ecf2b243a1a8"
     },
     "wof:country":"NP",
     "wof:geomhash":"194c3c6d3804fcbfc1609b5626d4510c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193170063,
-    "wof:lastmodified":1566668594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maharigaun",
     "wof:parent_id":1092050797,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"82.48259,28.90501,82.52259,28.94501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832141287651: \"f457a853-3a2f-45d2-994a-bc15df2d3cf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1283718
+        "gn:id":1283718,
+        "ovtr:id":"f457a853-3a2f-45d2-994a-bc15df2d3cf3"
     },
     "wof:country":"NP",
     "wof:geomhash":"e9a51c4f24b6dcfcb17d850daab20f02",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193154817,
-    "wof:lastmodified":1566668357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aulgurta",
     "wof:parent_id":1092048763,
     "wof:placetype":"locality",

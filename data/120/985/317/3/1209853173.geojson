@@ -27,6 +27,12 @@
     "lbl:bbox":"83.76889,27.53333,83.80889,27.57333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573481113029: \"c797c193-d0f8-4f87-881a-da0b61f8fc03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8410808
+        "gn:id":8410808,
+        "ovtr:id":"c797c193-d0f8-4f87-881a-da0b61f8fc03"
     },
     "wof:country":"NP",
     "wof:geomhash":"d28124accc36f32e20b3ce0daeb32fba",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209853173,
-    "wof:lastmodified":1566667685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bardghat",
     "wof:parent_id":1092050413,
     "wof:placetype":"locality",

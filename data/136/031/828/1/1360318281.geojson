@@ -29,6 +29,12 @@
     "lbl:bbox":"80.41425,29.64311,80.45425,29.68311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867001159768: \"3b1401a6-073d-435f-8a76-bcd954cc1d73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940669
+        "gn:id":7940669,
+        "ovtr:id":"3b1401a6-073d-435f-8a76-bcd954cc1d73"
     },
     "wof:country":"NP",
     "wof:geomhash":"e4b0768cf6a8f15cb4a2b813a5f3bc9e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360318281,
-    "wof:lastmodified":1566669609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malli Makanna",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

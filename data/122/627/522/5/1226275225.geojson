@@ -29,6 +29,12 @@
     "lbl:bbox":"81.57534,28.05729,81.61534,28.09729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260993506885: \"4a5023ef-064b-4be3-8f71-2f2e28402bfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8008038
+        "gn:id":8008038,
+        "ovtr:id":"4a5023ef-064b-4be3-8f71-2f2e28402bfb"
     },
     "wof:country":"NP",
     "wof:geomhash":"0793cf621b198dc6e6bc54da599a6880",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226275225,
-    "wof:lastmodified":1566671366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjaregaun",
     "wof:parent_id":1092050297,
     "wof:placetype":"locality",

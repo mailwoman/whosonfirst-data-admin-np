@@ -29,6 +29,12 @@
     "lbl:bbox":"84.36232,28.40939,84.40232,28.44939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920879181194: \"cd7f5ff2-5516-455b-97f5-aeb04991787a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967066
+        "gn:id":7967066,
+        "ovtr:id":"cd7f5ff2-5516-455b-97f5-aeb04991787a"
     },
     "wof:country":"NP",
     "wof:geomhash":"d5cc2869ffbf67885ab84179e91797b7",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327182141,
-    "wof:lastmodified":1566664467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purano Jagat",
     "wof:parent_id":1092050009,
     "wof:placetype":"locality",

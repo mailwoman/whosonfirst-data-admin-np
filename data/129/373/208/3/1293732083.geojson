@@ -29,6 +29,12 @@
     "lbl:bbox":"87.6732,27.37067,87.7132,27.41067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373328039535: \"65869a1f-c1d6-4ebb-ad90-3123d9a332d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005116
+        "gn:id":8005116,
+        "ovtr:id":"65869a1f-c1d6-4ebb-ad90-3123d9a332d5"
     },
     "wof:country":"NP",
     "wof:geomhash":"98a41e203ace14267f92845f77d3d850",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293732083,
-    "wof:lastmodified":1566666446,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hangdewa",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

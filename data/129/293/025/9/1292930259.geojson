@@ -29,6 +29,12 @@
     "lbl:bbox":"80.41484,29.61838,80.45484,29.65838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243867745040: \"255a41be-8bc7-457f-8733-2a6c1be5bd1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940681
+        "gn:id":7940681,
+        "ovtr:id":"255a41be-8bc7-457f-8733-2a6c1be5bd1f"
     },
     "wof:country":"NP",
     "wof:geomhash":"7483cf305fe281c8aa461da11db573e6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292930259,
-    "wof:lastmodified":1566665780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malli Kawaldi",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

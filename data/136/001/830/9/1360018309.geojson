@@ -29,6 +29,12 @@
     "lbl:bbox":"81.37209,28.95904,81.41209,28.99904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210383577471: \"2e860b1c-efbd-4f97-91d7-77d10f6cd397\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7934228
+        "gn:id":7934228,
+        "ovtr:id":"2e860b1c-efbd-4f97-91d7-77d10f6cd397"
     },
     "wof:country":"NP",
     "wof:geomhash":"a3e308f8ddd5fbd2427e8f0c8420e7e5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360018309,
-    "wof:lastmodified":1566669648,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badapani",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

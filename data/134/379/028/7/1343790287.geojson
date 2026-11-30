@@ -29,6 +29,12 @@
     "lbl:bbox":"80.9766,28.88676,81.0166,28.92676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547598172938: \"410cb664-27c2-490c-97b9-5526912e0123\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957275
+        "gn:id":7957275,
+        "ovtr:id":"410cb664-27c2-490c-97b9-5526912e0123"
     },
     "wof:country":"NP",
     "wof:geomhash":"87fecf920d153dae84b50e62495202ff",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343790287,
-    "wof:lastmodified":1566664824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganigaun",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

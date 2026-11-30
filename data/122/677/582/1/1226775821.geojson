@@ -29,6 +29,12 @@
     "lbl:bbox":"81.8372,29.59057,81.8772,29.63057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351441091289: \"6768c6c4-707f-43e9-abdf-a12b20ba86c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7971395
+        "gn:id":7971395,
+        "ovtr:id":"6768c6c4-707f-43e9-abdf-a12b20ba86c8"
     },
     "wof:country":"NP",
     "wof:geomhash":"c648d74b980fdbc0693bc04c36936103",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226775821,
-    "wof:lastmodified":1566671858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhimalgaun",
     "wof:parent_id":1092048339,
     "wof:placetype":"locality",

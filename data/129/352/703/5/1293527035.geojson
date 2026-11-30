@@ -29,6 +29,12 @@
     "lbl:bbox":"87.30103,27.26658,87.34103,27.30658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233627333570: \"a7c52459-f26d-4663-b536-00d57e65344d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989932
+        "gn:id":7989932,
+        "ovtr:id":"a7c52459-f26d-4663-b536-00d57e65344d"
     },
     "wof:country":"NP",
     "wof:geomhash":"5a3bc63eed4b5fee2433c23d4c57321b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293527035,
-    "wof:lastmodified":1566665679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phalante",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

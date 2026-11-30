@@ -29,6 +29,12 @@
     "lbl:bbox":"87.13808,26.59394,87.17808,26.63394",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948357467732: \"9e91f1ab-c7f3-46dd-98fd-73d7b83878e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7997899
+        "gn:id":7997899,
+        "ovtr:id":"9e91f1ab-c7f3-46dd-98fd-73d7b83878e0"
     },
     "wof:country":"NP",
     "wof:geomhash":"d4b112fe5569a27c155c1bdae10783e0",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209452741,
-    "wof:lastmodified":1566668062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dandatol",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

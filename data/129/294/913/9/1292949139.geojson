@@ -29,6 +29,12 @@
     "lbl:bbox":"85.931,27.22575,85.971,27.26575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727206724880: \"31208aeb-1903-4148-8fd9-d987cf511e07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993262
+        "gn:id":7993262,
+        "ovtr:id":"31208aeb-1903-4148-8fd9-d987cf511e07"
     },
     "wof:country":"NP",
     "wof:geomhash":"4a48ec6718109238c80d5f19a5e7dff1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292949139,
-    "wof:lastmodified":1566665758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keware Bhangjyan",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

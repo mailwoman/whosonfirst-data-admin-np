@@ -29,6 +29,12 @@
     "lbl:bbox":"80.3463,28.62865,80.3863,28.66865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023147694558: \"6f925155-17cb-4106-8d72-57e41b8052a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7958769
+        "gn:id":7958769,
+        "ovtr:id":"6f925155-17cb-4106-8d72-57e41b8052a3"
     },
     "wof:country":"NP",
     "wof:geomhash":"384248936540949f66ca7a4eace5afcf",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259616277,
-    "wof:lastmodified":1566671022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baijudanda",
     "wof:parent_id":1092048227,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.35219,27.75455,87.39219,27.79455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800103696354: \"b3867fbe-260b-4c94-93f2-7179309de99b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990031
+        "gn:id":7990031,
+        "ovtr:id":"b3867fbe-260b-4c94-93f2-7179309de99b"
     },
     "wof:country":"NP",
     "wof:geomhash":"0f039b126f4a9a9c419b6fe1bf0d07a3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226280499,
-    "wof:lastmodified":1566671240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pharangma",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

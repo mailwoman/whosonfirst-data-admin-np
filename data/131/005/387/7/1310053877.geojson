@@ -29,6 +29,12 @@
     "lbl:bbox":"85.2399,27.76769,85.2799,27.80769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516442548017: \"11dc468d-4bf3-439d-ad66-399c08c46227\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7974558
+        "gn:id":7974558,
+        "ovtr:id":"11dc468d-4bf3-439d-ad66-399c08c46227"
     },
     "wof:country":"NP",
     "wof:geomhash":"a71d800fa2402e16099343db0500267e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310053877,
-    "wof:lastmodified":1566669502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kagatigaun",
     "wof:parent_id":1092049133,
     "wof:placetype":"locality",

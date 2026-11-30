@@ -29,6 +29,12 @@
     "lbl:bbox":"80.54073,29.81958,80.58073,29.85958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982412127011: \"45ee6371-4e46-4100-a82c-77163fabfb38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940561
+        "gn:id":7940561,
+        "ovtr:id":"45ee6371-4e46-4100-a82c-77163fabfb38"
     },
     "wof:country":"NP",
     "wof:geomhash":"9453a51eb607328248f4e7c77e0ea89b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259912759,
-    "wof:lastmodified":1566670779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaijhul",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

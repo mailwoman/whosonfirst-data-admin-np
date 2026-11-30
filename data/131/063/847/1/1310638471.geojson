@@ -29,6 +29,12 @@
     "lbl:bbox":"87.1503,26.60015,87.1903,26.64015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021957549546: \"f1f2549f-cd74-4c69-bb29-dcb6b1b85ac2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7998037
+        "gn:id":7998037,
+        "ovtr:id":"f1f2549f-cd74-4c69-bb29-dcb6b1b85ac2"
     },
     "wof:country":"NP",
     "wof:geomhash":"90a2c4c2d7fd7f4d0387eb660d2c7d2d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310638471,
-    "wof:lastmodified":1566669260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghimiretol",
     "wof:parent_id":1092049923,
     "wof:placetype":"locality",

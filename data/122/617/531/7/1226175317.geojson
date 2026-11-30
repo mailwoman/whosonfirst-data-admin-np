@@ -29,6 +29,12 @@
     "lbl:bbox":"80.90408,29.21738,80.94408,29.25738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730077228071: \"e3766501-c4e4-4df7-b830-80be9cc1d6ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946819
+        "gn:id":7946819,
+        "ovtr:id":"e3766501-c4e4-4df7-b830-80be9cc1d6ff"
     },
     "wof:country":"NP",
     "wof:geomhash":"6af8cbae507e91c7dda0dc254f8ef6d3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226175317,
-    "wof:lastmodified":1566671284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talla Khatigaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

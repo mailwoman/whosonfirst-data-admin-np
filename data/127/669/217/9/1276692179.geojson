@@ -29,6 +29,12 @@
     "lbl:bbox":"81.07266,29.60884,81.11266,29.64884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231243237148: \"67656238-6090-4495-9a28-ca082888c936\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7999000
+        "gn:id":7999000,
+        "ovtr:id":"67656238-6090-4495-9a28-ca082888c936"
     },
     "wof:country":"NP",
     "wof:geomhash":"516c99d2ac505ad60aa3911b3b1a7cdd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276692179,
-    "wof:lastmodified":1566666793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saingaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

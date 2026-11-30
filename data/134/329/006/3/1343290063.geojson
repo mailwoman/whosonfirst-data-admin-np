@@ -29,6 +29,12 @@
     "lbl:bbox":"80.50319,29.74768,80.54319,29.78768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031493336628: \"2848e711-15af-4a6b-a474-1c81208f7767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940322
+        "gn:id":7940322,
+        "ovtr:id":"2848e711-15af-4a6b-a474-1c81208f7767"
     },
     "wof:country":"NP",
     "wof:geomhash":"994309e2b58569785d12ec25aa4e3a3d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343290063,
-    "wof:lastmodified":1566665374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chetegada",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

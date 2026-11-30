@@ -29,6 +29,12 @@
     "lbl:bbox":"81.28397,29.03376,81.32397,29.07376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018258690473: \"a48b31bd-d7f8-4d3c-bb6a-71f2ec873ce9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009177
+        "gn:id":8009177,
+        "ovtr:id":"a48b31bd-d7f8-4d3c-bb6a-71f2ec873ce9"
     },
     "wof:country":"NP",
     "wof:geomhash":"78e20e931fce21d488d3886400f08ef8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310431471,
-    "wof:lastmodified":1566669358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batalagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

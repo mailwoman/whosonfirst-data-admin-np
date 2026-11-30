@@ -29,6 +29,12 @@
     "lbl:bbox":"87.67193,27.23844,87.71193,27.27844",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813058816869: \"856f349d-7533-4a45-b70b-2ad047661729\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005970
+        "gn:id":8005970,
+        "ovtr:id":"856f349d-7533-4a45-b70b-2ad047661729"
     },
     "wof:country":"NP",
     "wof:geomhash":"ae5e6d90ac1f690a89a036a2a0cdf1b0",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209152219,
-    "wof:lastmodified":1566667589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiundiyabesi",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

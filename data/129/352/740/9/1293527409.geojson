@@ -29,6 +29,12 @@
     "lbl:bbox":"85.05453,28.00542,85.09453,28.04542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999368226598: \"37cb3a8a-f4c3-4d6f-a687-1c2f3e54254c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7974640
+        "gn:id":7974640,
+        "ovtr:id":"37cb3a8a-f4c3-4d6f-a687-1c2f3e54254c"
     },
     "wof:country":"NP",
     "wof:geomhash":"43d8e8a0d17e13227c814ffe1365f5bc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293527409,
-    "wof:lastmodified":1566665674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampuchet",
     "wof:parent_id":1092049133,
     "wof:placetype":"locality",

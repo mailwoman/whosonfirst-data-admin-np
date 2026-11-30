@@ -29,6 +29,12 @@
     "lbl:bbox":"87.87256,27.3118,87.91256,27.3518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109288902087: \"798aaa36-709a-48ec-beed-c5f1341434fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005289
+        "gn:id":8005289,
+        "ovtr:id":"798aaa36-709a-48ec-beed-c5f1341434fc"
     },
     "wof:country":"NP",
     "wof:geomhash":"fdbf8d43c0d2796c7b7c3777a9cda0af",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276487143,
-    "wof:lastmodified":1566667168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phudubung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

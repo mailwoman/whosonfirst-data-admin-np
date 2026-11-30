@@ -29,6 +29,12 @@
     "lbl:bbox":"83.02801,27.44702,83.06801,27.48702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646376061697: \"d6dff6c4-e52b-41ba-9d2b-a34b172acfd1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960028
+        "gn:id":7960028,
+        "ovtr:id":"d6dff6c4-e52b-41ba-9d2b-a34b172acfd1"
     },
     "wof:country":"NP",
     "wof:geomhash":"88831f829106059a83a2d6d958b049b3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259621123,
-    "wof:lastmodified":1566670823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramawapur",
     "wof:parent_id":1092048259,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"84.72082,27.61772,84.76082,27.65772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634916109697: \"2f9cc108-9f45-4bcf-adfc-01dd3a3af8a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -108,7 +114,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7968579
+        "gn:id":7968579,
+        "ovtr:id":"2f9cc108-9f45-4bcf-adfc-01dd3a3af8a7"
     },
     "wof:country":"NP",
     "wof:geomhash":"a8efb5b951351612bc5423b437719534",
@@ -129,7 +136,7 @@
         }
     ],
     "wof:id":1326772607,
-    "wof:lastmodified":1566664107,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silingi",
     "wof:parent_id":1092049017,
     "wof:placetype":"locality",

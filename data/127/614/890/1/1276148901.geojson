@@ -29,6 +29,12 @@
     "lbl:bbox":"80.43693,29.61731,80.47693,29.65731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076380563868: \"76968418-d4df-4cb0-a5ba-e8c87addbfe9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940685
+        "gn:id":7940685,
+        "ovtr:id":"76968418-d4df-4cb0-a5ba-e8c87addbfe9"
     },
     "wof:country":"NP",
     "wof:geomhash":"af3454acde544ffe2bbb00f6b1eaacfd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276148901,
-    "wof:lastmodified":1566666999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bitaura",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

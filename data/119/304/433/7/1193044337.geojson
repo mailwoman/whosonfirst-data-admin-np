@@ -29,6 +29,12 @@
     "lbl:bbox":"81.08658,28.38811,81.12658,28.42811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218973905200: \"6e43b332-a6d7-4a6b-b549-511b8a2616c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009400
+        "gn:id":8009400,
+        "ovtr:id":"6e43b332-a6d7-4a6b-b549-511b8a2616c1"
     },
     "wof:country":"NP",
     "wof:geomhash":"a92f37e87af2646986b9a9a26f462957",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193044337,
-    "wof:lastmodified":1566668405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lahure Tol",
     "wof:parent_id":1092048097,
     "wof:placetype":"locality",

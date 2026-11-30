@@ -29,6 +29,12 @@
     "lbl:bbox":"87.86776,27.23624,87.90776,27.27624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875620099055: \"138b7378-0250-4c8f-8a19-a97ccd69b67b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7977694
+        "gn:id":7977694,
+        "ovtr:id":"138b7378-0250-4c8f-8a19-a97ccd69b67b"
     },
     "wof:country":"NP",
     "wof:geomhash":"9c3ba3313755b20ff98ed4bae6905f2b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326768405,
-    "wof:lastmodified":1566663965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurungaun",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

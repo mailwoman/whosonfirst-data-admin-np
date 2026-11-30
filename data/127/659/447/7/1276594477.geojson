@@ -29,6 +29,12 @@
     "lbl:bbox":"87.49735,27.14242,87.53735,27.18242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654920157489: \"0158baf2-042b-42b8-9d42-652287f939b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8006233,
+        "ovtr:id":"0158baf2-042b-42b8-9d42-652287f939b8",
         "wk:page":"Jirikhimti"
     },
     "wof:country":"NP",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1276594477,
-    "wof:lastmodified":1566666850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jirikhimti",
     "wof:parent_id":1092050137,
     "wof:placetype":"locality",

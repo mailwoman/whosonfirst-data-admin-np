@@ -29,6 +29,12 @@
     "lbl:bbox":"87.18017,26.50419,87.22017,26.54419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239352562517: \"8dc314e3-3503-4b2b-acf7-bb1447b70ea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7997639
+        "gn:id":7997639,
+        "ovtr:id":"8dc314e3-3503-4b2b-acf7-bb1447b70ea2"
     },
     "wof:country":"NP",
     "wof:geomhash":"5087055111e90b79af0aea85190cf9b4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259521175,
-    "wof:lastmodified":1566670880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baisi Nayan Sahutol",
     "wof:parent_id":1092049923,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.60936,29.73352,80.64936,29.77352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906599398020: \"dae9a061-6476-4879-b9c2-8c88ac9d7aa3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940382
+        "gn:id":7940382,
+        "ovtr:id":"dae9a061-6476-4879-b9c2-8c88ac9d7aa3"
     },
     "wof:country":"NP",
     "wof:geomhash":"562eb6806e6360a687c57247651db71b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226270841,
-    "wof:lastmodified":1566671350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khalidanda",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

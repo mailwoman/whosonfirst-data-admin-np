@@ -29,6 +29,12 @@
     "lbl:bbox":"80.85869,29.7893,80.89869,29.8293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216598160634: \"3d32b159-fb97-4128-b13c-d7e4230faaaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940595
+        "gn:id":7940595,
+        "ovtr:id":"3d32b159-fb97-4128-b13c-d7e4230faaaf"
     },
     "wof:country":"NP",
     "wof:geomhash":"9b23a883f9747016a8a1e4f63ecb3b8f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225972693,
-    "wof:lastmodified":1566671682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khandeswari",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

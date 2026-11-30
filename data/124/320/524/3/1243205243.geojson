@@ -29,6 +29,12 @@
     "lbl:bbox":"80.85823,29.21632,80.89823,29.25632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399580425259: \"89424616-fe4a-4d2b-a46c-077c2bfca03e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947382
+        "gn:id":7947382,
+        "ovtr:id":"89424616-fe4a-4d2b-a46c-077c2bfca03e"
     },
     "wof:country":"NP",
     "wof:geomhash":"7ee8fc6a947569bae5d311b1c73ded99",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243205243,
-    "wof:lastmodified":1566670645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Joragaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.45677,29.44386,81.49677,29.48386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790745069588: \"d5b77964-1f06-4a16-8166-27623266be36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8004522
+        "gn:id":8004522,
+        "ovtr:id":"d5b77964-1f06-4a16-8166-27623266be36"
     },
     "wof:country":"NP",
     "wof:geomhash":"cad848b688aa9f799374e763124a5f97",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242605761,
-    "wof:lastmodified":1566670268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gadkhet",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

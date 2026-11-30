@@ -29,6 +29,12 @@
     "lbl:bbox":"85.33288,27.52322,85.37288,27.56322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184346266336: \"d8f10f2c-65db-4fe0-889f-640bc1843dd1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965759
+        "gn:id":7965759,
+        "ovtr:id":"d8f10f2c-65db-4fe0-889f-640bc1843dd1"
     },
     "wof:country":"NP",
     "wof:geomhash":"21e669856d7c05c2ec28f05c7a10e618",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326478741,
-    "wof:lastmodified":1566664007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golchhapadanda",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

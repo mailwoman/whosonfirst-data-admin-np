@@ -29,6 +29,12 @@
     "lbl:bbox":"84.83259,27.93347,84.87259,27.97347",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398334024505: \"1a8e3d8e-b1c7-41c9-847d-db0d900a4be0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7942098
+        "gn:id":7942098,
+        "ovtr:id":"1a8e3d8e-b1c7-41c9-847d-db0d900a4be0"
     },
     "wof:country":"NP",
     "wof:geomhash":"14111cc8de43a5e9a35429bc64a25229",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209965077,
-    "wof:lastmodified":1566667483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaphalpani",
     "wof:parent_id":1092050661,
     "wof:placetype":"locality",

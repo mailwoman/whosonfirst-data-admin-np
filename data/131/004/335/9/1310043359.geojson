@@ -29,6 +29,12 @@
     "lbl:bbox":"84.54324,27.88527,84.58324,27.92527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848621461686: \"51f95cd1-89f2-4603-bd0f-ff32921489dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7948918
+        "gn:id":7948918,
+        "ovtr:id":"51f95cd1-89f2-4603-bd0f-ff32921489dd"
     },
     "wof:country":"NP",
     "wof:geomhash":"9918e8403d2276f5cbbc17dae9498961",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310043359,
-    "wof:lastmodified":1566669404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dadagaun",
     "wof:parent_id":1092050351,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"84.56534,28.10851,84.60534,28.14851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582175702527: \"bfcdd079-3886-4cb9-94cc-ed56a3956cf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7948717
+        "gn:id":7948717,
+        "ovtr:id":"bfcdd079-3886-4cb9-94cc-ed56a3956cf2"
     },
     "wof:country":"NP",
     "wof:geomhash":"d9e6c6872881eec31e8a1bb8d4d5c469",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225892425,
-    "wof:lastmodified":1566671610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Regmigaun",
     "wof:parent_id":1092050351,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.67302,27.36369,87.71302,27.40369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090834570554: \"0973fba1-2053-4156-a2dc-c42ffdd1f3ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005118
+        "gn:id":8005118,
+        "ovtr:id":"0973fba1-2053-4156-a2dc-c42ffdd1f3ac"
     },
     "wof:country":"NP",
     "wof:geomhash":"f427b42e9c4dbce2b86f8e4d06ee421e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276171913,
-    "wof:lastmodified":1566666627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asahangpati",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

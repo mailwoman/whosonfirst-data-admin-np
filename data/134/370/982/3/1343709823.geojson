@@ -29,6 +29,12 @@
     "lbl:bbox":"87.83087,27.27751,87.87087,27.31751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547980332783: \"90b77097-8290-41ad-a13d-8e240ce5ae91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005633
+        "gn:id":8005633,
+        "ovtr:id":"90b77097-8290-41ad-a13d-8e240ce5ae91"
     },
     "wof:country":"NP",
     "wof:geomhash":"7af7d65b1f21776ac6afc7a5d2098c60",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343709823,
-    "wof:lastmodified":1566664882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medibung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

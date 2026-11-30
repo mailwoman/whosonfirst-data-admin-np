@@ -29,6 +29,12 @@
     "lbl:bbox":"84.10012,28.04323,84.14012,28.08323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262043624724: \"b9ea1622-6f64-4c65-bcb8-9d56d0db6dda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8003866
+        "gn:id":8003866,
+        "ovtr:id":"b9ea1622-6f64-4c65-bcb8-9d56d0db6dda"
     },
     "wof:country":"NP",
     "wof:geomhash":"c86fe076d6d13cb723909254e29e592a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293431501,
-    "wof:lastmodified":1566666507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalimarang",
     "wof:parent_id":1092050053,
     "wof:placetype":"locality",

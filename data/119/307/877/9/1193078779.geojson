@@ -29,6 +29,12 @@
     "lbl:bbox":"87.8769,27.24957,87.9169,27.28957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481264425776: \"c2f9c79c-430f-4bc1-add1-b46d0903b6bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7977689
+        "gn:id":7977689,
+        "ovtr:id":"c2f9c79c-430f-4bc1-add1-b46d0903b6bb"
     },
     "wof:country":"NP",
     "wof:geomhash":"1e5b0de00dd546fe30abbe8460927031",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193078779,
-    "wof:lastmodified":1566668243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khipsebung",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

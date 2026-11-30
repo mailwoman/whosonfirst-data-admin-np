@@ -29,6 +29,12 @@
     "lbl:bbox":"81.60624,29.49924,81.64624,29.53924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459342680887: \"c1879bd6-166a-4c4a-b763-c69e7fbdab39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8003646
+        "gn:id":8003646,
+        "ovtr:id":"c1879bd6-166a-4c4a-b763-c69e7fbdab39"
     },
     "wof:country":"NP",
     "wof:geomhash":"8117a4f1ecf47b9db3ac1edb1c2c2d17",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243205233,
-    "wof:lastmodified":1566670645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dunnakot",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

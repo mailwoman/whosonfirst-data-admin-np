@@ -29,6 +29,12 @@
     "lbl:bbox":"83.77948,28.25977,83.81948,28.29977",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974391969725: \"7eef35d4-cd92-43e5-99a7-55a1c4843cec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7961662
+        "gn:id":7961662,
+        "ovtr:id":"7eef35d4-cd92-43e5-99a7-55a1c4843cec"
     },
     "wof:country":"NP",
     "wof:geomhash":"bae0e4e7d32c363f402f401ee6598813",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1276271731,
-    "wof:lastmodified":1566666728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banskharka",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

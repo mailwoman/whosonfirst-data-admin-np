@@ -29,6 +29,12 @@
     "lbl:bbox":"85.32038,27.6006,85.36038,27.6406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671176061279: \"8235ad1e-025d-41e2-a053-cea105c8385a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965616
+        "gn:id":7965616,
+        "ovtr:id":"8235ad1e-025d-41e2-a053-cea105c8385a"
     },
     "wof:country":"NP",
     "wof:geomhash":"ecad3eead5846bb2a4cd63aafc087e3d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343900219,
-    "wof:lastmodified":1566664676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phantthok",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

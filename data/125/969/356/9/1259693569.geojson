@@ -26,6 +26,12 @@
     "lbl:bbox":"85.44355,27.24649,85.48355,27.28649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520309956195: \"868bf453-b1cd-4275-ae4c-9c5d0b0247ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10330347
+        "gn:id":10330347,
+        "ovtr:id":"868bf453-b1cd-4275-ae4c-9c5d0b0247ea"
     },
     "wof:country":"NP",
     "wof:geomhash":"f2b3284275289057a54c6b8fc3f9fa2e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259693569,
-    "wof:lastmodified":1566671080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karanuje",
     "wof:parent_id":1092049017,
     "wof:placetype":"locality",

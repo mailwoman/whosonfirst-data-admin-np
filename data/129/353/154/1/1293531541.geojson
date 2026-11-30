@@ -29,6 +29,12 @@
     "lbl:bbox":"85.44275,27.32322,85.48275,27.36322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017322310591: \"e5b48d7e-6b61-4305-8ce0-3624e32c462f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992765
+        "gn:id":7992765,
+        "ovtr:id":"e5b48d7e-6b61-4305-8ce0-3624e32c462f"
     },
     "wof:country":"NP",
     "wof:geomhash":"408c81f92d7b2c05f69014c6017a783e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293531541,
-    "wof:lastmodified":1566665629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akasedanda",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

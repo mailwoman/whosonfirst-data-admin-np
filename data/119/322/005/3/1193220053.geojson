@@ -29,6 +29,12 @@
     "lbl:bbox":"87.82111,27.33373,87.86111,27.37373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809487197032: \"f6e791c6-7fc8-4ba4-aad1-9bc3b5372765\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8004977
+        "gn:id":8004977,
+        "ovtr:id":"f6e791c6-7fc8-4ba4-aad1-9bc3b5372765"
     },
     "wof:country":"NP",
     "wof:geomhash":"52ada4a85443619814f413754ae84158",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193220053,
-    "wof:lastmodified":1566668380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babahang",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.34422,27.42018,85.38422,27.46018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820083188177: \"ef46ac90-5121-4e90-871f-0b8ae72b1692\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965543
+        "gn:id":7965543,
+        "ovtr:id":"ef46ac90-5121-4e90-871f-0b8ae72b1692"
     },
     "wof:country":"NP",
     "wof:geomhash":"fdc8c07493d8ecfa1a6c352b857e3f6e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276809955,
-    "wof:lastmodified":1566666693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Syal Bhanjyang",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

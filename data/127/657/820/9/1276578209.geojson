@@ -29,6 +29,12 @@
     "lbl:bbox":"80.59045,29.50524,80.63045,29.54524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993586905438: \"fe2c8d73-ec5d-4b8e-9a32-0b8b81cb90ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7981116
+        "gn:id":7981116,
+        "ovtr:id":"fe2c8d73-ec5d-4b8e-9a32-0b8b81cb90ec"
     },
     "wof:country":"NP",
     "wof:geomhash":"dd8873a5f1053469a5fbe40ff04a67d8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276578209,
-    "wof:lastmodified":1566666919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thula Kholagaun",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

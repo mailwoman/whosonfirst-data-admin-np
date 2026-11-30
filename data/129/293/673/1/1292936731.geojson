@@ -29,6 +29,12 @@
     "lbl:bbox":"81.08653,29.19908,81.12653,29.23908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940330789141: \"fed51e9d-af1f-4fce-8935-3fe27355b97f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947468
+        "gn:id":7947468,
+        "ovtr:id":"fed51e9d-af1f-4fce-8935-3fe27355b97f"
     },
     "wof:country":"NP",
     "wof:geomhash":"08c69bf86bb606cc55fd5a0d24357165",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292936731,
-    "wof:lastmodified":1566665781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khetikholagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

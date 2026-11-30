@@ -29,6 +29,12 @@
     "lbl:bbox":"80.58521,28.96425,80.62521,29.00425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330484570250: \"e1d6cce8-1fed-4e9a-bf79-18b5f73d4950\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957513
+        "gn:id":7957513,
+        "ovtr:id":"e1d6cce8-1fed-4e9a-bf79-18b5f73d4950"
     },
     "wof:country":"NP",
     "wof:geomhash":"a8d83e713922a9de662da1f512135540",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209240995,
-    "wof:lastmodified":1566667631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesindanda",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

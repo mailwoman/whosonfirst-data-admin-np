@@ -29,6 +29,12 @@
     "lbl:bbox":"80.41049,29.62007,80.45049,29.66007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040622175257: \"a6a85692-b3e8-49fd-97d8-4e85774967f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940679
+        "gn:id":7940679,
+        "ovtr:id":"a6a85692-b3e8-49fd-97d8-4e85774967f5"
     },
     "wof:country":"NP",
     "wof:geomhash":"d4b128f87dae2dde6974a0ed2f4df8fc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243389759,
-    "wof:lastmodified":1566670013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talli kawaldi",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

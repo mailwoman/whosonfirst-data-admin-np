@@ -29,6 +29,12 @@
     "lbl:bbox":"83.69765,28.23791,83.73765,28.27791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316647204247: \"8e2ed72e-78c2-46d8-aaf7-1f2f0a103b07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7978505
+        "gn:id":7978505,
+        "ovtr:id":"8e2ed72e-78c2-46d8-aaf7-1f2f0a103b07"
     },
     "wof:country":"NP",
     "wof:geomhash":"c6fb799047f476f67418e59d6bb24aba",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209044291,
-    "wof:lastmodified":1566667923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambot",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

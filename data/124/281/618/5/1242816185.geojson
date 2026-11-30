@@ -29,6 +29,12 @@
     "lbl:bbox":"83.03025,27.74209,83.07025,27.78209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279716279316: \"8e89c7f3-c681-4b58-8e08-7fdd6d7ea112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7959803
+        "gn:id":7959803,
+        "ovtr:id":"8e89c7f3-c681-4b58-8e08-7fdd6d7ea112"
     },
     "wof:country":"NP",
     "wof:geomhash":"f58e25f0a2703fe0a4698379fd1fb7a1",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1242816185,
-    "wof:lastmodified":1566670170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pattharkot",
     "wof:parent_id":1092048259,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.50987,29.80596,80.54987,29.84596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497955495288: \"352847be-3f03-4fca-aae7-2af63fa36767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940557
+        "gn:id":7940557,
+        "ovtr:id":"352847be-3f03-4fca-aae7-2af63fa36767"
     },
     "wof:country":"NP",
     "wof:geomhash":"ec5fc326e845d7cc6fcdf49b29d40c1e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276798103,
-    "wof:lastmodified":1566667094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhauligadgaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

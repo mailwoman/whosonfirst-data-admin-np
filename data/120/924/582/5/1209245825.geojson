@@ -29,6 +29,12 @@
     "lbl:bbox":"81.05426,29.17183,81.09426,29.21183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632295803536: \"3de5e439-15d0-4167-a9a1-1c4b3f54f2c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7936044
+        "gn:id":7936044,
+        "ovtr:id":"3de5e439-15d0-4167-a9a1-1c4b3f54f2c1"
     },
     "wof:country":"NP",
     "wof:geomhash":"be2e86e31729e0834b5bce1e2412309c",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209245825,
-    "wof:lastmodified":1566667640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rithagaun",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

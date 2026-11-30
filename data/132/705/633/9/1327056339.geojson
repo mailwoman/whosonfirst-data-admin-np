@@ -29,6 +29,12 @@
     "lbl:bbox":"81.5581,29.15092,81.5981,29.19092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647005248491: \"89a50066-a489-4a69-b5f9-7e358d9c71b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7958131
+        "gn:id":7958131,
+        "ovtr:id":"89a50066-a489-4a69-b5f9-7e358d9c71b8"
     },
     "wof:country":"NP",
     "wof:geomhash":"767b3d6340966dbc72072ed1d5225c26",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327056339,
-    "wof:lastmodified":1566663914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kot Bada",
     "wof:parent_id":1092048809,
     "wof:placetype":"locality",

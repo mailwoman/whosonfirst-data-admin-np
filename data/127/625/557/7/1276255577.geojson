@@ -29,6 +29,12 @@
     "lbl:bbox":"81.36156,29.32743,81.40156,29.36743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852169562236: \"c793ee47-a931-46ea-b506-e354eeeaa457\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002945
+        "gn:id":8002945,
+        "ovtr:id":"c793ee47-a931-46ea-b506-e354eeeaa457"
     },
     "wof:country":"NP",
     "wof:geomhash":"7a0db9ee1711286d467950dc6eb1b849",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276255577,
-    "wof:lastmodified":1566667006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khirpato",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

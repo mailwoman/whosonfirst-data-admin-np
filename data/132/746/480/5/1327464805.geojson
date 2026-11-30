@@ -29,6 +29,12 @@
     "lbl:bbox":"81.9928,28.36143,82.0328,28.40143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421384355916: \"0b81a5ce-b4b9-45e8-8d20-c58ca1a392e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989410
+        "gn:id":7989410,
+        "ovtr:id":"0b81a5ce-b4b9-45e8-8d20-c58ca1a392e8"
     },
     "wof:country":"NP",
     "wof:geomhash":"12723aa60b02e6a3c1b76eefce4edeae",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327464805,
-    "wof:lastmodified":1566663900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muregaira",
     "wof:parent_id":1092049579,
     "wof:placetype":"locality",

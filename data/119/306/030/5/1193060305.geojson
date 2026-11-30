@@ -29,6 +29,12 @@
     "lbl:bbox":"86.35597,27.28884,86.39597,27.32884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411503187841: \"b534a981-5461-47da-8096-d33a3e92268c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7975260
+        "gn:id":7975260,
+        "ovtr:id":"b534a981-5461-47da-8096-d33a3e92268c"
     },
     "wof:country":"NP",
     "wof:geomhash":"cbe27c3bf25f1fd79950ec757de6c864",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193060305,
-    "wof:lastmodified":1566668293,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kos Bhanjyang",
     "wof:parent_id":1092050225,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.37412,28.94334,81.41412,28.98334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191799735951: \"3269536a-4b3f-4252-97d8-006151df37f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940884
+        "gn:id":7940884,
+        "ovtr:id":"3269536a-4b3f-4252-97d8-006151df37f3"
     },
     "wof:country":"NP",
     "wof:geomhash":"d35909c515cac8ec2d98d3661948d7c6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259710021,
-    "wof:lastmodified":1566670953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ranikholagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

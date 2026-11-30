@@ -29,6 +29,12 @@
     "lbl:bbox":"83.37589,28.81814,83.41589,28.85814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919311754329: \"0fd3e979-f018-4e4a-b6c5-7caf9943c15b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7945518
+        "gn:id":7945518,
+        "ovtr:id":"0fd3e979-f018-4e4a-b6c5-7caf9943c15b"
     },
     "wof:country":"NP",
     "wof:geomhash":"dbf00cf22634bda01b2ade0daf92c960",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310231057,
-    "wof:lastmodified":1566669026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mukotgaun",
     "wof:parent_id":1092050349,
     "wof:placetype":"locality",

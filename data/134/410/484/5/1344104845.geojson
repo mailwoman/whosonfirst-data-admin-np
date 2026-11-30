@@ -29,6 +29,12 @@
     "lbl:bbox":"87.22619,27.55736,87.26619,27.59736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8694050481714: \"3faf64b3-ff6c-457b-833b-84ef641f2b14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990272
+        "gn:id":7990272,
+        "ovtr:id":"3faf64b3-ff6c-457b-833b-84ef641f2b14"
     },
     "wof:country":"NP",
     "wof:geomhash":"6e10e233bf06bf348f9f44906ee30707",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344104845,
-    "wof:lastmodified":1566665272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Narbugaun",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

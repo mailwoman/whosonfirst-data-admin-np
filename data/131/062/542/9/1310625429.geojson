@@ -29,6 +29,12 @@
     "lbl:bbox":"80.91397,29.31362,80.95397,29.35362",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658036107345: \"f22db840-2474-45c6-b39f-6858cf56e9b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7945810
+        "gn:id":7945810,
+        "ovtr:id":"f22db840-2474-45c6-b39f-6858cf56e9b8"
     },
     "wof:country":"NP",
     "wof:geomhash":"78187ea61445b63252f6faaaef3ee58f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310625429,
-    "wof:lastmodified":1566669157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dumarigaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

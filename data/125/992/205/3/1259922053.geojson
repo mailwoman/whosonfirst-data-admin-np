@@ -29,6 +29,12 @@
     "lbl:bbox":"85.31359,27.5355,85.35359,27.5755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919934428606: \"78559225-4ef5-4719-a639-69e8987c116e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965754
+        "gn:id":7965754,
+        "ovtr:id":"78559225-4ef5-4719-a639-69e8987c116e"
     },
     "wof:country":"NP",
     "wof:geomhash":"60e9ce5d3c0416fb26a39b3333ac59b8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259922053,
-    "wof:lastmodified":1566671046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chilaunedanda",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.63252,27.34361,87.67252,27.38361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664439273083: \"bb5390bc-6a25-4eef-aa6d-b9443bd972eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005524
+        "gn:id":8005524,
+        "ovtr:id":"bb5390bc-6a25-4eef-aa6d-b9443bd972eb"
     },
     "wof:country":"NP",
     "wof:geomhash":"9b3c5c5c4cdf7607fdca7606ed581003",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226684017,
-    "wof:lastmodified":1566671540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taribung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

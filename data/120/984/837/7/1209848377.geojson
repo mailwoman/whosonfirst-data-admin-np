@@ -29,6 +29,12 @@
     "lbl:bbox":"80.91028,29.52882,80.95028,29.56882",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247278299269: \"11fbb590-7320-4d01-aa33-70fdf0610e58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7987287
+        "gn:id":7987287,
+        "ovtr:id":"11fbb590-7320-4d01-aa33-70fdf0610e58"
     },
     "wof:country":"NP",
     "wof:geomhash":"1b8b4807be6e6778436848cd3f509622",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209848377,
-    "wof:lastmodified":1566667564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhamchaud",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

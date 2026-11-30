@@ -29,6 +29,12 @@
     "lbl:bbox":"81.66438,29.44152,81.70438,29.48152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858264707217: \"72dfb788-a801-4beb-b7b6-d19afbb579c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002061
+        "gn:id":8002061,
+        "ovtr:id":"72dfb788-a801-4beb-b7b6-d19afbb579c0"
     },
     "wof:country":"NP",
     "wof:geomhash":"fabb63a29e03a6acd0e78fa319a02a56",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293228749,
-    "wof:lastmodified":1566666069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dimargaun",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.28774,29.00494,81.32774,29.04494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425210797017: \"141bdb17-1063-4a5b-98fc-8392d5b17244\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7969050
+        "gn:id":7969050,
+        "ovtr:id":"141bdb17-1063-4a5b-98fc-8392d5b17244"
     },
     "wof:country":"NP",
     "wof:geomhash":"30ff43f86eee064a83c9d663d1200669",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259611401,
-    "wof:lastmodified":1566671032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kunwarbada",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

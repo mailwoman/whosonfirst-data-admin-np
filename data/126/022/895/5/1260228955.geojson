@@ -29,6 +29,12 @@
     "lbl:bbox":"87.38565,27.09829,87.42565,27.13829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964276367062: \"66928809-36f2-4b25-b907-2dbc4e112e4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8006200
+        "gn:id":8006200,
+        "ovtr:id":"66928809-36f2-4b25-b907-2dbc4e112e4d"
     },
     "wof:country":"NP",
     "wof:geomhash":"23135b397aa82b7a625fad954223a031",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260228955,
-    "wof:lastmodified":1566668755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Champhula",
     "wof:parent_id":1092050137,
     "wof:placetype":"locality",

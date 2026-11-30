@@ -29,6 +29,12 @@
     "lbl:bbox":"83.31947,28.95731,83.35947,28.99731",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895483023164: \"ae3a4c78-0296-4eac-9c23-f7b767aef9d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7945360
+        "gn:id":7945360,
+        "ovtr:id":"ae3a4c78-0296-4eac-9c23-f7b767aef9d5"
     },
     "wof:country":"NP",
     "wof:geomhash":"6242a5b1a669f322ccb74f5c765a7317",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276255369,
-    "wof:lastmodified":1566667017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhadgaun",
     "wof:parent_id":1092050349,
     "wof:placetype":"locality",

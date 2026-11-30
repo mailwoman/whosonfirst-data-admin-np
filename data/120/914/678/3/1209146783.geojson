@@ -29,6 +29,12 @@
     "lbl:bbox":"87.87005,27.31961,87.91005,27.35961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738162473655: \"a0c2ef5f-9dd4-492b-b246-f71b4ec7c14c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005346
+        "gn:id":8005346,
+        "ovtr:id":"a0c2ef5f-9dd4-492b-b246-f71b4ec7c14c"
     },
     "wof:country":"NP",
     "wof:geomhash":"6876f4bf11ff5ffa8fb84de29dcf4c44",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209146783,
-    "wof:lastmodified":1566667791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phanwatar",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.33699,29.34242,81.37699,29.38242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128776870062: \"c021fa6b-4141-4fdf-aaf6-dda870113ba3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002812
+        "gn:id":8002812,
+        "ovtr:id":"c021fa6b-4141-4fdf-aaf6-dda870113ba3"
     },
     "wof:country":"NP",
     "wof:geomhash":"48c6f188dd3265cfc4203aacb3a6cb49",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259407285,
-    "wof:lastmodified":1566670929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhanali",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

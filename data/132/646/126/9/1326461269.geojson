@@ -29,6 +29,12 @@
     "lbl:bbox":"81.57975,29.50562,81.61975,29.54562",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545698793389: \"89b5798e-1b3a-45f8-8282-1fd8ab3ef7a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8003513
+        "gn:id":8003513,
+        "ovtr:id":"89b5798e-1b3a-45f8-8282-1fd8ab3ef7a7"
     },
     "wof:country":"NP",
     "wof:geomhash":"f5423be9a820ebf1173f1dcf9043b714",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326461269,
-    "wof:lastmodified":1566664067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghodakot",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

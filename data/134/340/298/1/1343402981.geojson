@@ -29,6 +29,12 @@
     "lbl:bbox":"87.26419,26.48603,87.30419,26.52603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727457764055: \"582fcb2f-01ad-4b22-818e-b60bcbf599fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7969948
+        "gn:id":7969948,
+        "ovtr:id":"582fcb2f-01ad-4b22-818e-b60bcbf599fe"
     },
     "wof:country":"NP",
     "wof:geomhash":"58288e080fdd5c0b9928cd3649b02d84",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343402981,
-    "wof:lastmodified":1566664976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adarsha Nayantol",
     "wof:parent_id":1092048303,
     "wof:placetype":"locality",

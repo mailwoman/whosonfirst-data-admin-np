@@ -29,6 +29,12 @@
     "lbl:bbox":"87.80429,27.29769,87.84429,27.33769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133450241246: \"72e304c4-97bd-4ad3-accb-cd9e67ff4f6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005666
+        "gn:id":8005666,
+        "ovtr:id":"72e304c4-97bd-4ad3-accb-cd9e67ff4f6e"
     },
     "wof:country":"NP",
     "wof:geomhash":"ee339af05542f05b5f5eb514c1afdce1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327082325,
-    "wof:lastmodified":1566663351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madibung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

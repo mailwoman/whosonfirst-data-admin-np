@@ -29,6 +29,12 @@
     "lbl:bbox":"81.96975,29.75201,82.00975,29.79201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905374212730: \"dafd13be-274e-4a13-b9c1-a135797c8605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7950841
+        "gn:id":7950841,
+        "ovtr:id":"dafd13be-274e-4a13-b9c1-a135797c8605"
     },
     "wof:country":"NP",
     "wof:geomhash":"eb47ba5b77924b1d547f472f21c6c117",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1260106619,
-    "wof:lastmodified":1566668885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mastamandau",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

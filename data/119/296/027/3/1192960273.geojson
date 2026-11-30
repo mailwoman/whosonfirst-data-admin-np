@@ -29,6 +29,12 @@
     "lbl:bbox":"84.86564,28.06563,84.90564,28.10563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966049526235: \"499e9d56-96bb-4397-ae7e-e615ae52c650\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7941148
+        "gn:id":7941148,
+        "ovtr:id":"499e9d56-96bb-4397-ae7e-e615ae52c650"
     },
     "wof:country":"NP",
     "wof:geomhash":"da3a9bf82f7d3e7d49880052918b4419",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1192960273,
-    "wof:lastmodified":1566668459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mansire",
     "wof:parent_id":1092050661,
     "wof:placetype":"locality",

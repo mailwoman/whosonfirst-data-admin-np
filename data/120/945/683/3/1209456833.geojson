@@ -29,6 +29,12 @@
     "lbl:bbox":"87.72533,27.2787,87.76533,27.3187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047131465960: \"f0685663-61e1-4fa6-80ac-90a1938c05dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005732
+        "gn:id":8005732,
+        "ovtr:id":"f0685663-61e1-4fa6-80ac-90a1938c05dd"
     },
     "wof:country":"NP",
     "wof:geomhash":"f1dfdc8384b7ada84fb0867a21603ad3",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209456833,
-    "wof:lastmodified":1566668081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thumkigaun",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

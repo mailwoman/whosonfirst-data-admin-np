@@ -29,6 +29,12 @@
     "lbl:bbox":"87.17101,27.40121,87.21101,27.44121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021438077701: \"65d9b34d-7c3a-44d7-ab1e-b26fc1a130d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990119
+        "gn:id":7990119,
+        "ovtr:id":"65d9b34d-7c3a-44d7-ab1e-b26fc1a130d9"
     },
     "wof:country":"NP",
     "wof:geomhash":"43afa113bccff2a3fb1126b1e03e5a80",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343599095,
-    "wof:lastmodified":1566665004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gairipangma",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

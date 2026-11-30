@@ -29,6 +29,12 @@
     "lbl:bbox":"85.29255,27.58803,85.33255,27.62803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599344795017: \"cbd9982e-0bc6-4e0e-aa02-2d30ac881303\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965480
+        "gn:id":7965480,
+        "ovtr:id":"cbd9982e-0bc6-4e0e-aa02-2d30ac881303"
     },
     "wof:country":"NP",
     "wof:geomhash":"037949753baac68cb447e64f906c7bae",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343699795,
-    "wof:lastmodified":1566665110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatrigaun",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

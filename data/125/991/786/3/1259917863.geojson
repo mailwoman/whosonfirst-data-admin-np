@@ -29,6 +29,12 @@
     "lbl:bbox":"85.1169,26.86796,85.1569,26.90796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607718970496: \"392c498e-a433-42b1-ac9c-613c69cf4971\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8008802
+        "gn:id":8008802,
+        "ovtr:id":"392c498e-a433-42b1-ac9c-613c69cf4971"
     },
     "wof:country":"NP",
     "wof:geomhash":"7253de4c74643499e2386f4ab28aba5d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259917863,
-    "wof:lastmodified":1566670796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simraungadha",
     "wof:parent_id":1092048051,
     "wof:placetype":"locality",

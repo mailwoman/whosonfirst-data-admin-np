@@ -29,6 +29,12 @@
     "lbl:bbox":"81.03608,29.19674,81.07608,29.23674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298852130474: \"78c86c2b-2160-45f8-aef5-aeb323cc52f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947445
+        "gn:id":7947445,
+        "ovtr:id":"78c86c2b-2160-45f8-aef5-aeb323cc52f5"
     },
     "wof:country":"NP",
     "wof:geomhash":"0a8938f587d4cc04736350b41392ca50",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343485663,
-    "wof:lastmodified":1566664841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kattalkudi",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.4029,27.27809,85.4429,27.31809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587007731945: \"42fed6d1-5097-41f2-9c5e-a486e72288e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7968192
+        "gn:id":7968192,
+        "ovtr:id":"42fed6d1-5097-41f2-9c5e-a486e72288e9"
     },
     "wof:country":"NP",
     "wof:geomhash":"5e93d937440b501b8f75f436e34c6557",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343304017,
-    "wof:lastmodified":1566664541,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panchpandav",
     "wof:parent_id":1092049017,
     "wof:placetype":"locality",

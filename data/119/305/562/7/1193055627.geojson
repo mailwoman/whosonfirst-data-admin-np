@@ -29,6 +29,12 @@
     "lbl:bbox":"84.09956,28.02495,84.13956,28.06495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917356646351: \"ca988010-552b-469a-abce-d3f0ab0db378\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8003876
+        "gn:id":8003876,
+        "ovtr:id":"ca988010-552b-469a-abce-d3f0ab0db378"
     },
     "wof:country":"NP",
     "wof:geomhash":"e51f47c6a5a9f0b14209d2e129c1d4a6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193055627,
-    "wof:lastmodified":1566668426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamdi",
     "wof:parent_id":1092050053,
     "wof:placetype":"locality",

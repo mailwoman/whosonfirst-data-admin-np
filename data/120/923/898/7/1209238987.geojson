@@ -29,6 +29,12 @@
     "lbl:bbox":"82.6451,28.25407,82.6851,28.29407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782225701487: \"71640cb3-1b77-42d4-b087-6066f7e7cbec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7983840
+        "gn:id":7983840,
+        "ovtr:id":"71640cb3-1b77-42d4-b087-6066f7e7cbec"
     },
     "wof:country":"NP",
     "wof:geomhash":"579a1cad14085d478833437223a46681",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209238987,
-    "wof:lastmodified":1566667652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Satdobato",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.64107,29.47729,80.68107,29.51729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960671482836: \"82b9654e-0a36-4a6f-9534-7235d6513b82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7981417
+        "gn:id":7981417,
+        "ovtr:id":"82b9654e-0a36-4a6f-9534-7235d6513b82"
     },
     "wof:country":"NP",
     "wof:geomhash":"b0b8538dfeb5eeaffdbea4fb57adb41a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276791059,
-    "wof:lastmodified":1566667092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rautegaun",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

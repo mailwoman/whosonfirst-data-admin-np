@@ -29,6 +29,12 @@
     "lbl:bbox":"87.86813,27.383,87.90813,27.423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217343184512: \"b813699c-f5d3-43e8-8fd2-f197edece268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005194
+        "gn:id":8005194,
+        "ovtr:id":"b813699c-f5d3-43e8-8fd2-f197edece268"
     },
     "wof:country":"NP",
     "wof:geomhash":"031e2fd84f4cada174b71cebb0426c0a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225992589,
-    "wof:lastmodified":1566671661,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhupidanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

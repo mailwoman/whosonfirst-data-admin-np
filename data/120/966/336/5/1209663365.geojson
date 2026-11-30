@@ -29,6 +29,12 @@
     "lbl:bbox":"83.84929,27.87241,83.88929,27.91241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311236231761: \"5335f733-6919-48b0-8a3f-d59a98bfdfe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002021
+        "gn:id":8002021,
+        "ovtr:id":"5335f733-6919-48b0-8a3f-d59a98bfdfe5"
     },
     "wof:country":"NP",
     "wof:geomhash":"3643e8d72ab1acb113dcab752e74621c",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209663365,
-    "wof:lastmodified":1566667831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damchaur",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

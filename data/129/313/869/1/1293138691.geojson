@@ -29,6 +29,12 @@
     "lbl:bbox":"85.24254,27.34161,85.28254,27.38161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577897224335: \"bcda3e9d-5045-4049-98f9-754d7cd8bd7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7969269
+        "gn:id":7969269,
+        "ovtr:id":"bcda3e9d-5045-4049-98f9-754d7cd8bd7c"
     },
     "wof:country":"NP",
     "wof:geomhash":"cc6a4fd8705cc79250799c6dcd57f1a7",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293138691,
-    "wof:lastmodified":1566665998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hattisunde",
     "wof:parent_id":1092049017,
     "wof:placetype":"locality",

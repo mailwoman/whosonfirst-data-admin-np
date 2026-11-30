@@ -29,6 +29,12 @@
     "lbl:bbox":"87.62406,27.26674,87.66406,27.30674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423471876625: \"b2877fd8-5fc5-4ebf-922f-4970b7080796\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005402
+        "gn:id":8005402,
+        "ovtr:id":"b2877fd8-5fc5-4ebf-922f-4970b7080796"
     },
     "wof:country":"NP",
     "wof:geomhash":"03f1bc42b1d867369fa224a9a90da012",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226484097,
-    "wof:lastmodified":1566671872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chilangse",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

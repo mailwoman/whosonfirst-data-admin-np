@@ -29,6 +29,12 @@
     "lbl:bbox":"86.75628,26.46401,86.79628,26.50401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255579708593: \"520d84a3-ecf4-4399-9460-9c0e92b5f493\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991148
+        "gn:id":7991148,
+        "ovtr:id":"520d84a3-ecf4-4399-9460-9c0e92b5f493"
     },
     "wof:country":"NP",
     "wof:geomhash":"fbfb98be6bc6008551e0bc3e999e07b1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293338373,
-    "wof:lastmodified":1566666358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Launiyan",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

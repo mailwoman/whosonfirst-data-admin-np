@@ -29,6 +29,12 @@
     "lbl:bbox":"87.81637,27.40303,87.85637,27.44303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852959142128: \"bd3c03ef-0ff8-4aaa-9351-617988780eb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005328
+        "gn:id":8005328,
+        "ovtr:id":"bd3c03ef-0ff8-4aaa-9351-617988780eb6"
     },
     "wof:country":"NP",
     "wof:geomhash":"b351b1d1dcbf2e63b9fa6426bc124466",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310246615,
-    "wof:lastmodified":1566669004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khangdin",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

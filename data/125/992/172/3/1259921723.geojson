@@ -29,6 +29,12 @@
     "lbl:bbox":"87.8472,27.28669,87.8872,27.32669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640990489447: \"86924130-9370-462e-a14d-7744519ea2b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005641
+        "gn:id":8005641,
+        "ovtr:id":"86924130-9370-462e-a14d-7744519ea2b0"
     },
     "wof:country":"NP",
     "wof:geomhash":"d2866ac7daa75f2e1486ebfc7158a03d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259921723,
-    "wof:lastmodified":1566671049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sablakhu Bhanjyang",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

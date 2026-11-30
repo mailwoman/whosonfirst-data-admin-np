@@ -29,6 +29,12 @@
     "lbl:bbox":"87.89853,27.36126,87.93853,27.40126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145976302678: \"73527801-5f37-4883-9353-c1cc5ceb21d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005676
+        "gn:id":8005676,
+        "ovtr:id":"73527801-5f37-4883-9353-c1cc5ceb21d9"
     },
     "wof:country":"NP",
     "wof:geomhash":"2a44e252506940f77afcf177a942888a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276271997,
-    "wof:lastmodified":1566666732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiringtar",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

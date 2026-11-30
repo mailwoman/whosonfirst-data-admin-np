@@ -29,6 +29,12 @@
     "lbl:bbox":"80.69986,29.92593,80.73986,29.96593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194993044523: \"243124bb-38df-47e9-9fa0-5985d2540271\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940787
+        "gn:id":7940787,
+        "ovtr:id":"243124bb-38df-47e9-9fa0-5985d2540271"
     },
     "wof:country":"NP",
     "wof:geomhash":"e3dc75269f0a32fb0acfcb38be742f27",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326662897,
-    "wof:lastmodified":1566663706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parigaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"82.25259,28.91064,82.29259,28.95064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412783863586: \"da14abe0-6a10-4bf3-8d1e-a617b94d7830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7953664
+        "gn:id":7953664,
+        "ovtr:id":"da14abe0-6a10-4bf3-8d1e-a617b94d7830"
     },
     "wof:country":"NP",
     "wof:geomhash":"26ef09bc74cd8a7a88f350e4dc4bbb17",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1209033183,
-    "wof:lastmodified":1566667899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayala",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

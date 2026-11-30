@@ -29,6 +29,12 @@
     "lbl:bbox":"81.63926,28.01683,81.67926,28.05683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898135603532: \"72bdc0ae-acdc-430a-878f-610393b7e38c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8008444
+        "gn:id":8008444,
+        "ovtr:id":"72bdc0ae-acdc-430a-878f-610393b7e38c"
     },
     "wof:country":"NP",
     "wof:geomhash":"640fc610d3b4354bbd3b5635ddc17520",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343790051,
-    "wof:lastmodified":1566664829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gangarampurwa",
     "wof:parent_id":1092050297,
     "wof:placetype":"locality",

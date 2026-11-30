@@ -29,6 +29,12 @@
     "lbl:bbox":"81.32324,29.15941,81.36324,29.19941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315327894157: \"94d1e11f-165a-4953-bd49-0b3511ee38ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957897
+        "gn:id":7957897,
+        "ovtr:id":"94d1e11f-165a-4953-bd49-0b3511ee38ba"
     },
     "wof:country":"NP",
     "wof:geomhash":"a5b198c62ec8db9aa25f85b5a4cedc7a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343385491,
-    "wof:lastmodified":1566664492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhamigaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

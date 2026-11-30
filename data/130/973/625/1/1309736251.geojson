@@ -29,6 +29,12 @@
     "lbl:bbox":"81.07677,29.21732,81.11677,29.25732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235001275661: \"25c2e511-52a4-4a13-a6e0-5f81586bfa56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947465
+        "gn:id":7947465,
+        "ovtr:id":"25c2e511-52a4-4a13-a6e0-5f81586bfa56"
     },
     "wof:country":"NP",
     "wof:geomhash":"4487549067329b265a749c3ce9844d48",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309736251,
-    "wof:lastmodified":1566669942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thalagado",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

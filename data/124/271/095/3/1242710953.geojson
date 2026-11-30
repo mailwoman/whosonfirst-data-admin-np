@@ -29,6 +29,12 @@
     "lbl:bbox":"81.1828,28.97327,81.2228,29.01327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201220047370: \"96ba0668-ed07-417a-92ea-37980d7314e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7937417
+        "gn:id":7937417,
+        "ovtr:id":"96ba0668-ed07-417a-92ea-37980d7314e8"
     },
     "wof:country":"NP",
     "wof:geomhash":"ef5f7e29e029e30290bc36168d392171",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242710953,
-    "wof:lastmodified":1566670528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pallo Daunemora",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

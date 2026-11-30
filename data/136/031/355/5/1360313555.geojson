@@ -29,6 +29,12 @@
     "lbl:bbox":"80.39225,29.63702,80.43225,29.67702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121852516280: \"646d8fcc-34f2-4451-892b-c1a2afa8a4b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940670
+        "gn:id":7940670,
+        "ovtr:id":"646d8fcc-34f2-4451-892b-c1a2afa8a4b5"
     },
     "wof:country":"NP",
     "wof:geomhash":"fd872ade6cc79dd5c560999d8534f24c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360313555,
-    "wof:lastmodified":1566669606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gajegada",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

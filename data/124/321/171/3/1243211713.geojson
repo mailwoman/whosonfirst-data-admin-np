@@ -29,6 +29,12 @@
     "lbl:bbox":"83.14106,27.47108,83.18106,27.51108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380239059946: \"c64176ba-5680-4a45-bb84-7d9c1f76d513\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7959180
+        "gn:id":7959180,
+        "ovtr:id":"c64176ba-5680-4a45-bb84-7d9c1f76d513"
     },
     "wof:country":"NP",
     "wof:geomhash":"8252933389d844bdcd2cb8a1298988ec",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243211713,
-    "wof:lastmodified":1566670757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manakhoriya",
     "wof:parent_id":1092048259,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.08742,28.36938,81.12742,28.40938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672538416793: \"e9949f99-938c-453c-b4f3-d34ad87191e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009404
+        "gn:id":8009404,
+        "ovtr:id":"e9949f99-938c-453c-b4f3-d34ad87191e1"
     },
     "wof:country":"NP",
     "wof:geomhash":"d55d70547352ea001dffa230b66670ca",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1242999407,
-    "wof:lastmodified":1566670615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durga Nagar",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

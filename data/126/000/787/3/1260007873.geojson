@@ -29,6 +29,12 @@
     "lbl:bbox":"81.97703,29.20808,82.01703,29.24808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054083508569: \"bcc3fc9b-0fab-42f8-b3f9-7182cc8855b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955894
+        "gn:id":7955894,
+        "ovtr:id":"bcc3fc9b-0fab-42f8-b3f9-7182cc8855b1"
     },
     "wof:country":"NP",
     "wof:geomhash":"ed33b191bc81cde37f3958f6abebf4bb",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260007873,
-    "wof:lastmodified":1566668792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jogi Bada",
     "wof:parent_id":1092050797,
     "wof:placetype":"locality",

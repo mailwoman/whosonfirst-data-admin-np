@@ -29,6 +29,12 @@
     "lbl:bbox":"85.52011,27.5945,85.56011,27.6345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327043141013: \"66b966d7-6be9-48bf-8a56-0c514586e8ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7962905
+        "gn:id":7962905,
+        "ovtr:id":"66b966d7-6be9-48bf-8a56-0c514586e8ac"
     },
     "wof:country":"NP",
     "wof:geomhash":"0c03a8ca881caeaf018a0c5533990ff7",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343806193,
-    "wof:lastmodified":1566665456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shrikhandapur",
     "wof:parent_id":1092048887,
     "wof:placetype":"locality",

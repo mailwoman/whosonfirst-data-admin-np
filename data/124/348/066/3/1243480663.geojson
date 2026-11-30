@@ -29,6 +29,12 @@
     "lbl:bbox":"80.48309,29.71266,80.52309,29.75266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908269950034: \"07e0f1fe-a6e0-420b-982a-ac75516a35e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940487
+        "gn:id":7940487,
+        "ovtr:id":"07e0f1fe-a6e0-420b-982a-ac75516a35e9"
     },
     "wof:country":"NP",
     "wof:geomhash":"cbc2add9a55d0734344c6d7e994359e6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243480663,
-    "wof:lastmodified":1566670295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dholakholagaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

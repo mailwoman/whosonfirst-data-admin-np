@@ -29,6 +29,12 @@
     "lbl:bbox":"81.16842,29.19963,81.20842,29.23963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755273433378: \"26b3df0d-b28b-4bbb-aa48-7ee07a5d907a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8008276
+        "gn:id":8008276,
+        "ovtr:id":"26b3df0d-b28b-4bbb-aa48-7ee07a5d907a"
     },
     "wof:country":"NP",
     "wof:geomhash":"0c85aa9d85986cc2638792299b218ac1",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209239149,
-    "wof:lastmodified":1566667650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandesal",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

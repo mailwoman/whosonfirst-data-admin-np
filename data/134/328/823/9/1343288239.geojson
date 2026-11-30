@@ -29,6 +29,12 @@
     "lbl:bbox":"81.16914,28.50457,81.20914,28.54457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381411190415: \"73c8a713-4fbd-4581-b2c1-f0261650e515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009916
+        "gn:id":8009916,
+        "ovtr:id":"73c8a713-4fbd-4581-b2c1-f0261650e515"
     },
     "wof:country":"NP",
     "wof:geomhash":"c2083f464ad3477f103d6d6aeb9729fd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343288239,
-    "wof:lastmodified":1566665493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tikuligad",
     "wof:parent_id":1092048097,
     "wof:placetype":"locality",

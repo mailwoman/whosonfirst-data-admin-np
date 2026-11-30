@@ -29,6 +29,12 @@
     "lbl:bbox":"80.52595,29.81929,80.56595,29.85929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654587659411: \"83530ddd-fd05-4100-bac8-cfa146ccc03f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940563
+        "gn:id":7940563,
+        "ovtr:id":"83530ddd-fd05-4100-bac8-cfa146ccc03f"
     },
     "wof:country":"NP",
     "wof:geomhash":"0f1eefe932608fe4a6581f1c0e8f1ad6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209942887,
-    "wof:lastmodified":1566667940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khatilakot",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

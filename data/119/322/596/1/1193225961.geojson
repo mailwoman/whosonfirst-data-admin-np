@@ -29,6 +29,12 @@
     "lbl:bbox":"83.79822,28.25107,83.83822,28.29107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957024721756: \"5134467b-b45b-438b-8396-a1d925e52ae7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960280
+        "gn:id":7960280,
+        "ovtr:id":"5134467b-b45b-438b-8396-a1d925e52ae7"
     },
     "wof:country":"NP",
     "wof:geomhash":"93c107b5b3fe44ad49178bef6a8ae58b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193225961,
-    "wof:lastmodified":1566668373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talibang",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

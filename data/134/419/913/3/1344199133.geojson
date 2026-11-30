@@ -29,6 +29,12 @@
     "lbl:bbox":"84.55014,27.85906,84.59014,27.89906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065928013858: \"9d1c7dec-b1de-4907-ac87-045d982170bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7948930
+        "gn:id":7948930,
+        "ovtr:id":"9d1c7dec-b1de-4907-ac87-045d982170bc"
     },
     "wof:country":"NP",
     "wof:geomhash":"304cf254abb00a8626f3292a986576fa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344199133,
-    "wof:lastmodified":1566665234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gyajhadanda",
     "wof:parent_id":1092050351,
     "wof:placetype":"locality",

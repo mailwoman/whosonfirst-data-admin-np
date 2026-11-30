@@ -29,6 +29,12 @@
     "lbl:bbox":"87.36582,27.24508,87.40582,27.28508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319166211137: \"576f1f77-b38f-4230-be22-56d59a3bd1c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990252
+        "gn:id":7990252,
+        "ovtr:id":"576f1f77-b38f-4230-be22-56d59a3bd1c3"
     },
     "wof:country":"NP",
     "wof:geomhash":"56eb497b17d9bb06d38a9dd77ec9a3b0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226280363,
-    "wof:lastmodified":1566671245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganaunepani",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

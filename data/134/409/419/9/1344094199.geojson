@@ -29,6 +29,12 @@
     "lbl:bbox":"83.9265,28.30584,83.9665,28.34584",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548362012032: \"532605f5-0746-4975-86ba-4f21ea82c07f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960524
+        "gn:id":7960524,
+        "ovtr:id":"532605f5-0746-4975-86ba-4f21ea82c07f"
     },
     "wof:country":"NP",
     "wof:geomhash":"ac783cbbf40a4122e3f16e2d49d50e7b",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1344094199,
-    "wof:lastmodified":1566664736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghachok",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.29604,28.92579,81.33604,28.96579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675086828989: \"beccc40b-671d-44bc-8706-783c7a17de98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009518
+        "gn:id":8009518,
+        "ovtr:id":"beccc40b-671d-44bc-8706-783c7a17de98"
     },
     "wof:country":"NP",
     "wof:geomhash":"d49c3347cac036ef78553f5499c252dc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310237889,
-    "wof:lastmodified":1566669043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhurgaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"84.69675,27.5596,84.73675,27.5996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861791024878: \"6b3ba7ef-2933-4fab-94d4-eb6507dc056a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1283479
+        "gn:id":1283479,
+        "ovtr:id":"6b3ba7ef-2933-4fab-94d4-eb6507dc056a"
     },
     "wof:country":"NP",
     "wof:geomhash":"ef749df48b8ce618192c153aa3f3c684",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1327347971,
-    "wof:lastmodified":1566663927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dubichaur",
     "wof:parent_id":1092050101,
     "wof:placetype":"locality",

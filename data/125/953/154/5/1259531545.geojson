@@ -29,6 +29,12 @@
     "lbl:bbox":"87.63291,27.26775,87.67291,27.30775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498539916697: \"1202863d-599b-4b69-9e22-d3e668731a8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005396
+        "gn:id":8005396,
+        "ovtr:id":"1202863d-599b-4b69-9e22-d3e668731a8e"
     },
     "wof:country":"NP",
     "wof:geomhash":"1ab59869252c4f7b70add30859fe4254",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259531545,
-    "wof:lastmodified":1566670766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangegaun",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

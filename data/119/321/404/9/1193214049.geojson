@@ -29,6 +29,12 @@
     "lbl:bbox":"83.7878,28.297,83.8278,28.337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8990496382979: \"2a6a7449-e061-4fd9-b5c0-728ac9f89488\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7961007
+        "gn:id":7961007,
+        "ovtr:id":"2a6a7449-e061-4fd9-b5c0-728ac9f89488"
     },
     "wof:country":"NP",
     "wof:geomhash":"7e789df3aa3db9cbb24052b57221fe4c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193214049,
-    "wof:lastmodified":1566668708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanchok",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

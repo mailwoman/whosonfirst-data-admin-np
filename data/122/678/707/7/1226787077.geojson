@@ -29,6 +29,12 @@
     "lbl:bbox":"86.24148,26.71214,86.28148,26.75214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068400948591: \"d8ebb104-7ce1-4060-8827-f791245605e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7995826
+        "gn:id":7995826,
+        "ovtr:id":"d8ebb104-7ce1-4060-8827-f791245605e5"
     },
     "wof:country":"NP",
     "wof:geomhash":"276bc1de74277dc4e25325e762100356",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226787077,
-    "wof:lastmodified":1566671771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bisnupur",
     "wof:parent_id":1092050497,
     "wof:placetype":"locality",

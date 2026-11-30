@@ -29,6 +29,12 @@
     "lbl:bbox":"80.45995,29.62772,80.49995,29.66772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897017652392: \"1f65fed4-dfc0-460f-9605-b558824d293f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940906
+        "gn:id":7940906,
+        "ovtr:id":"1f65fed4-dfc0-460f-9605-b558824d293f"
     },
     "wof:country":"NP",
     "wof:geomhash":"03243130a7e4ef0b2e7f8297115d61fc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225970809,
-    "wof:lastmodified":1566671687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garadi",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

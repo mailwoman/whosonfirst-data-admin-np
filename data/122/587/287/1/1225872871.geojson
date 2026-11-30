@@ -29,6 +29,12 @@
     "lbl:bbox":"80.53779,29.63611,80.57779,29.67611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328796466255: \"b16d2ae1-6635-4fae-91f0-2bb407df2af0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7973040
+        "gn:id":7973040,
+        "ovtr:id":"b16d2ae1-6635-4fae-91f0-2bb407df2af0"
     },
     "wof:country":"NP",
     "wof:geomhash":"9c792f3cabeb5231e2b092f51dd2c859",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225872871,
-    "wof:lastmodified":1566671632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saungaun",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

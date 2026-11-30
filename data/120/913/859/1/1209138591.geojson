@@ -29,6 +29,12 @@
     "lbl:bbox":"80.21252,29.03202,80.25252,29.07202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650185741061: \"5750172c-b943-46f1-9ef1-39859d113d3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7936001
+        "gn:id":7936001,
+        "ovtr:id":"5750172c-b943-46f1-9ef1-39859d113d3f"
     },
     "wof:country":"NP",
     "wof:geomhash":"4348d636249407a078ae236f6286c2f2",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209138591,
-    "wof:lastmodified":1566667750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhadhigada",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"83.77225,28.18237,83.81225,28.22237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491033609314: \"f6dbfb97-0580-4995-91c0-fa150be45e14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002531
+        "gn:id":8002531,
+        "ovtr:id":"f6dbfb97-0580-4995-91c0-fa150be45e14"
     },
     "wof:country":"NP",
     "wof:geomhash":"567c08adc6ac83331439e82371a03c32",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1310347047,
-    "wof:lastmodified":1566669460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kothi",
     "wof:parent_id":1092050939,
     "wof:placetype":"locality",

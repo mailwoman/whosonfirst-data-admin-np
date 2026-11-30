@@ -26,6 +26,12 @@
     "lbl:bbox":"88.11348,26.74795,88.15348,26.78795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048484359127: \"397fe78a-f31d-492c-80aa-07a482b19b32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11601211
+        "gn:id":11601211,
+        "ovtr:id":"397fe78a-f31d-492c-80aa-07a482b19b32"
     },
     "wof:country":"NP",
     "wof:geomhash":"a62db9831210ac793c75de9713ff61b2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243564253,
-    "wof:lastmodified":1566670422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Syanjantar",
     "wof:parent_id":1092050367,
     "wof:placetype":"locality",

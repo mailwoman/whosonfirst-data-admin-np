@@ -29,6 +29,12 @@
     "lbl:bbox":"87.57526,27.41732,87.61526,27.45732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011372396917: \"fa4e0985-f252-42da-b48c-014e7262d0e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005771
+        "gn:id":8005771,
+        "ovtr:id":"fa4e0985-f252-42da-b48c-014e7262d0e6"
     },
     "wof:country":"NP",
     "wof:geomhash":"f6b1630c2d7cc7dcf832f4f36e3a1e85",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310343081,
-    "wof:lastmodified":1566669445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sundubodanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

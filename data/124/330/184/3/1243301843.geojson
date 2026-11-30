@@ -29,6 +29,12 @@
     "lbl:bbox":"85.82758,27.75121,85.86758,27.79121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137194644014: \"28f827b6-e0f8-4052-b3f9-1e0d08ee250a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7995095
+        "gn:id":7995095,
+        "ovtr:id":"28f827b6-e0f8-4052-b3f9-1e0d08ee250a"
     },
     "wof:country":"NP",
     "wof:geomhash":"c586695d7d35a64a47bd63c4f1fff441",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243301843,
-    "wof:lastmodified":1566670082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chimling",
     "wof:parent_id":1092049755,
     "wof:placetype":"locality",

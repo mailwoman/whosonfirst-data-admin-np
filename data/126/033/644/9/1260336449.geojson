@@ -29,6 +29,12 @@
     "lbl:bbox":"85.45121,27.63312,85.49121,27.67312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149834444525: \"7c856bfa-6d3b-46d9-b88d-e7f665d90a59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8010168
+        "gn:id":8010168,
+        "ovtr:id":"7c856bfa-6d3b-46d9-b88d-e7f665d90a59"
     },
     "wof:country":"NP",
     "wof:geomhash":"3278ad78c87dfd90dcfaa2e7e397bcad",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260336449,
-    "wof:lastmodified":1566668942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pwargaun",
     "wof:parent_id":1092048853,
     "wof:placetype":"locality",

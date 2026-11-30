@@ -29,6 +29,12 @@
     "lbl:bbox":"86.77643,26.46069,86.81643,26.50069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295205510254: \"420b9866-b34e-441b-bf3a-62a2394ad4cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991418
+        "gn:id":7991418,
+        "ovtr:id":"420b9866-b34e-441b-bf3a-62a2394ad4cd"
     },
     "wof:country":"NP",
     "wof:geomhash":"76d8ba20d910840effeee56515f3517a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242822445,
-    "wof:lastmodified":1566670487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakarpura",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

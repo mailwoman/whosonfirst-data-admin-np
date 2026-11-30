@@ -29,6 +29,12 @@
     "lbl:bbox":"84.84029,27.94474,84.88029,27.98474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116466818835: \"9852a826-1666-4cc6-b8ab-9c682fefcd58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7941642
+        "gn:id":7941642,
+        "ovtr:id":"9852a826-1666-4cc6-b8ab-9c682fefcd58"
     },
     "wof:country":"NP",
     "wof:geomhash":"5d5e3a83d4514e5d7dd414ba3ede459c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243492417,
-    "wof:lastmodified":1566670343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gola Bhanjyan",
     "wof:parent_id":1092050661,
     "wof:placetype":"locality",

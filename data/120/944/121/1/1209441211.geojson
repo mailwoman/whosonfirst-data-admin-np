@@ -29,6 +29,12 @@
     "lbl:bbox":"80.97691,29.168,81.01691,29.208",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185060486225: \"fef15491-30e5-4c84-80f8-2ccb8ac5974d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7945994
+        "gn:id":7945994,
+        "ovtr:id":"fef15491-30e5-4c84-80f8-2ccb8ac5974d"
     },
     "wof:country":"NP",
     "wof:geomhash":"f346d02af55c6990b179c01cf6d82fc0",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209441211,
-    "wof:lastmodified":1566668112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deukanda",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.24508,28.30549,81.28508,28.34549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808288856138: \"9c670d42-a904-4812-932d-4d3e3fe95ff5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009524
+        "gn:id":8009524,
+        "ovtr:id":"9c670d42-a904-4812-932d-4d3e3fe95ff5"
     },
     "wof:country":"NP",
     "wof:geomhash":"bce3888afa89affebbca2ae0af21f9cd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293227013,
-    "wof:lastmodified":1566666066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madhuban",
     "wof:parent_id":1092048097,
     "wof:placetype":"locality",

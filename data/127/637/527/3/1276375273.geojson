@@ -29,6 +29,12 @@
     "lbl:bbox":"87.71378,27.30113,87.75378,27.34113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162617538150: \"069ab725-e82d-4f51-822f-e7900155594e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005724
+        "gn:id":8005724,
+        "ovtr:id":"069ab725-e82d-4f51-822f-e7900155594e"
     },
     "wof:country":"NP",
     "wof:geomhash":"80cedacabc53a54a0da013022a7448d3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276375273,
-    "wof:lastmodified":1566667236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saramphu",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

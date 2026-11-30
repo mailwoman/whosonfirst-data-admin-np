@@ -29,6 +29,12 @@
     "lbl:bbox":"81.17487,28.56245,81.21487,28.60245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539024082037: \"2a7e9dea-0d88-42de-8665-1e860e51b9f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957325
+        "gn:id":7957325,
+        "ovtr:id":"2a7e9dea-0d88-42de-8665-1e860e51b9f2"
     },
     "wof:country":"NP",
     "wof:geomhash":"8bf48cf670a1d02bd9350a4c5be6d3a4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293713659,
-    "wof:lastmodified":1566665918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purba Khairiphant",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

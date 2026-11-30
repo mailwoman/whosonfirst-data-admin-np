@@ -29,6 +29,12 @@
     "lbl:bbox":"87.78868,27.28497,87.82868,27.32497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372700248022: \"505082d4-dd23-4385-9f99-a63d80461dea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005781
+        "gn:id":8005781,
+        "ovtr:id":"505082d4-dd23-4385-9f99-a63d80461dea"
     },
     "wof:country":"NP",
     "wof:geomhash":"2c4087621e780eb88d77d53cd91651cd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293049021,
-    "wof:lastmodified":1566666223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangatha",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

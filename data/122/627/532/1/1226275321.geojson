@@ -29,6 +29,12 @@
     "lbl:bbox":"82.13949,29.52327,82.17949,29.56327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796150329824: \"87880ce1-efc4-4623-bb51-b8747e9898c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":7971716,
+        "ovtr:id":"87880ce1-efc4-4623-bb51-b8747e9898c5",
         "wk:page":"Shree_Nagar%2C_Humla"
     },
     "wof:country":"NP",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226275321,
-    "wof:lastmodified":1566671349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shree Nagar",
     "wof:parent_id":1092048339,
     "wof:placetype":"locality",

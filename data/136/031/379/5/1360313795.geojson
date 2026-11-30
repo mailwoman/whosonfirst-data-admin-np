@@ -29,6 +29,12 @@
     "lbl:bbox":"80.23907,28.77776,80.27907,28.81776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643186422312: \"6650c081-d233-4fff-a969-4780ddd8dfc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7959052
+        "gn:id":7959052,
+        "ovtr:id":"6650c081-d233-4fff-a969-4780ddd8dfc7"
     },
     "wof:country":"NP",
     "wof:geomhash":"8085c3db5db2fc91b004de39673fda1f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360313795,
-    "wof:lastmodified":1566669612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beldandi Chok",
     "wof:parent_id":1092048227,
     "wof:placetype":"locality",

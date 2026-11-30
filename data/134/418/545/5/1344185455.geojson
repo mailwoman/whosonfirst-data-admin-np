@@ -29,6 +29,12 @@
     "lbl:bbox":"80.96474,29.14435,81.00474,29.18435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861329585122: \"ec04ab0c-656a-42bc-9659-8842b3919b4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7945987
+        "gn:id":7945987,
+        "ovtr:id":"ec04ab0c-656a-42bc-9659-8842b3919b4f"
     },
     "wof:country":"NP",
     "wof:geomhash":"453bdd2e78435703f7fb813c3ce05fe5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344185455,
-    "wof:lastmodified":1566665334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapadigaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

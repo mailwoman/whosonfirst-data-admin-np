@@ -29,6 +29,12 @@
     "lbl:bbox":"82.7058,28.23089,82.7458,28.27089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194501887348: \"3b9c1756-8839-4870-9043-489eb4951951\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7984124
+        "gn:id":7984124,
+        "ovtr:id":"3b9c1756-8839-4870-9043-489eb4951951"
     },
     "wof:country":"NP",
     "wof:geomhash":"55fa2d2c5e5e6d88ab87d9fcb0de2a46",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360210937,
-    "wof:lastmodified":1566669711,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagubang",
     "wof:parent_id":1092049455,
     "wof:placetype":"locality",

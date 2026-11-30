@@ -29,6 +29,12 @@
     "lbl:bbox":"87.57794,27.34293,87.61794,27.38293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097930337899: \"d737dac7-dc71-42bf-9b38-19260bb0afba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005033
+        "gn:id":8005033,
+        "ovtr:id":"d737dac7-dc71-42bf-9b38-19260bb0afba"
     },
     "wof:country":"NP",
     "wof:geomhash":"d59a090b883ac0308d74b3a5075a693b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326778735,
-    "wof:lastmodified":1566664095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telebung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

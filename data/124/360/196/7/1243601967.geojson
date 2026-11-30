@@ -29,6 +29,12 @@
     "lbl:bbox":"83.36377,28.61053,83.40377,28.65053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409107861682: \"6e3f4cbe-1918-4ade-9c0a-bfb51644ac34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7972309
+        "gn:id":7972309,
+        "ovtr:id":"6e3f4cbe-1918-4ade-9c0a-bfb51644ac34"
     },
     "wof:country":"NP",
     "wof:geomhash":"bab1f4cb60fe310a7e58685f8067e347",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243601967,
-    "wof:lastmodified":1566670458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dobhankharka",
     "wof:parent_id":1092049089,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.27515,26.77621,87.31515,26.81621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985981685221: \"da30db03-1a64-4184-9912-189c05200cc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7997710
+        "gn:id":7997710,
+        "ovtr:id":"da30db03-1a64-4184-9912-189c05200cc9"
     },
     "wof:country":"NP",
     "wof:geomhash":"5af42ce2be1c9c5bf763ac25cc2a6c6d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259921731,
-    "wof:lastmodified":1566671048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Langhalichok",
     "wof:parent_id":1092049923,
     "wof:placetype":"locality",

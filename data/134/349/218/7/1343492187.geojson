@@ -29,6 +29,12 @@
     "lbl:bbox":"81.7903,29.50631,81.8303,29.54631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591711800872: \"85774e13-6a17-4183-909c-a14aed2053df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7971440
+        "gn:id":7971440,
+        "ovtr:id":"85774e13-6a17-4183-909c-a14aed2053df"
     },
     "wof:country":"NP",
     "wof:geomhash":"edad0122e73b69531c06d62c72ec4af5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343492187,
-    "wof:lastmodified":1566664917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tham Lek",
     "wof:parent_id":1092048339,
     "wof:placetype":"locality",

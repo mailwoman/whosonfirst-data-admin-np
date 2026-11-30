@@ -29,6 +29,12 @@
     "lbl:bbox":"80.54186,29.50202,80.58186,29.54202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324256610067: \"fca5750f-aa95-427a-999c-9d8eabc70eb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7977122
+        "gn:id":7977122,
+        "ovtr:id":"fca5750f-aa95-427a-999c-9d8eabc70eb0"
     },
     "wof:country":"NP",
     "wof:geomhash":"f5b58e947ae8a1ca8773dce9c3c56ec8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327058115,
-    "wof:lastmodified":1566663908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangsalla",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

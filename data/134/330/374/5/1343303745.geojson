@@ -29,6 +29,12 @@
     "lbl:bbox":"86.5636,26.51612,86.6036,26.55612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446386294103: \"b6bd841d-e335-478e-9893-f47626821210\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991104
+        "gn:id":7991104,
+        "ovtr:id":"b6bd841d-e335-478e-9893-f47626821210"
     },
     "wof:country":"NP",
     "wof:geomhash":"2a41a809f354d4efa127a6d3658b7d3b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343303745,
-    "wof:lastmodified":1566664563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khadakpur",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

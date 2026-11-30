@@ -29,6 +29,12 @@
     "lbl:bbox":"81.19835,29.17402,81.23835,29.21402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454514179935: \"c96ff88a-b8a5-4389-be8c-1d41a306ea16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7953037
+        "gn:id":7953037,
+        "ovtr:id":"c96ff88a-b8a5-4389-be8c-1d41a306ea16"
     },
     "wof:country":"NP",
     "wof:geomhash":"3d78dcfaa21384c8f2cd89db67afdd59",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343986211,
-    "wof:lastmodified":1566664514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baskholagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

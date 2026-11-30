@@ -29,6 +29,12 @@
     "lbl:bbox":"87.90237,27.27076,87.94237,27.31076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8559716616585: \"bf6f5413-f1aa-49b5-8843-f39cac38ff3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005001
+        "gn:id":8005001,
+        "ovtr:id":"bf6f5413-f1aa-49b5-8843-f39cac38ff3c"
     },
     "wof:country":"NP",
     "wof:geomhash":"4d3c1e2e3e38212a3f0326ea00c30c32",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343303817,
-    "wof:lastmodified":1566664564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buduksing",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.69916,27.3452,87.73916,27.3852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8083268006505: \"c6df17ea-f930-498b-a89f-b5e2c212ef5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005104
+        "gn:id":8005104,
+        "ovtr:id":"c6df17ea-f930-498b-a89f-b5e2c212ef5d"
     },
     "wof:country":"NP",
     "wof:geomhash":"f24aac9f8b563b1fbabb5ad5d7c4bfd4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293332363,
-    "wof:lastmodified":1566666353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhotegaun",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

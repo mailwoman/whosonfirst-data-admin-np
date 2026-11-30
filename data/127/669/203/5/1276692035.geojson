@@ -29,6 +29,12 @@
     "lbl:bbox":"81.06004,29.17406,81.10004,29.21406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664260089090: \"bb70a348-302c-4954-a1ce-926c33218ddc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7935832
+        "gn:id":7935832,
+        "ovtr:id":"bb70a348-302c-4954-a1ce-926c33218ddc"
     },
     "wof:country":"NP",
     "wof:geomhash":"aad002de7a30090c4009befed9a108ac",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276692035,
-    "wof:lastmodified":1566666795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amattebada",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

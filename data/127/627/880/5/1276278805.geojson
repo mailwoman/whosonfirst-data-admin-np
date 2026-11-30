@@ -29,6 +29,12 @@
     "lbl:bbox":"85.97154,27.2029,86.01154,27.2429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071891269853: \"fe09f793-ba56-4e23-80b6-52fd0678bc66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993850
+        "gn:id":7993850,
+        "ovtr:id":"fe09f793-ba56-4e23-80b6-52fd0678bc66"
     },
     "wof:country":"NP",
     "wof:geomhash":"f66f296f8ad7cf2f2b3557e95f8526e9",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1276278805,
-    "wof:lastmodified":1566666716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shikharpur",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

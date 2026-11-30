@@ -29,6 +29,12 @@
     "lbl:bbox":"87.52166,27.31982,87.56166,27.35982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799170093128: \"dad00fd7-4e4e-491a-a23f-68c02f458744\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005578
+        "gn:id":8005578,
+        "ovtr:id":"dad00fd7-4e4e-491a-a23f-68c02f458744"
     },
     "wof:country":"NP",
     "wof:geomhash":"e46faa30291691b13ce229ae743597db",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277124835,
-    "wof:lastmodified":1566666944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manedanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

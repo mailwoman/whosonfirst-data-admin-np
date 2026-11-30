@@ -29,6 +29,12 @@
     "lbl:bbox":"87.57925,27.37443,87.61925,27.41443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927945202679: \"d2d4b066-493f-4cdc-8d5d-d46923d7b3b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005305
+        "gn:id":8005305,
+        "ovtr:id":"d2d4b066-493f-4cdc-8d5d-d46923d7b3b6"
     },
     "wof:country":"NP",
     "wof:geomhash":"ae50e248f6b48bec178dab7426639d35",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259731559,
-    "wof:lastmodified":1566671109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Awajundanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

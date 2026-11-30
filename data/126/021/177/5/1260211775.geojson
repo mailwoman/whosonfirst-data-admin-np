@@ -29,6 +29,12 @@
     "lbl:bbox":"82.48446,28.49042,82.52446,28.53042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440419831290: \"11e57862-3428-4e03-be40-b32b5a4c8b62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7984193
+        "gn:id":7984193,
+        "ovtr:id":"11e57862-3428-4e03-be40-b32b5a4c8b62"
     },
     "wof:country":"NP",
     "wof:geomhash":"b23a7eaf7da3f32b7d272554efb8e459",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260211775,
-    "wof:lastmodified":1566668908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jumle Pokhari",
     "wof:parent_id":1092049455,
     "wof:placetype":"locality",

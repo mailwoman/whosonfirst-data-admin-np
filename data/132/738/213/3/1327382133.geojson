@@ -29,6 +29,12 @@
     "lbl:bbox":"87.95578,27.24092,87.99578,27.28092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261499925844: \"605b5599-80e4-472c-884b-68ec53d22e4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7977273
+        "gn:id":7977273,
+        "ovtr:id":"605b5599-80e4-472c-884b-68ec53d22e4b"
     },
     "wof:country":"NP",
     "wof:geomhash":"b5d85b742d9187d510c3749725194eb2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327382133,
-    "wof:lastmodified":1566663452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samarjung",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

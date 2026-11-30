@@ -29,6 +29,12 @@
     "lbl:bbox":"81.02467,28.52506,81.06467,28.56506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289238618561: \"cb06eeb4-fdff-426d-b415-e1a353f4130f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7956718
+        "gn:id":7956718,
+        "ovtr:id":"cb06eeb4-fdff-426d-b415-e1a353f4130f"
     },
     "wof:country":"NP",
     "wof:geomhash":"6e8f246c249a3527198e403c24df09e9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293226887,
-    "wof:lastmodified":1566666068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasanapur",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

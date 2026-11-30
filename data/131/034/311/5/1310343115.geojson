@@ -29,6 +29,12 @@
     "lbl:bbox":"87.6785,27.28748,87.7185,27.32748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120257301144: \"1ce1e3ac-138a-43fa-964f-0c6222d81e76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005378
+        "gn:id":8005378,
+        "ovtr:id":"1ce1e3ac-138a-43fa-964f-0c6222d81e76"
     },
     "wof:country":"NP",
     "wof:geomhash":"9949046c259e74575831adcb04f82557",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310343115,
-    "wof:lastmodified":1566669467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yanglapu",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

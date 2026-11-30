@@ -29,6 +29,12 @@
     "lbl:bbox":"87.84292,27.30612,87.88292,27.34612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614170660589: \"f65d45ed-d8cd-4df0-bccc-a646b202a3b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005279
+        "gn:id":8005279,
+        "ovtr:id":"f65d45ed-d8cd-4df0-bccc-a646b202a3b9"
     },
     "wof:country":"NP",
     "wof:geomhash":"95be50f5db4f82fffa3a36845a69c7e7",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259430765,
-    "wof:lastmodified":1566671169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yangkhapa",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

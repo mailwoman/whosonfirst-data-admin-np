@@ -29,6 +29,12 @@
     "lbl:bbox":"85.60739,27.28443,85.64739,27.32443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977261319894: \"d7964a92-1be8-40c7-bd5a-bf1ef08a61f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993321
+        "gn:id":7993321,
+        "ovtr:id":"d7964a92-1be8-40c7-bd5a-bf1ef08a61f2"
     },
     "wof:country":"NP",
     "wof:geomhash":"c42f4d2e4738579c543dd0d003441965",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327382283,
-    "wof:lastmodified":1566663440,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thakaldanda",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.652,28.03775,81.692,28.07775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865387075996: \"671beab2-b9b9-4316-bd80-c06d7089be56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8008449
+        "gn:id":8008449,
+        "ovtr:id":"671beab2-b9b9-4316-bd80-c06d7089be56"
     },
     "wof:country":"NP",
     "wof:geomhash":"bd7fe4eba0c4e67175211bdd4c740f89",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327166821,
-    "wof:lastmodified":1566664391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kigariyanpurwa",
     "wof:parent_id":1092050297,
     "wof:placetype":"locality",

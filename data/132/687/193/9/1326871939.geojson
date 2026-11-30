@@ -29,6 +29,12 @@
     "lbl:bbox":"87.86616,27.24022,87.90616,27.28022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719427386694: \"4984406a-eb3f-49d9-ab09-b0dc34575e79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7977693
+        "gn:id":7977693,
+        "ovtr:id":"4984406a-eb3f-49d9-ab09-b0dc34575e79"
     },
     "wof:country":"NP",
     "wof:geomhash":"7d6d2a3b9d6b8075e6284692a8f6400e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326871939,
-    "wof:lastmodified":1566663580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oyam Bhanjyang",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

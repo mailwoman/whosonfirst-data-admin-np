@@ -29,6 +29,12 @@
     "lbl:bbox":"83.76763,28.39449,83.80763,28.43449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613955264877: \"3d862ff6-e9d6-46ae-b17f-576361cbfd81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960574
+        "gn:id":7960574,
+        "ovtr:id":"3d862ff6-e9d6-46ae-b17f-576361cbfd81"
     },
     "wof:country":"NP",
     "wof:geomhash":"fe3373df36f5685196c284341e027bda",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293431395,
-    "wof:lastmodified":1566666536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ghurjung",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

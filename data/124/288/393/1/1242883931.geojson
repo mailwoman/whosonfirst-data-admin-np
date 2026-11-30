@@ -26,6 +26,12 @@
     "lbl:bbox":"86.42503,27.19502,86.46503,27.23502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401606386081: \"36ffefff-5c72-4183-99d6-06f2fa1acbf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1283073,
+        "ovtr:id":"36ffefff-5c72-4183-99d6-06f2fa1acbf2",
         "wk:page":"Manebhanjyang"
     },
     "wof:country":"NP",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242883931,
-    "wof:lastmodified":1566670143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mane Bhanjyan",
     "wof:parent_id":1092050225,
     "wof:placetype":"locality",

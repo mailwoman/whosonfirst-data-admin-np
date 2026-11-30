@@ -29,6 +29,12 @@
     "lbl:bbox":"85.36464,27.60605,85.40464,27.64605",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510744510183: \"d3da39ef-c502-4ee2-8eee-b0e1517c8282\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965705
+        "gn:id":7965705,
+        "ovtr:id":"d3da39ef-c502-4ee2-8eee-b0e1517c8282"
     },
     "wof:country":"NP",
     "wof:geomhash":"6d41aacfe12fdff01eae478e243cbc1b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225982491,
-    "wof:lastmodified":1566671717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Padaligaun",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

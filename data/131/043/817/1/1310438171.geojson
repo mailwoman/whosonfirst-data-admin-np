@@ -29,6 +29,12 @@
     "lbl:bbox":"81.86139,29.60331,81.90139,29.64331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328048637973: \"ef300b93-ee43-4d03-9520-e2ad3438d4cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7971377
+        "gn:id":7971377,
+        "ovtr:id":"ef300b93-ee43-4d03-9520-e2ad3438d4cc"
     },
     "wof:country":"NP",
     "wof:geomhash":"05f55c2ba04d2058c1512ed7acb41446",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310438171,
-    "wof:lastmodified":1566669341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhamgaun",
     "wof:parent_id":1092048339,
     "wof:placetype":"locality",

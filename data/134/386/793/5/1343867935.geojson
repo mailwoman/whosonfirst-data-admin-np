@@ -26,6 +26,12 @@
     "lbl:bbox":"85.46581,27.29496,85.50581,27.33496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177686625177: \"240a453c-5402-4210-8497-d85cce2301b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1283347,
+        "ovtr:id":"240a453c-5402-4210-8497-d85cce2301b6",
         "wk:page":"Hariharpur_Gadhi"
     },
     "wof:country":"NP",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1343867935,
-    "wof:lastmodified":1566665501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hariharpur Gadhi",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.9496,29.33407,81.9896,29.37407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431785361663: \"f04362e1-252b-4928-add1-ffb56c7d4af0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955683
+        "gn:id":7955683,
+        "ovtr:id":"f04362e1-252b-4928-add1-ffb56c7d4af0"
     },
     "wof:country":"NP",
     "wof:geomhash":"ea8e0af1a7cfd90ed096fc51380c4c6a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360110821,
-    "wof:lastmodified":1566669659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ranukhana",
     "wof:parent_id":1092050797,
     "wof:placetype":"locality",

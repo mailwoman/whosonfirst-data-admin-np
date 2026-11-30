@@ -29,6 +29,12 @@
     "lbl:bbox":"80.56054,29.81472,80.60054,29.85472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126753036795: \"6f82101d-ac62-4151-8d48-ec0ce26ed679\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940544
+        "gn:id":7940544,
+        "ovtr:id":"6f82101d-ac62-4151-8d48-ec0ce26ed679"
     },
     "wof:country":"NP",
     "wof:geomhash":"fc54296c45546f70738bf586a66505f8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293325465,
-    "wof:lastmodified":1566666267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badaligaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

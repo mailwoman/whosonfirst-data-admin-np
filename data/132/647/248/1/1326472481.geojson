@@ -29,6 +29,12 @@
     "lbl:bbox":"85.46586,27.66338,85.50586,27.70338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095201125040: \"b2b242fc-817f-461a-96b7-e993caacf2dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8010305
+        "gn:id":8010305,
+        "ovtr:id":"b2b242fc-817f-461a-96b7-e993caacf2dd"
     },
     "wof:country":"NP",
     "wof:geomhash":"f9028579892e5ec634cef109c3c4c21e",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1326472481,
-    "wof:lastmodified":1566664027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karkigaun",
     "wof:parent_id":1092048853,
     "wof:placetype":"locality",

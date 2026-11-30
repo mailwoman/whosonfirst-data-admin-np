@@ -29,6 +29,12 @@
     "lbl:bbox":"80.82866,29.53833,80.86866,29.57833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534416225783: \"7ba2fa0c-99c8-444d-ab1b-883214323280\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992999
+        "gn:id":7992999,
+        "ovtr:id":"7ba2fa0c-99c8-444d-ab1b-883214323280"
     },
     "wof:country":"NP",
     "wof:geomhash":"503ba21efa016fbe27868546185ee73a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243200369,
-    "wof:lastmodified":1566670631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sindhekharka",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

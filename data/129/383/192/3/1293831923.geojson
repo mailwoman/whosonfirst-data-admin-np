@@ -29,6 +29,12 @@
     "lbl:bbox":"87.64798,27.39222,87.68798,27.43222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012607801986: \"efd2bfdd-1408-4469-807f-b2dcec31268c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005221
+        "gn:id":8005221,
+        "ovtr:id":"efd2bfdd-1408-4469-807f-b2dcec31268c"
     },
     "wof:country":"NP",
     "wof:geomhash":"7db446b5bcdb4889f704ea4bab48299c",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293831923,
-    "wof:lastmodified":1566665833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Subbagaun",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

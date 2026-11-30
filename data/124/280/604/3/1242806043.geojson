@@ -29,6 +29,12 @@
     "lbl:bbox":"82.25841,28.08684,82.29841,28.12684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802747822772: \"9686e05e-c28c-4d87-a7e1-08e3f7cf9acf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7939854
+        "gn:id":7939854,
+        "ovtr:id":"9686e05e-c28c-4d87-a7e1-08e3f7cf9acf"
     },
     "wof:country":"NP",
     "wof:geomhash":"472402d7e7183267ee15e19526793a00",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242806043,
-    "wof:lastmodified":1566670128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayangaun",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

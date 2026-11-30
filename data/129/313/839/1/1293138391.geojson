@@ -29,6 +29,12 @@
     "lbl:bbox":"87.77528,27.35212,87.81528,27.39212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008781813240: \"9f3f1447-243e-4352-b39b-4067f123ea29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005648
+        "gn:id":8005648,
+        "ovtr:id":"9f3f1447-243e-4352-b39b-4067f123ea29"
     },
     "wof:country":"NP",
     "wof:geomhash":"42a9fe52e77cfd4fe33fa10cf6a0f059",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293138391,
-    "wof:lastmodified":1566666016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hinchhebung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.9722,28.43469,81.0122,28.47469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774835870859: \"4de97265-92aa-4142-8234-9253d5d55ad7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7956879
+        "gn:id":7956879,
+        "ovtr:id":"4de97265-92aa-4142-8234-9253d5d55ad7"
     },
     "wof:country":"NP",
     "wof:geomhash":"6d62ad0438a0fe8aba0aae18a4e3685c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243290191,
-    "wof:lastmodified":1566670678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kauwa Kheda",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

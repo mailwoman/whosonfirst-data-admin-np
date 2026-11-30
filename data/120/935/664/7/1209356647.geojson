@@ -29,6 +29,12 @@
     "lbl:bbox":"87.59944,27.37961,87.63944,27.41961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300756978036: \"a6ffb9a4-27f0-489d-9449-00e3bfb4beef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005154
+        "gn:id":8005154,
+        "ovtr:id":"a6ffb9a4-27f0-489d-9449-00e3bfb4beef"
     },
     "wof:country":"NP",
     "wof:geomhash":"978d84ff307e7f94dc1d60a048e60dde",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209356647,
-    "wof:lastmodified":1566667870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakhagaun",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

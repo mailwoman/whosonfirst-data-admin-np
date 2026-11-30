@@ -29,6 +29,12 @@
     "lbl:bbox":"85.85171,27.0263,85.89171,27.0663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686925116897: \"61fec5aa-c592-4a51-ba2c-a0b05bb59cfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967505
+        "gn:id":7967505,
+        "ovtr:id":"61fec5aa-c592-4a51-ba2c-a0b05bb59cfd"
     },
     "wof:country":"NP",
     "wof:geomhash":"d6cace381e33694bb67afb3ccdebbb22",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209256791,
-    "wof:lastmodified":1566667734,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beldanda",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

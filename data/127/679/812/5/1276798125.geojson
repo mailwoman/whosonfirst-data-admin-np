@@ -29,6 +29,12 @@
     "lbl:bbox":"81.39134,29.06694,81.43134,29.10694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365306992484: \"88c023b9-5c11-4ffc-9c8c-c950674de59e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947183
+        "gn:id":7947183,
+        "ovtr:id":"88c023b9-5c11-4ffc-9c8c-c950674de59e"
     },
     "wof:country":"NP",
     "wof:geomhash":"eb4a8d9f7f38b8f0db959257bd3fc693",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276798125,
-    "wof:lastmodified":1566667106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khuwa Pandanda",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

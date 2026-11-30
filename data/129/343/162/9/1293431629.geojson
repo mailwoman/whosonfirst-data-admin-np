@@ -29,6 +29,12 @@
     "lbl:bbox":"87.61189,27.49423,87.65189,27.53423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971246232116: \"657b996d-5613-4368-b175-b49250cd1ad2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005604
+        "gn:id":8005604,
+        "ovtr:id":"657b996d-5613-4368-b175-b49250cd1ad2"
     },
     "wof:country":"NP",
     "wof:geomhash":"614ddfc50041bb93731f8977e87c5247",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293431629,
-    "wof:lastmodified":1566666529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dalaicha",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

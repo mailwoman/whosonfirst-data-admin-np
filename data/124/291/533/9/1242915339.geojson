@@ -29,6 +29,12 @@
     "lbl:bbox":"87.29135,27.54828,87.33135,27.58828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252878749200: \"219c0b40-5d36-48bd-ae68-80242fec4bb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990397
+        "gn:id":7990397,
+        "ovtr:id":"219c0b40-5d36-48bd-ae68-80242fec4bb2"
     },
     "wof:country":"NP",
     "wof:geomhash":"e5c4f5dfae48a07141cc19c917c77d1f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242915339,
-    "wof:lastmodified":1566670553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gadhidanda",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

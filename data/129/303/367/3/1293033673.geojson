@@ -29,6 +29,12 @@
     "lbl:bbox":"81.26572,29.26162,81.30572,29.30162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622371359460: \"ba45b0e5-4f11-41a7-ac0a-2bba4ac4754d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8007270
+        "gn:id":8007270,
+        "ovtr:id":"ba45b0e5-4f11-41a7-ac0a-2bba4ac4754d"
     },
     "wof:country":"NP",
     "wof:geomhash":"43698bfba043dfe97d0e7b2a59d265c2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293033673,
-    "wof:lastmodified":1566666180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baramkapda",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

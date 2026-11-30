@@ -29,6 +29,12 @@
     "lbl:bbox":"85.26122,28.09864,85.30122,28.13864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657749733584: \"cca30d7e-5525-495a-9f4a-1cfce7d6b0f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7982167
+        "gn:id":7982167,
+        "ovtr:id":"cca30d7e-5525-495a-9f4a-1cfce7d6b0f5"
     },
     "wof:country":"NP",
     "wof:geomhash":"a457bf808870fd58de2111e06f1ba369",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276697809,
-    "wof:lastmodified":1566666814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hakubesi",
     "wof:parent_id":1092048409,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.81414,27.73741,85.85414,27.77741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113861402209: \"3ef2c10e-0653-4ab5-bfef-b43712946201\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7995099
+        "gn:id":7995099,
+        "ovtr:id":"3ef2c10e-0653-4ab5-bfef-b43712946201"
     },
     "wof:country":"NP",
     "wof:geomhash":"8a7e0b0835f44d1589cd197e3390dfaa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193202055,
-    "wof:lastmodified":1566668481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khadichaur",
     "wof:parent_id":1092049755,
     "wof:placetype":"locality",

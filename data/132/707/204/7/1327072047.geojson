@@ -29,6 +29,12 @@
     "lbl:bbox":"85.9,27.22857,85.94,27.26857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8844741532268: \"14656b58-0cfc-469b-aeca-62c8d6ef41f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993207
+        "gn:id":7993207,
+        "ovtr:id":"14656b58-0cfc-469b-aeca-62c8d6ef41f9"
     },
     "wof:country":"NP",
     "wof:geomhash":"4f51ff612a6c86eb890c3c7271e5a327",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327072047,
-    "wof:lastmodified":1566663470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pokhrelgaun",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

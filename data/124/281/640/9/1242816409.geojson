@@ -29,6 +29,12 @@
     "lbl:bbox":"86.8367,27.50884,86.8767,27.54884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534722064394: \"d01d48d5-a677-41bf-a5ab-36e436960592\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7996584
+        "gn:id":7996584,
+        "ovtr:id":"d01d48d5-a677-41bf-a5ab-36e436960592"
     },
     "wof:country":"NP",
     "wof:geomhash":"c4a2f7ecb4111f424b38be31daf3fca7",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242816409,
-    "wof:lastmodified":1566670181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Papelung",
     "wof:parent_id":1092049841,
     "wof:placetype":"locality",

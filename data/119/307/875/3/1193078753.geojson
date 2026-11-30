@@ -29,6 +29,12 @@
     "lbl:bbox":"87.70077,27.42605,87.74077,27.46605",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397425138985: \"bce1ba63-c403-4ae0-a5a9-57355d0d0868\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005308
+        "gn:id":8005308,
+        "ovtr:id":"bce1ba63-c403-4ae0-a5a9-57355d0d0868"
     },
     "wof:country":"NP",
     "wof:geomhash":"4e36e67ead4fb609140d9d108797ee0d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193078753,
-    "wof:lastmodified":1566668231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lingkhim",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"82.48323,28.88361,82.52323,28.92361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845786586516: \"0556d07a-4def-4dec-9687-6dea78c3d294\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7952786
+        "gn:id":7952786,
+        "ovtr:id":"0556d07a-4def-4dec-9687-6dea78c3d294"
     },
     "wof:country":"NP",
     "wof:geomhash":"8b419a5e65bc91695832d2d5d92b8497",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259509775,
-    "wof:lastmodified":1566671007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bainkanda",
     "wof:parent_id":1092048763,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"82.50648,28.04248,82.54648,28.08248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334954205708: \"5214e6cb-79d0-4070-8ef6-77cf949968db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7939871
+        "gn:id":7939871,
+        "ovtr:id":"5214e6cb-79d0-4070-8ef6-77cf949968db"
     },
     "wof:country":"NP",
     "wof:geomhash":"3184c101e68a1000f38c5a163e106007",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225877249,
-    "wof:lastmodified":1566671638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katuwakholagaun",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

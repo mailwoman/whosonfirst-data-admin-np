@@ -29,6 +29,12 @@
     "lbl:bbox":"84.62877,28.56574,84.66877,28.60574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877723781983: \"8d031c44-7617-4153-a5e2-dbef2030ad02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7949297
+        "gn:id":7949297,
+        "ovtr:id":"8d031c44-7617-4153-a5e2-dbef2030ad02"
     },
     "wof:country":"NP",
     "wof:geomhash":"cfe14c139366520b505609cfd403a81b",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1242625397,
-    "wof:lastmodified":1566670546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samagaun",
     "wof:parent_id":1092050351,
     "wof:placetype":"locality",

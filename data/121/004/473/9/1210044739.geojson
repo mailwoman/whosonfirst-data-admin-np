@@ -29,6 +29,12 @@
     "lbl:bbox":"82.27196,28.78338,82.31196,28.82338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022500285635: \"ffa5fa71-e382-479b-9dd6-7c2265680c71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7953410
+        "gn:id":7953410,
+        "ovtr:id":"ffa5fa71-e382-479b-9dd6-7c2265680c71"
     },
     "wof:country":"NP",
     "wof:geomhash":"e93c17059c0115fc73c1612206ebbca3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1210044739,
-    "wof:lastmodified":1566668200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tharpata",
     "wof:parent_id":1092048763,
     "wof:placetype":"locality",

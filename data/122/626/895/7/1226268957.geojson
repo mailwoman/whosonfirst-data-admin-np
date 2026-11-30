@@ -29,6 +29,12 @@
     "lbl:bbox":"81.64892,29.08614,81.68892,29.12614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882221480968: \"1a0203b7-6757-4fee-9c3c-a8e966f897ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7958253
+        "gn:id":7958253,
+        "ovtr:id":"1a0203b7-6757-4fee-9c3c-a8e966f897ae"
     },
     "wof:country":"NP",
     "wof:geomhash":"cda010473861d17d1a1036584ead7a3a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226268957,
-    "wof:lastmodified":1566671314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samalgaun",
     "wof:parent_id":1092048809,
     "wof:placetype":"locality",

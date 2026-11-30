@@ -29,6 +29,12 @@
     "lbl:bbox":"81.40345,28.92333,81.44345,28.96333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345790273232: \"deb02bb1-c2dc-4efc-be49-4b0b739e8086\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7938564
+        "gn:id":7938564,
+        "ovtr:id":"deb02bb1-c2dc-4efc-be49-4b0b739e8086"
     },
     "wof:country":"NP",
     "wof:geomhash":"ea92e12d419ab5bcfd921e172a2d3450",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326556257,
-    "wof:lastmodified":1566664144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayakhada",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

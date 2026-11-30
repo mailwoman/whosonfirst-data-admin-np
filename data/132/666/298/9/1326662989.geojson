@@ -29,6 +29,12 @@
     "lbl:bbox":"80.66169,28.96708,80.70169,29.00708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830707840104: \"e7dbddc8-4275-49d0-a81a-603b55e1cdbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957172
+        "gn:id":7957172,
+        "ovtr:id":"e7dbddc8-4275-49d0-a81a-603b55e1cdbb"
     },
     "wof:country":"NP",
     "wof:geomhash":"792d05c0208a17839ea5048618d125f0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326662989,
-    "wof:lastmodified":1566663728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mude Timle",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

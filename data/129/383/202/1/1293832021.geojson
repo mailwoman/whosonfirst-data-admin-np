@@ -29,6 +29,12 @@
     "lbl:bbox":"85.65832,27.01574,85.69832,27.05574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138432968401: \"3a996aac-cf0d-44e9-8a25-3648acb300ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992087
+        "gn:id":7992087,
+        "ovtr:id":"3a996aac-cf0d-44e9-8a25-3648acb300ef"
     },
     "wof:country":"NP",
     "wof:geomhash":"5a75c5ba04dada52f2c5e59da4f84ba1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293832021,
-    "wof:lastmodified":1566665839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phuljorchok",
     "wof:parent_id":1092049639,
     "wof:placetype":"locality",

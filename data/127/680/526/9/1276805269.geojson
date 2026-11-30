@@ -29,6 +29,12 @@
     "lbl:bbox":"87.79904,27.27693,87.83904,27.31693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877040811127: \"e80954bd-fdf5-4623-9122-bf485e322f8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005789
+        "gn:id":8005789,
+        "ovtr:id":"e80954bd-fdf5-4623-9122-bf485e322f8a"
     },
     "wof:country":"NP",
     "wof:geomhash":"97def0d940506a81d74800d062fccd8a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276805269,
-    "wof:lastmodified":1566666685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sobebung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

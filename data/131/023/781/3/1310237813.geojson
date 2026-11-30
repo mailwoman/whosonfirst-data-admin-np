@@ -29,6 +29,12 @@
     "lbl:bbox":"80.518,29.67813,80.558,29.71813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583479778097: \"5ce9cf96-6310-407f-a36c-1a38002851c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940180
+        "gn:id":7940180,
+        "ovtr:id":"5ce9cf96-6310-407f-a36c-1a38002851c2"
     },
     "wof:country":"NP",
     "wof:geomhash":"981da9ca749829254ce9b42b7a5a9e36",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310237813,
-    "wof:lastmodified":1566669045,
+    "wof:lastmodified":1796066469,
     "wof:name":";Malekantha",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

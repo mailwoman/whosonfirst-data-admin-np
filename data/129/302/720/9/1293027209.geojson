@@ -29,6 +29,12 @@
     "lbl:bbox":"80.79153,29.62895,80.83153,29.66895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437065374858: \"0a475c8c-3241-415a-900f-57e73786d444\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992424
+        "gn:id":7992424,
+        "ovtr:id":"0a475c8c-3241-415a-900f-57e73786d444"
     },
     "wof:country":"NP",
     "wof:geomhash":"ce884414aec55d52334074030718d03d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293027209,
-    "wof:lastmodified":1566666383,
+    "wof:lastmodified":1796066469,
     "wof:name":"DungriBagad",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

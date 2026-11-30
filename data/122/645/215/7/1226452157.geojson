@@ -26,6 +26,12 @@
     "lbl:bbox":"87.92853,27.24202,87.96853,27.28202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296773325001: \"5d0afe35-b00e-47d0-8f5f-dfedf462fff2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1283504
+        "gn:id":1283504,
+        "ovtr:id":"5d0afe35-b00e-47d0-8f5f-dfedf462fff2"
     },
     "wof:country":"NP",
     "wof:geomhash":"28cf7b36411549449065abd026189ec6",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1226452157,
-    "wof:lastmodified":1566671320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chyangthapu",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

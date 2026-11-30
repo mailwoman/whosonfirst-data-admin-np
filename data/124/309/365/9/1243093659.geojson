@@ -29,6 +29,12 @@
     "lbl:bbox":"82.30906,28.04982,82.34906,28.08982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577155583649: \"837806d3-2017-4beb-b00f-a7f226af30b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7939150
+        "gn:id":7939150,
+        "ovtr:id":"837806d3-2017-4beb-b00f-a7f226af30b9"
     },
     "wof:country":"NP",
     "wof:geomhash":"cb5cf8edda4ef39f38401815f8e31dc6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243093659,
-    "wof:lastmodified":1566670025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daksin Bhelahi",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

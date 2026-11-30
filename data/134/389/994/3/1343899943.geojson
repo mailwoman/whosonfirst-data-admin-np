@@ -29,6 +29,12 @@
     "lbl:bbox":"88.07054,26.73739,88.11054,26.77739",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666281363629: \"c350cd28-64db-457e-947e-f52a69d5abd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955319
+        "gn:id":7955319,
+        "ovtr:id":"c350cd28-64db-457e-947e-f52a69d5abd0"
     },
     "wof:country":"NP",
     "wof:geomhash":"758975e818ca73791b70566c196dd16c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343899943,
-    "wof:lastmodified":1566665430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laharegaun",
     "wof:parent_id":1092050367,
     "wof:placetype":"locality",

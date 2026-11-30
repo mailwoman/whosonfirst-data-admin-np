@@ -29,6 +29,12 @@
     "lbl:bbox":"87.39833,27.83615,87.43833,27.87615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263970641073: \"fb51b2a9-88da-49ce-b967-e319940a9296\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990057
+        "gn:id":7990057,
+        "ovtr:id":"fb51b2a9-88da-49ce-b967-e319940a9296"
     },
     "wof:country":"NP",
     "wof:geomhash":"c444afeb14c09cac9607702f13ba8183",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326678073,
-    "wof:lastmodified":1566663687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimathangka",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

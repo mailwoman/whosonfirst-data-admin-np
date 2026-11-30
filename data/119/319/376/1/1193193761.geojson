@@ -29,6 +29,12 @@
     "lbl:bbox":"85.81303,26.71954,85.85303,26.75954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032478641141: \"c50fdb59-e128-4683-85de-8b0e122febb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967191
+        "gn:id":7967191,
+        "ovtr:id":"c50fdb59-e128-4683-85de-8b0e122febb9"
     },
     "wof:country":"NP",
     "wof:geomhash":"af61c6ee9d2ccaca417bbe28df2eaab4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193193761,
-    "wof:lastmodified":1566668627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nayantol",
     "wof:parent_id":1092050709,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.40644,29.44033,81.44644,29.48033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762771670421: \"49ddfc5f-d5b0-4d95-8068-d3207d0f51dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002338
+        "gn:id":8002338,
+        "ovtr:id":"49ddfc5f-d5b0-4d95-8068-d3207d0f51dd"
     },
     "wof:country":"NP",
     "wof:geomhash":"c94cd6e0fcd149421e2374f21a6fce4f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209940957,
-    "wof:lastmodified":1566667955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuwankot",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

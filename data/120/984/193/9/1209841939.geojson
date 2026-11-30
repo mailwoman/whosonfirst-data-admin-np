@@ -29,6 +29,12 @@
     "lbl:bbox":"81.28972,29.14004,81.32972,29.18004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013808564816: \"a2f9338c-b1b7-4a73-86f7-63bfab37c7b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989921
+        "gn:id":7989921,
+        "ovtr:id":"a2f9338c-b1b7-4a73-86f7-63bfab37c7b0"
     },
     "wof:country":"NP",
     "wof:geomhash":"4d9d7ff4c8cb62982404955d08a2b144",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209841939,
-    "wof:lastmodified":1566667549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baldanda",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

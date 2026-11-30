@@ -29,6 +29,12 @@
     "lbl:bbox":"82.11179,28.21351,82.15179,28.25351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147418554637: \"176d9667-e9d9-4fcb-82a2-56d723e27aeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7988715
+        "gn:id":7988715,
+        "ovtr:id":"176d9667-e9d9-4fcb-82a2-56d723e27aeb"
     },
     "wof:country":"NP",
     "wof:geomhash":"8d93aa47d59880239513da5555501553",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293027149,
-    "wof:lastmodified":1566666368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Besarekot",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

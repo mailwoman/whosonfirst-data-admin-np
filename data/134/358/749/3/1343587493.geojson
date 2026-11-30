@@ -29,6 +29,12 @@
     "lbl:bbox":"81.00172,29.54003,81.04172,29.58003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361050263467: \"209922b0-ece7-46d8-aea3-84c2334f17f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993884
+        "gn:id":7993884,
+        "ovtr:id":"209922b0-ece7-46d8-aea3-84c2334f17f7"
     },
     "wof:country":"NP",
     "wof:geomhash":"77bd9501a6103a230ceb9aa9e28f4daa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343587493,
-    "wof:lastmodified":1566665145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lekgaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

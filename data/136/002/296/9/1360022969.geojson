@@ -29,6 +29,12 @@
     "lbl:bbox":"83.0749,27.48213,83.1149,27.52213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177529659822: \"39fac984-4d95-4a4d-adcb-1bdbbda648fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7959567
+        "gn:id":7959567,
+        "ovtr:id":"39fac984-4d95-4a4d-adcb-1bdbbda648fd"
     },
     "wof:country":"NP",
     "wof:geomhash":"d331b1fe7c435d84350ff7ebfcd5b810",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360022969,
-    "wof:lastmodified":1566669750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harnampur",
     "wof:parent_id":1092048259,
     "wof:placetype":"locality",

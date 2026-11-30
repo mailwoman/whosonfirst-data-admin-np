@@ -26,6 +26,12 @@
     "lbl:bbox":"87.5168,27.1068,87.5568,27.1468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001328474540: \"03319cac-17f6-42b3-8077-5d661dcfd1cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1282699
+        "gn:id":1282699,
+        "ovtr:id":"03319cac-17f6-42b3-8077-5d661dcfd1cf"
     },
     "wof:country":"NP",
     "wof:geomhash":"4ccb28f78cad71f1f9aa846c57728bf7",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1193146735,
-    "wof:lastmodified":1566668358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tehrathum",
     "wof:parent_id":1092050137,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.04088,27.48464,87.08088,27.52464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8568183685949: \"1baa2b4e-53a3-48dd-8915-673184304c20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989860
+        "gn:id":7989860,
+        "ovtr:id":"1baa2b4e-53a3-48dd-8915-673184304c20"
     },
     "wof:country":"NP",
     "wof:geomhash":"9796337b92272e2d05c40d1aca380c6d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242921473,
-    "wof:lastmodified":1566670210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangkhaduk",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

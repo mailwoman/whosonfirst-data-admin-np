@@ -29,6 +29,12 @@
     "lbl:bbox":"84.36099,28.15805,84.40099,28.19805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605728413694: \"3034f2b3-978f-435f-b15e-045a0a9d4bff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7966472
+        "gn:id":7966472,
+        "ovtr:id":"3034f2b3-978f-435f-b15e-045a0a9d4bff"
     },
     "wof:country":"NP",
     "wof:geomhash":"c663b596f0e57b7bebc266c6a47a092a",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1209763513,
-    "wof:lastmodified":1566667703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chisapani",
     "wof:parent_id":1092050009,
     "wof:placetype":"locality",

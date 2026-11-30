@@ -29,6 +29,12 @@
     "lbl:bbox":"84.06209,28.19304,84.10209,28.23304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978192006267: \"df53257a-4798-49ed-a0ff-3099ce069ca8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7960716
+        "gn:id":7960716,
+        "ovtr:id":"df53257a-4798-49ed-a0ff-3099ce069ca8"
     },
     "wof:country":"NP",
     "wof:geomhash":"7b6d053321fd51647efe97abd8fb9b74",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226284223,
-    "wof:lastmodified":1566671235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thulakot",
     "wof:parent_id":1092049331,
     "wof:placetype":"locality",

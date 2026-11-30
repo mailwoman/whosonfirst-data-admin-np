@@ -29,6 +29,12 @@
     "lbl:bbox":"86.53514,26.742,86.57514,26.782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826911775424: \"63044361-e7c9-48d4-8472-5ce197a5d676\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991311
+        "gn:id":7991311,
+        "ovtr:id":"63044361-e7c9-48d4-8472-5ce197a5d676"
     },
     "wof:country":"NP",
     "wof:geomhash":"6e6f7f8b92ae50319c7346588bf7c620",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193060275,
-    "wof:lastmodified":1566668317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pipra Pashchim",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

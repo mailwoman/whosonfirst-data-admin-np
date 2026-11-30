@@ -29,6 +29,12 @@
     "lbl:bbox":"80.41753,29.71503,80.45753,29.75503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666835114986: \"b08cde0d-6fc6-4a05-86f3-50ed2a031ed4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940852
+        "gn:id":7940852,
+        "ovtr:id":"b08cde0d-6fc6-4a05-86f3-50ed2a031ed4"
     },
     "wof:country":"NP",
     "wof:geomhash":"a15ea8a0449079d790fe6cc6241758bf",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1210044921,
-    "wof:lastmodified":1566668204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorekanda",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

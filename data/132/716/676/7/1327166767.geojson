@@ -29,6 +29,12 @@
     "lbl:bbox":"82.73716,28.01332,82.77716,28.05332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273670109944: \"5be54682-a3b0-4e58-8794-a0e06cbff020\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7980923
+        "gn:id":7980923,
+        "ovtr:id":"5be54682-a3b0-4e58-8794-a0e06cbff020"
     },
     "wof:country":"NP",
     "wof:geomhash":"3afdcba9844ce755b47ca22767246f7c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327166767,
-    "wof:lastmodified":1566664390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amdanda",
     "wof:parent_id":1092049377,
     "wof:placetype":"locality",

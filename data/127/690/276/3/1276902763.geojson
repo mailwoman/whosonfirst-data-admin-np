@@ -29,6 +29,12 @@
     "lbl:bbox":"81.29094,28.94612,81.33094,28.98612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701217971563: \"12569138-ef4b-4ea6-b61b-fa2419bbe905\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7976320
+        "gn:id":7976320,
+        "ovtr:id":"12569138-ef4b-4ea6-b61b-fa2419bbe905"
     },
     "wof:country":"NP",
     "wof:geomhash":"b57f3a77995e8ec27503a66ec3a3f055",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276902763,
-    "wof:lastmodified":1566667213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moyakanda",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

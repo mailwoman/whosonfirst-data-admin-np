@@ -29,6 +29,12 @@
     "lbl:bbox":"81.51038,29.20248,81.55038,29.24248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925178167726: \"249993ed-1912-4437-8191-a51a265eb580\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7958442
+        "gn:id":7958442,
+        "ovtr:id":"249993ed-1912-4437-8191-a51a265eb580"
     },
     "wof:country":"NP",
     "wof:geomhash":"5862c5423adb76bb32ef00964773cd80",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209031095,
-    "wof:lastmodified":1566667893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khati Rupsa",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.61787,27.20516,85.65787,27.24516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711508759303: \"85f1f093-d85f-4db0-bbd4-dcec53ffb294\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993445
+        "gn:id":7993445,
+        "ovtr:id":"85f1f093-d85f-4db0-bbd4-dcec53ffb294"
     },
     "wof:country":"NP",
     "wof:geomhash":"faf821d7d9dd6ce720cf15d9ef8c7ed8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293043091,
-    "wof:lastmodified":1566666198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bansgarha",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

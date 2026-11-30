@@ -29,6 +29,12 @@
     "lbl:bbox":"85.54278,27.17809,85.58278,27.21809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567694166097: \"a3318839-ea47-4586-8885-8242ab900b5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993477
+        "gn:id":7993477,
+        "ovtr:id":"a3318839-ea47-4586-8885-8242ab900b5c"
     },
     "wof:country":"NP",
     "wof:geomhash":"435adb98a7362cba20da52659e9e7c9b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209663563,
-    "wof:lastmodified":1566667839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banjhankri",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.0986,28.54904,81.1386,28.58904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848011143192: \"8810b712-e492-4ad4-85e4-c443aefb3f04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7956527
+        "gn:id":7956527,
+        "ovtr:id":"8810b712-e492-4ad4-85e4-c443aefb3f04"
     },
     "wof:country":"NP",
     "wof:geomhash":"580446da00b44c6e758ef2cec8859956",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276255379,
-    "wof:lastmodified":1566667013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toriyapur",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

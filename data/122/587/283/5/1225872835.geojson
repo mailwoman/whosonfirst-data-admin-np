@@ -29,6 +29,12 @@
     "lbl:bbox":"82.49468,29.10152,82.53468,29.14152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102392371744: \"da11ea5d-4e2d-4aa1-8a8e-bcf4853ec499\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7945619
+        "gn:id":7945619,
+        "ovtr:id":"da11ea5d-4e2d-4aa1-8a8e-bcf4853ec499"
     },
     "wof:country":"NP",
     "wof:geomhash":"ea0261173d3454202a91b337dbc46a69",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225872835,
-    "wof:lastmodified":1566671645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhanchu",
     "wof:parent_id":1092050349,
     "wof:placetype":"locality",

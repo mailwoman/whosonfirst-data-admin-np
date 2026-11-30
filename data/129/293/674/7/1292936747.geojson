@@ -29,6 +29,12 @@
     "lbl:bbox":"81.1385,29.21608,81.1785,29.25608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343054566471: \"88bc2e98-5bc0-4b8e-b76c-8a03d527948e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8009100
+        "gn:id":8009100,
+        "ovtr:id":"88bc2e98-5bc0-4b8e-b76c-8a03d527948e"
     },
     "wof:country":"NP",
     "wof:geomhash":"dcb72c6bb2bf1b70885b1b2d4270c024",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292936747,
-    "wof:lastmodified":1566665778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhimigaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

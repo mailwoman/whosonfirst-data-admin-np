@@ -29,6 +29,12 @@
     "lbl:bbox":"80.33998,29.3135,80.37998,29.3535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971116859281: \"0a07754d-179d-488a-a674-861152b4f434\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7986306
+        "gn:id":7986306,
+        "ovtr:id":"0a07754d-179d-488a-a674-861152b4f434"
     },
     "wof:country":"NP",
     "wof:geomhash":"ed27b989b2f7033bb5580b7dcf1250ae",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344083025,
-    "wof:lastmodified":1566664706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danda Bagar",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

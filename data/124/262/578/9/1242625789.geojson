@@ -29,6 +29,12 @@
     "lbl:bbox":"85.67525,27.22139,85.71525,27.26139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480214357583: \"665a613a-1b86-448e-acc9-080bdec70d1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993082
+        "gn:id":7993082,
+        "ovtr:id":"665a613a-1b86-448e-acc9-080bdec70d1a"
     },
     "wof:country":"NP",
     "wof:geomhash":"f01cd3481c4a2ff08b4fb3ee6e26dc3d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242625789,
-    "wof:lastmodified":1566670550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anpchaur",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

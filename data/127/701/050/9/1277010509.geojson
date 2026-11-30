@@ -29,6 +29,12 @@
     "lbl:bbox":"82.7953,28.04687,82.8353,28.08687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721754128952: \"a6702689-4d92-476e-a90e-4d055ccaaa11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7980785
+        "gn:id":7980785,
+        "ovtr:id":"a6702689-4d92-476e-a90e-4d055ccaaa11"
     },
     "wof:country":"NP",
     "wof:geomhash":"8ad040a14461bfce39ec6cc94810db40",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277010509,
-    "wof:lastmodified":1566666569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rasmdibesi",
     "wof:parent_id":1092049377,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"80.25646,28.73376,80.29646,28.77376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327923587998: \"ab6948a0-1cb8-4667-b0e6-902e74210820\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7958541
+        "gn:id":7958541,
+        "ovtr:id":"ab6948a0-1cb8-4667-b0e6-902e74210820"
     },
     "wof:country":"NP",
     "wof:geomhash":"4bda8e4c302d20641461cab47ef2bdda",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226370701,
-    "wof:lastmodified":1566671896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sisamdandi",
     "wof:parent_id":1092048227,
     "wof:placetype":"locality",

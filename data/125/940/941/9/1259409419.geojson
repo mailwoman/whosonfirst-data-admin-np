@@ -29,6 +29,12 @@
     "lbl:bbox":"81.62449,29.475,81.66449,29.515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388501921381: \"4489d26a-212b-4aaa-8abb-86f11e6d38c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8003978
+        "gn:id":8003978,
+        "ovtr:id":"4489d26a-212b-4aaa-8abb-86f11e6d38c7"
     },
     "wof:country":"NP",
     "wof:geomhash":"3d9b077f00fd58d5341576226ac6678b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259409419,
-    "wof:lastmodified":1566670918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoyagaun",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

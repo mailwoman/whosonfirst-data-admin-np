@@ -29,6 +29,12 @@
     "lbl:bbox":"81.34664,29.15903,81.38664,29.19903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448092043588: \"8c9f34a6-b87e-4466-b0b7-0f25af157008\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7936188
+        "gn:id":7936188,
+        "ovtr:id":"8c9f34a6-b87e-4466-b0b7-0f25af157008"
     },
     "wof:country":"NP",
     "wof:geomhash":"498db054a1764d4dc5368eb909b0bda0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1344085045,
-    "wof:lastmodified":1566664689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bharanto",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

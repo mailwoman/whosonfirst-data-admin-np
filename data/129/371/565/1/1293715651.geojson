@@ -29,6 +29,12 @@
     "lbl:bbox":"82.16553,29.24717,82.20553,29.28717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401220939780: \"8b1ac4d0-8cf2-4ebc-a728-b59a334b4640\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955886
+        "gn:id":7955886,
+        "ovtr:id":"8b1ac4d0-8cf2-4ebc-a728-b59a334b4640"
     },
     "wof:country":"NP",
     "wof:geomhash":"9ae14434820aff8318dcbac8c952ac07",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1293715651,
-    "wof:lastmodified":1566665935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boharagaun",
     "wof:parent_id":1092050797,
     "wof:placetype":"locality",

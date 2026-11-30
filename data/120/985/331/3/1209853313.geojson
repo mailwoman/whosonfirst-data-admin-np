@@ -29,6 +29,12 @@
     "lbl:bbox":"86.55849,26.55475,86.59849,26.59475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340348723450: \"49cfe82c-a475-47cd-a474-9764ea135470\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990841
+        "gn:id":7990841,
+        "ovtr:id":"49cfe82c-a475-47cd-a474-9764ea135470"
     },
     "wof:country":"NP",
     "wof:geomhash":"5f3e4ab77c1cb010be44f655f025f5f1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209853313,
-    "wof:lastmodified":1566667657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bode Barsain",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

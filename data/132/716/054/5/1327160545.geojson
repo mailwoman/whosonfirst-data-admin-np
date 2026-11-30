@@ -29,6 +29,12 @@
     "lbl:bbox":"80.49066,29.64983,80.53066,29.68983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629354883810: \"327908ec-419e-4ee8-b5c5-852cf10f5d24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940841
+        "gn:id":7940841,
+        "ovtr:id":"327908ec-419e-4ee8-b5c5-852cf10f5d24"
     },
     "wof:country":"NP",
     "wof:geomhash":"446c9429e53ca9b8a81c4067bf28709f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327160545,
-    "wof:lastmodified":1566664380,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teligaun",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

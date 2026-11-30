@@ -29,6 +29,12 @@
     "lbl:bbox":"87.75873,27.48587,87.79873,27.52587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381679027554: \"e2233783-db2b-4a84-90fb-73b354f264a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005230
+        "gn:id":8005230,
+        "ovtr:id":"e2233783-db2b-4a84-90fb-73b354f264a4"
     },
     "wof:country":"NP",
     "wof:geomhash":"93a93a57284636d5482b3f9468685b38",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260222101,
-    "wof:lastmodified":1566668751,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamphilang",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

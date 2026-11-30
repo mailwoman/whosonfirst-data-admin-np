@@ -29,6 +29,12 @@
     "lbl:bbox":"81.65184,29.59928,81.69184,29.63928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268060206763: \"618e1288-7e3d-4ab6-953b-30b946599a8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8000137
+        "gn:id":8000137,
+        "ovtr:id":"618e1288-7e3d-4ab6-953b-30b946599a8f"
     },
     "wof:country":"NP",
     "wof:geomhash":"bb7811403f613712656b5a6ac0378440",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276907771,
-    "wof:lastmodified":1566667204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kotigaun",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

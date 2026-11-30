@@ -29,6 +29,12 @@
     "lbl:bbox":"80.90343,29.24871,80.94343,29.28871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628931020001: \"c4886b21-15a3-4c3e-9c5c-c1194ff47971\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946354
+        "gn:id":7946354,
+        "ovtr:id":"c4886b21-15a3-4c3e-9c5c-c1194ff47971"
     },
     "wof:country":"NP",
     "wof:geomhash":"870da7354b74d09b58ea2e5a07ff7b0d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310631725,
-    "wof:lastmodified":1566669255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saltado",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.87383,28.36545,81.91383,28.40545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8798975368953: \"f6a62cb8-1b3a-4c2b-aedb-37beab9d8de9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8000265
+        "gn:id":8000265,
+        "ovtr:id":"f6a62cb8-1b3a-4c2b-aedb-37beab9d8de9"
     },
     "wof:country":"NP",
     "wof:geomhash":"6b30399089f34e60afd84fe4379f6b6d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327264521,
-    "wof:lastmodified":1566664275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hanumandnda",
     "wof:parent_id":1092049963,
     "wof:placetype":"locality",

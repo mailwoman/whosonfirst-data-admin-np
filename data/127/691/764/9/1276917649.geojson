@@ -29,6 +29,12 @@
     "lbl:bbox":"87.52217,27.34412,87.56217,27.38412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918076197802: \"d8cc9597-65c9-4d41-8d34-a8d0be01c3b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005565
+        "gn:id":8005565,
+        "ovtr:id":"d8cc9597-65c9-4d41-8d34-a8d0be01c3b6"
     },
     "wof:country":"NP",
     "wof:geomhash":"1f375d49b887a3ec61b97e4e892e16d1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276917649,
-    "wof:lastmodified":1566667257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alainche",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

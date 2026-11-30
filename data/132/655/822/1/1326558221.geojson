@@ -29,6 +29,12 @@
     "lbl:bbox":"81.59841,29.45239,81.63841,29.49239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065586772142: \"603dae16-b73d-4818-ba22-99b595a3dc0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8004774
+        "gn:id":8004774,
+        "ovtr:id":"603dae16-b73d-4818-ba22-99b595a3dc0f"
     },
     "wof:country":"NP",
     "wof:geomhash":"33fcf051eb570ea49f84e08262df5fb8",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326558221,
-    "wof:lastmodified":1566664149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chanpha Rukh",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

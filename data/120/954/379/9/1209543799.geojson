@@ -29,6 +29,12 @@
     "lbl:bbox":"81.12049,29.12129,81.16049,29.16129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515609934278: \"75af68aa-d7bd-43e8-a5ce-5e2bc2cdbd0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7935090
+        "gn:id":7935090,
+        "ovtr:id":"75af68aa-d7bd-43e8-a5ce-5e2bc2cdbd0b"
     },
     "wof:country":"NP",
     "wof:geomhash":"526c1a4785ff84ed153c1118fe38de76",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209543799,
-    "wof:lastmodified":1566667422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tulya ljar",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

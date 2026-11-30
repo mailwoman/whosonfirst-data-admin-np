@@ -29,6 +29,12 @@
     "lbl:bbox":"87.52317,27.31744,87.56317,27.35744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8852106294484: \"ac57ae2d-da87-4402-b9ff-9b9ab2072113\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005576
+        "gn:id":8005576,
+        "ovtr:id":"ac57ae2d-da87-4402-b9ff-9b9ab2072113"
     },
     "wof:country":"NP",
     "wof:geomhash":"926f1cf0773daafebbda600a0a6c5bf6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276708809,
-    "wof:lastmodified":1566667119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bungdhak",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

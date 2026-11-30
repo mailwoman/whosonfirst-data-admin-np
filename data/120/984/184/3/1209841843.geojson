@@ -29,6 +29,12 @@
     "lbl:bbox":"81.34855,29.57339,81.38855,29.61339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606856799339: \"c9808539-0bc0-472a-859c-27a14e3cb197\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7989544
+        "gn:id":7989544,
+        "ovtr:id":"c9808539-0bc0-472a-859c-27a14e3cb197"
     },
     "wof:country":"NP",
     "wof:geomhash":"278207e2ce56f61cd6220e26a9ab87b6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209841843,
-    "wof:lastmodified":1566667565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badigaun",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

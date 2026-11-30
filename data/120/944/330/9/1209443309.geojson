@@ -29,6 +29,12 @@
     "lbl:bbox":"81.03464,29.43471,81.07464,29.47471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462630770988: \"088c756a-7914-4077-8bf3-a8d5f3bc933a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993143
+        "gn:id":7993143,
+        "ovtr:id":"088c756a-7914-4077-8bf3-a8d5f3bc933a"
     },
     "wof:country":"NP",
     "wof:geomhash":"232f87186e6eb82133f0ddfc21ab810b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209443309,
-    "wof:lastmodified":1566668105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandauli",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

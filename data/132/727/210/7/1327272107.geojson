@@ -29,6 +29,12 @@
     "lbl:bbox":"85.84764,27.90543,85.88764,27.94543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045792770485: \"226fd3a1-92e8-490a-8c6a-88a1c3d2a44b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7995047
+        "gn:id":7995047,
+        "ovtr:id":"226fd3a1-92e8-490a-8c6a-88a1c3d2a44b"
     },
     "wof:country":"NP",
     "wof:geomhash":"5d69145e71637dba0619849828efc997",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327272107,
-    "wof:lastmodified":1566664420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chhagam",
     "wof:parent_id":1092049755,
     "wof:placetype":"locality",

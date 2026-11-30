@@ -29,6 +29,12 @@
     "lbl:bbox":"85.94546,27.2453,85.98546,27.2853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386105293091: \"e5b26254-d53d-4b6d-8912-02745a388b7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992530
+        "gn:id":7992530,
+        "ovtr:id":"e5b26254-d53d-4b6d-8912-02745a388b7f"
     },
     "wof:country":"NP",
     "wof:geomhash":"fc29909dd8f0425e191a6012eea5554b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259917977,
-    "wof:lastmodified":1566670774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarkaridanda",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

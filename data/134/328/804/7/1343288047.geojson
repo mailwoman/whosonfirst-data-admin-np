@@ -29,6 +29,12 @@
     "lbl:bbox":"81.4025,29.0691,81.4425,29.1091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434368031932: \"eb020d12-8271-4efe-894e-9a791410c6a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7947294
+        "gn:id":7947294,
+        "ovtr:id":"eb020d12-8271-4efe-894e-9a791410c6a6"
     },
     "wof:country":"NP",
     "wof:geomhash":"67639e3f8782a5d39b13fc90dce31b09",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343288047,
-    "wof:lastmodified":1566665491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galjanto",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"81.45544,29.06858,81.49544,29.10858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148778037005: \"6d9c94b4-52db-48d9-ae2b-331cc338b64e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7937869
+        "gn:id":7937869,
+        "ovtr:id":"6d9c94b4-52db-48d9-ae2b-331cc338b64e"
     },
     "wof:country":"NP",
     "wof:geomhash":"87162c33038f07d6ac6a83e402d3db6a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260211757,
-    "wof:lastmodified":1566668902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Meltagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

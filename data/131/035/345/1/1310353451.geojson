@@ -29,6 +29,12 @@
     "lbl:bbox":"86.74623,27.16461,86.78623,27.20461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910742543660: \"e8e63493-c430-4037-b63b-1e0d8d3be553\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7964644
+        "gn:id":7964644,
+        "ovtr:id":"e8e63493-c430-4037-b63b-1e0d8d3be553"
     },
     "wof:country":"NP",
     "wof:geomhash":"8459a89d4b98c86f60910fdfea008737",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1310353451,
-    "wof:lastmodified":1566669436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuibhir",
     "wof:parent_id":1092050841,
     "wof:placetype":"locality",

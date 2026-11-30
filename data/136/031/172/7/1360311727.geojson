@@ -29,6 +29,12 @@
     "lbl:bbox":"81.70853,30.02463,81.74853,30.06463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723580547567: \"89c8cdd1-61da-4b26-8d05-a23eb34e2778\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7950964
+        "gn:id":7950964,
+        "ovtr:id":"89c8cdd1-61da-4b26-8d05-a23eb34e2778"
     },
     "wof:country":"NP",
     "wof:geomhash":"af83f6233a9b6f83aa7f192e23e05d44",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360311727,
-    "wof:lastmodified":1566669614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhand Kermi",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

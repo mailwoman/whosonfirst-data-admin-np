@@ -29,6 +29,12 @@
     "lbl:bbox":"84.88366,28.01935,84.92366,28.05935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745581491696: \"76e79d59-a941-4a46-8635-170e59539a78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7942226
+        "gn:id":7942226,
+        "ovtr:id":"76e79d59-a941-4a46-8635-170e59539a78"
     },
     "wof:country":"NP",
     "wof:geomhash":"ae8c8ebc74c5e8b0d9dcedd2dff0dfcd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327176277,
-    "wof:lastmodified":1566664303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahabhir",
     "wof:parent_id":1092050661,
     "wof:placetype":"locality",

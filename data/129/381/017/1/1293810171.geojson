@@ -29,6 +29,12 @@
     "lbl:bbox":"81.97888,29.76631,82.01888,29.80631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827390473074: \"05b22572-83e3-43aa-81f0-3824cc2317d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7950836
+        "gn:id":7950836,
+        "ovtr:id":"05b22572-83e3-43aa-81f0-3824cc2317d1"
     },
     "wof:country":"NP",
     "wof:geomhash":"78b61b14604f1d93a728e851142bbc60",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293810171,
-    "wof:lastmodified":1566666478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lekpuma",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"82.28955,28.11617,82.32955,28.15617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673841995180: \"640aeb4c-c216-44bc-ab9d-2e13fb31dfbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940059
+        "gn:id":7940059,
+        "ovtr:id":"640aeb4c-c216-44bc-ab9d-2e13fb31dfbb"
     },
     "wof:country":"NP",
     "wof:geomhash":"9ee349917211a7a22f6b517dd58e746d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1210044831,
-    "wof:lastmodified":1566668186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jhumare",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

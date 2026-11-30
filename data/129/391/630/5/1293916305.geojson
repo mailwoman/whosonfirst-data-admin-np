@@ -29,6 +29,12 @@
     "lbl:bbox":"82.69181,27.79427,82.73181,27.83427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704572374767: \"d6901f8e-e656-4479-a4a5-a7d5d4125af0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7938567
+        "gn:id":7938567,
+        "ovtr:id":"d6901f8e-e656-4479-a4a5-a7d5d4125af0"
     },
     "wof:country":"NP",
     "wof:geomhash":"7fdd4486d95fbbce373f825bd54fd150",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293916305,
-    "wof:lastmodified":1566665566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badhahara",
     "wof:parent_id":1092048605,
     "wof:placetype":"locality",

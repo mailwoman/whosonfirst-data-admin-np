@@ -29,6 +29,12 @@
     "lbl:bbox":"81.1894,29.59151,81.2294,29.63151",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356408368904: \"d4de0fc1-7855-426d-adc6-f87e45381e4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7988161
+        "gn:id":7988161,
+        "ovtr:id":"d4de0fc1-7855-426d-adc6-f87e45381e4d"
     },
     "wof:country":"NP",
     "wof:geomhash":"726022b7cc90c2352effd92b3b415e75",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226678951,
-    "wof:lastmodified":1566671489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gadgade",
     "wof:parent_id":1092048571,
     "wof:placetype":"locality",

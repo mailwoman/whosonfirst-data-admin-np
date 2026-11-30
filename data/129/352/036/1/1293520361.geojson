@@ -29,6 +29,12 @@
     "lbl:bbox":"81.1657,29.15779,81.2057,29.19779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868032406170: \"2e8c7441-6ff9-4436-b725-a55c778f4933\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7932997
+        "gn:id":7932997,
+        "ovtr:id":"2e8c7441-6ff9-4436-b725-a55c778f4933"
     },
     "wof:country":"NP",
     "wof:geomhash":"d9fcd85103aab66bf9736c387f6d2b26",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293520361,
-    "wof:lastmodified":1566665669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Handakot",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

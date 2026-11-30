@@ -29,6 +29,12 @@
     "lbl:bbox":"87.62083,27.42805,87.66083,27.46805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770332793861: \"5a8066af-1e31-4e46-8470-583ad39ee665\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005322
+        "gn:id":8005322,
+        "ovtr:id":"5a8066af-1e31-4e46-8470-583ad39ee665"
     },
     "wof:country":"NP",
     "wof:geomhash":"4e717088bb8f83c95f573630d54cb691",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259424589,
-    "wof:lastmodified":1566671155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chinabung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

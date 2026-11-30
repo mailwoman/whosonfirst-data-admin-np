@@ -29,6 +29,12 @@
     "lbl:bbox":"82.17791,29.25872,82.21791,29.29872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635417329365: \"8203f81a-7b57-4ba4-b286-d4bf164b5dc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955604
+        "gn:id":7955604,
+        "ovtr:id":"8203f81a-7b57-4ba4-b286-d4bf164b5dc6"
     },
     "wof:country":"NP",
     "wof:geomhash":"c50ce2d1b4d1e14e87c65e78a406000e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343687971,
-    "wof:lastmodified":1566665078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Acharya Bada",
     "wof:parent_id":1092050797,
     "wof:placetype":"locality",

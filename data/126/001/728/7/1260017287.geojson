@@ -29,6 +29,12 @@
     "lbl:bbox":"87.84757,27.25901,87.88757,27.29901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454925804248: \"94a144e6-f87c-4423-b2c3-3bc22db702c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005638
+        "gn:id":8005638,
+        "ovtr:id":"94a144e6-f87c-4423-b2c3-3bc22db702c9"
     },
     "wof:country":"NP",
     "wof:geomhash":"393ef65d264f25ee6dbb1285aeec1874",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260017287,
-    "wof:lastmodified":1566668843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selejung",
     "wof:parent_id":1092049165,
     "wof:placetype":"locality",

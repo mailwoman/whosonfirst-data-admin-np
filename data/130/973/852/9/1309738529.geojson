@@ -29,6 +29,12 @@
     "lbl:bbox":"81.83893,29.93931,81.87893,29.97931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112178006694: \"72f5f572-dadc-43e1-8263-97d2897e81dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7950807
+        "gn:id":7950807,
+        "ovtr:id":"72f5f572-dadc-43e1-8263-97d2897e81dc"
     },
     "wof:country":"NP",
     "wof:geomhash":"4d08c57cc82b748727fa6bee32bb99b9",
@@ -78,7 +85,7 @@
         }
     ],
     "wof:id":1309738529,
-    "wof:lastmodified":1566669951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bargaun",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

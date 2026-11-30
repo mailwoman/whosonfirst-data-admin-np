@@ -29,6 +29,12 @@
     "lbl:bbox":"81.29992,28.97102,81.33992,29.01102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307487597267: \"a3b5a846-65cd-4edd-863f-b67a203a8ab2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967063
+        "gn:id":7967063,
+        "ovtr:id":"a3b5a846-65cd-4edd-863f-b67a203a8ab2"
     },
     "wof:country":"NP",
     "wof:geomhash":"b47d8ba25fbc561a1d3d2f736228348b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327166911,
-    "wof:lastmodified":1566664402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paiyasain",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

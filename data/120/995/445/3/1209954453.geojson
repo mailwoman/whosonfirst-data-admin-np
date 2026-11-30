@@ -29,6 +29,12 @@
     "lbl:bbox":"87.87393,27.38038,87.91393,27.42038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081146312338: \"14135179-58fd-43b6-8b02-429c7578119e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005200
+        "gn:id":8005200,
+        "ovtr:id":"14135179-58fd-43b6-8b02-429c7578119e"
     },
     "wof:country":"NP",
     "wof:geomhash":"2f07f4814dcc9fd9f381f4aab2437ace",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209954453,
-    "wof:lastmodified":1566667823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratedanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

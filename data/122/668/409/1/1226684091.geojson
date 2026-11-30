@@ -29,6 +29,12 @@
     "lbl:bbox":"87.58116,27.33482,87.62116,27.37482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250990743316: \"a790f683-144b-49f3-bc27-0ab5e3bf7087\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005013
+        "gn:id":8005013,
+        "ovtr:id":"a790f683-144b-49f3-bc27-0ab5e3bf7087"
     },
     "wof:country":"NP",
     "wof:geomhash":"e70381b9f32b656a44185d644cdb0dd6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226684091,
-    "wof:lastmodified":1566671542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tellabung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

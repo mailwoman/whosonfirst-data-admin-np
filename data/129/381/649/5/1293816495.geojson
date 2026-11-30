@@ -29,6 +29,12 @@
     "lbl:bbox":"80.56536,29.63725,80.60536,29.67725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821008748329: \"9c41779b-f9d5-407a-b4ef-3662bc513137\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7971457
+        "gn:id":7971457,
+        "ovtr:id":"9c41779b-f9d5-407a-b4ef-3662bc513137"
     },
     "wof:country":"NP",
     "wof:geomhash":"4e3129681c0fe60d97814543baa04c53",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293816495,
-    "wof:lastmodified":1566666473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pujarigaun",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

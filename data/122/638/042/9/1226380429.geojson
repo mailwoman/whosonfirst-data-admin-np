@@ -29,6 +29,12 @@
     "lbl:bbox":"88.00244,26.88199,88.04244,26.92199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706610000162: \"ba758e6c-bc46-4f9a-b114-530047c7911a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7952332
+        "gn:id":7952332,
+        "ovtr:id":"ba758e6c-bc46-4f9a-b114-530047c7911a"
     },
     "wof:country":"NP",
     "wof:geomhash":"9471088425f8a864024d087a2535f93f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226380429,
-    "wof:lastmodified":1566671997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maghe",
     "wof:parent_id":1092048173,
     "wof:placetype":"locality",

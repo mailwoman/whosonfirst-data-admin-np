@@ -29,6 +29,12 @@
     "lbl:bbox":"81.74634,29.98948,81.78634,30.02948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666128211294: \"59f16c6e-4880-4ed8-9265-5fd74a1dec2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7950869
+        "gn:id":7950869,
+        "ovtr:id":"59f16c6e-4880-4ed8-9265-5fd74a1dec2e"
     },
     "wof:country":"NP",
     "wof:geomhash":"f33cf8d354ba70173e788c95a34537d5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226672215,
-    "wof:lastmodified":1566671485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dharapori",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

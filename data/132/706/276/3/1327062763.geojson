@@ -29,6 +29,12 @@
     "lbl:bbox":"81.67352,29.46863,81.71352,29.50863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831341795164: \"470a4534-b154-40ad-877e-b818799bc015\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002039
+        "gn:id":8002039,
+        "ovtr:id":"470a4534-b154-40ad-877e-b818799bc015"
     },
     "wof:country":"NP",
     "wof:geomhash":"a2a83d79cc144211bfc6cb7a23f76962",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327062763,
-    "wof:lastmodified":1566663333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saunegaun",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

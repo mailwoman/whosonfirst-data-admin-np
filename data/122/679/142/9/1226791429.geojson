@@ -29,6 +29,12 @@
     "lbl:bbox":"85.92848,27.24543,85.96848,27.28543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324544314398: \"71f36adb-69a4-41d4-be63-60bfd2fc405f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7992529
+        "gn:id":7992529,
+        "ovtr:id":"71f36adb-69a4-41d4-be63-60bfd2fc405f"
     },
     "wof:country":"NP",
     "wof:geomhash":"17da3839679f99667caf2457d560567a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226791429,
-    "wof:lastmodified":1566671818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhungre Bhanjyang",
     "wof:parent_id":1092049679,
     "wof:placetype":"locality",

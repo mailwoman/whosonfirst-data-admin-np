@@ -29,6 +29,12 @@
     "lbl:bbox":"81.25048,29.01903,81.29048,29.05903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914076721081: \"0e2b7f96-ce87-4f11-93bf-655427e1be45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967281
+        "gn:id":7967281,
+        "ovtr:id":"0e2b7f96-ce87-4f11-93bf-655427e1be45"
     },
     "wof:country":"NP",
     "wof:geomhash":"796b6f2e47b9ccf7fe5c3f3b0121173d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259414009,
-    "wof:lastmodified":1566670907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jantasain",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

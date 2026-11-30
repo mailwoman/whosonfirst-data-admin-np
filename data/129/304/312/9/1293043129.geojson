@@ -29,6 +29,12 @@
     "lbl:bbox":"85.26024,27.43936,85.30024,27.47936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516333036755: \"40a79bf1-6417-436f-8347-3fa3cce45efc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965770
+        "gn:id":7965770,
+        "ovtr:id":"40a79bf1-6417-436f-8347-3fa3cce45efc"
     },
     "wof:country":"NP",
     "wof:geomhash":"038d8023f87ad548441161110d89cf4a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293043129,
-    "wof:lastmodified":1566666218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phurkedanda",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

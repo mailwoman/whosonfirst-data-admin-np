@@ -29,6 +29,12 @@
     "lbl:bbox":"85.95079,27.18611,85.99079,27.22611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534330833590: \"d4b5429e-87fa-451a-8ec4-ec25f32f01b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7993239
+        "gn:id":7993239,
+        "ovtr:id":"d4b5429e-87fa-451a-8ec4-ec25f32f01b7"
     },
     "wof:country":"NP",
     "wof:geomhash":"a133271207fe6a1122d1ca8e6dcd4ac5",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209557519,
-    "wof:lastmodified":1566667536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Latedanda",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

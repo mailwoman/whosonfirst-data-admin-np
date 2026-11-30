@@ -29,6 +29,12 @@
     "lbl:bbox":"81.25497,29.21922,81.29497,29.25922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506909157045: \"8fdbcea5-0f61-41af-8e15-11f179b1b6aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8010129
+        "gn:id":8010129,
+        "ovtr:id":"8fdbcea5-0f61-41af-8e15-11f179b1b6aa"
     },
     "wof:country":"NP",
     "wof:geomhash":"3dae2c94e6997965fca28217dbc912ed",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276262151,
-    "wof:lastmodified":1566666659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gajrigaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

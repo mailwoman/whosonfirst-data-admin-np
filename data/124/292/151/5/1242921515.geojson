@@ -29,6 +29,12 @@
     "lbl:bbox":"86.59891,26.52629,86.63891,26.56629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427381012337: \"867955e6-0d8b-4bd1-8984-66142e69ac09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7991125
+        "gn:id":7991125,
+        "ovtr:id":"867955e6-0d8b-4bd1-8984-66142e69ac09"
     },
     "wof:country":"NP",
     "wof:geomhash":"fad3ed86e18d76cb16e0d816ebfe583f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242921515,
-    "wof:lastmodified":1566670197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabilasa",
     "wof:parent_id":1092048485,
     "wof:placetype":"locality",

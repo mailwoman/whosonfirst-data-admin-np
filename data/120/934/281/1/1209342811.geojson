@@ -29,6 +29,12 @@
     "lbl:bbox":"81.60176,28.01759,81.64176,28.05759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710743373648: \"831ea97b-c83c-4151-90b1-a0d80132fe2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8008366
+        "gn:id":8008366,
+        "ovtr:id":"831ea97b-c83c-4151-90b1-a0d80132fe2a"
     },
     "wof:country":"NP",
     "wof:geomhash":"847ca661b3efca7ecbb50f73c56f1acb",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209342811,
-    "wof:lastmodified":1566667996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babugaun",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

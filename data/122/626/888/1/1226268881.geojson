@@ -29,6 +29,12 @@
     "lbl:bbox":"81.67594,29.48029,81.71594,29.52029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320936509410: \"cc30fab0-34c9-4a44-a807-cc6d974ac094\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7999310
+        "gn:id":7999310,
+        "ovtr:id":"cc30fab0-34c9-4a44-a807-cc6d974ac094"
     },
     "wof:country":"NP",
     "wof:geomhash":"f2dc9def4d600d9bef17790127bc32d9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226268881,
-    "wof:lastmodified":1566671313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pipaldali",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

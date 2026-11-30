@@ -29,6 +29,12 @@
     "lbl:bbox":"81.24445,29.08817,81.28445,29.12817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368434715347: \"1004310f-ba35-4af7-8c20-d3a56ce70b7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7986712
+        "gn:id":7986712,
+        "ovtr:id":"1004310f-ba35-4af7-8c20-d3a56ce70b7f"
     },
     "wof:country":"NP",
     "wof:geomhash":"67e2b84d214c36abbce8ae5bb0e19e1d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293617175,
-    "wof:lastmodified":1566666106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nawagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

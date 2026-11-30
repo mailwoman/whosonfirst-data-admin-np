@@ -29,6 +29,12 @@
     "lbl:bbox":"81.04624,29.27606,81.08624,29.31606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8043829500542: \"c16b7faf-9e61-42f4-a49e-b6c4eef59991\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946594
+        "gn:id":7946594,
+        "ovtr:id":"c16b7faf-9e61-42f4-a49e-b6c4eef59991"
     },
     "wof:country":"NP",
     "wof:geomhash":"99cd20bc8218ad1bb53514c99a13b08d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226275433,
-    "wof:lastmodified":1566671356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadayatgaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

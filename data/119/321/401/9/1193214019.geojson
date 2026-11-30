@@ -29,6 +29,12 @@
     "lbl:bbox":"83.71828,28.03249,83.75828,28.07249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205437651446: \"71323fbb-4ead-4dc7-83c1-1fb5bc6813a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8001082
+        "gn:id":8001082,
+        "ovtr:id":"71323fbb-4ead-4dc7-83c1-1fb5bc6813a9"
     },
     "wof:country":"NP",
     "wof:geomhash":"552652483b087c3bf2cf4d475bc258f6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193214019,
-    "wof:lastmodified":1566668666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salikos",
     "wof:parent_id":1092050939,
     "wof:placetype":"locality",

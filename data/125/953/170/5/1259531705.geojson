@@ -29,6 +29,12 @@
     "lbl:bbox":"85.72712,26.66309,85.76712,26.70309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196416028386: \"b3aadb5c-b843-48d4-ba8f-e65ab3b53b0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7967357
+        "gn:id":7967357,
+        "ovtr:id":"b3aadb5c-b843-48d4-ba8f-e65ab3b53b0a"
     },
     "wof:country":"NP",
     "wof:geomhash":"529552b6f4d481ec6a4a5df3af06c188",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259531705,
-    "wof:lastmodified":1566670769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bhanghiya",
     "wof:parent_id":1092050709,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.40211,27.46743,85.44211,27.50743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071666072205: \"c8f10cf9-bcf3-4904-ae43-b40395fdac83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7965636
+        "gn:id":7965636,
+        "ovtr:id":"c8f10cf9-bcf3-4904-ae43-b40395fdac83"
     },
     "wof:country":"NP",
     "wof:geomhash":"edf15c2e393592f49963d70c2ed5e2f1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226290929,
-    "wof:lastmodified":1566671381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dudilabot",
     "wof:parent_id":1092048971,
     "wof:placetype":"locality",

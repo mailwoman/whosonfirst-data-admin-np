@@ -29,6 +29,12 @@
     "lbl:bbox":"82.63191,28.26943,82.67191,28.30943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157040553968: \"d06618c0-a3fa-4e81-987f-0a52aa4d1fe8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7983984
+        "gn:id":7983984,
+        "ovtr:id":"d06618c0-a3fa-4e81-987f-0a52aa4d1fe8"
     },
     "wof:country":"NP",
     "wof:geomhash":"ec72f6f0c1e3884efdae90a7130ee86f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260314677,
-    "wof:lastmodified":1566668813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bamruk",
     "wof:parent_id":1092049455,
     "wof:placetype":"locality",

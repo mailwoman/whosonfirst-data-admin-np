@@ -29,6 +29,12 @@
     "lbl:bbox":"81.48232,29.46598,81.52232,29.50598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917702032895: \"52574e7c-9acb-437a-8f4b-d5bf0f594928\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8002316
+        "gn:id":8002316,
+        "ovtr:id":"52574e7c-9acb-437a-8f4b-d5bf0f594928"
     },
     "wof:country":"NP",
     "wof:geomhash":"57f081b772e93e6a3b15375e94a8dfdd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309938815,
-    "wof:lastmodified":1566669877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chosyankot",
     "wof:parent_id":1092050627,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.61379,27.35475,87.65379,27.39475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432165943908: \"55f35d11-6074-4b8e-82d6-615ab35f60ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005506
+        "gn:id":8005506,
+        "ovtr:id":"55f35d11-6074-4b8e-82d6-615ab35f60ce"
     },
     "wof:country":"NP",
     "wof:geomhash":"fdd7364f70174bf4bd20eec298cf156b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226390523,
-    "wof:lastmodified":1566671951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Handrung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

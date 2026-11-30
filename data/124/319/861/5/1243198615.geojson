@@ -29,6 +29,12 @@
     "lbl:bbox":"81.36073,29.14488,81.40073,29.18488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800710734499: \"c9d319b6-6c83-49c5-99d3-f244841a6600\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7955473
+        "gn:id":7955473,
+        "ovtr:id":"c9d319b6-6c83-49c5-99d3-f244841a6600"
     },
     "wof:country":"NP",
     "wof:geomhash":"5dc611e5f3dca316cc73ec10d298e6d4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243198615,
-    "wof:lastmodified":1566670735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mujagaun",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"87.86523,27.36116,87.90523,27.40116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875649820315: \"e9318db0-e44c-4b5e-b9a7-a52d9cb287f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005205
+        "gn:id":8005205,
+        "ovtr:id":"e9318db0-e44c-4b5e-b9a7-a52d9cb287f2"
     },
     "wof:country":"NP",
     "wof:geomhash":"ed57769236a507a34be72eb0ca080bd3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193078625,
-    "wof:lastmodified":1566668251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaukedanda",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

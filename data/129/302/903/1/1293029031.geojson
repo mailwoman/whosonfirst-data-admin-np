@@ -29,6 +29,12 @@
     "lbl:bbox":"81.04548,29.22122,81.08548,29.26122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881352436560: \"0a4b381c-4150-40b2-9ff1-51e25bc659dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7946611
+        "gn:id":7946611,
+        "ovtr:id":"0a4b381c-4150-40b2-9ff1-51e25bc659dd"
     },
     "wof:country":"NP",
     "wof:geomhash":"926ef9ef15f6897147cadb9089254c2f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293029031,
-    "wof:lastmodified":1566666373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bharadigaun",
     "wof:parent_id":1092048653,
     "wof:placetype":"locality",

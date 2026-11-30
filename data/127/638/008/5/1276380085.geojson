@@ -29,6 +29,12 @@
     "lbl:bbox":"85.45943,27.2296,85.49943,27.2696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207761672294: \"4092fa27-7c0f-4bec-83ae-e9fd093db6f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7969003
+        "gn:id":7969003,
+        "ovtr:id":"4092fa27-7c0f-4bec-83ae-e9fd093db6f6"
     },
     "wof:country":"NP",
     "wof:geomhash":"e37fe56e0846a91389d65b75862a7589",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276380085,
-    "wof:lastmodified":1566667298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majhgaun",
     "wof:parent_id":1092049017,
     "wof:placetype":"locality",

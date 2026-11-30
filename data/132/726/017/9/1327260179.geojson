@@ -29,6 +29,12 @@
     "lbl:bbox":"81.84684,29.66382,81.88684,29.70382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596135958131: \"3f1983ac-b906-489f-8743-93835ec87a90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7951279
+        "gn:id":7951279,
+        "ovtr:id":"3f1983ac-b906-489f-8743-93835ec87a90"
     },
     "wof:country":"NP",
     "wof:geomhash":"c015c6ad7767df1904968ee9e6b6b561",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327260179,
-    "wof:lastmodified":1566664283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhakani Kuna",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"85.73584,27.72904,85.77584,27.76904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202653848785: \"dc37f426-c391-4c5b-94c9-971cce02a4cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7994805
+        "gn:id":7994805,
+        "ovtr:id":"dc37f426-c391-4c5b-94c9-971cce02a4cb"
     },
     "wof:country":"NP",
     "wof:geomhash":"fbe1d9f4c132df21a342bc26735fde5b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209262919,
-    "wof:lastmodified":1566668101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Thapagaun",
     "wof:parent_id":85632465,
     "wof:placetype":"locality",

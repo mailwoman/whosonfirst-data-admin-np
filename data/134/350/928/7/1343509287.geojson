@@ -29,6 +29,12 @@
     "lbl:bbox":"87.8929,27.35635,87.9329,27.39635",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784195011131: \"a2abded1-d4f8-466b-bd75-bca1c60dfd27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005679
+        "gn:id":8005679,
+        "ovtr:id":"a2abded1-d4f8-466b-bd75-bca1c60dfd27"
     },
     "wof:country":"NP",
     "wof:geomhash":"1ea712a869e941a81bcec909999bfac3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343509287,
-    "wof:lastmodified":1566665077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malbanse",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

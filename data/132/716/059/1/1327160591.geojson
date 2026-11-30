@@ -29,6 +29,12 @@
     "lbl:bbox":"81.09058,28.46437,81.13058,28.50437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535631509481: \"571bc567-9034-40a7-a485-6aed5c1c0fa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7957877
+        "gn:id":7957877,
+        "ovtr:id":"571bc567-9034-40a7-a485-6aed5c1c0fa1"
     },
     "wof:country":"NP",
     "wof:geomhash":"91e4da06bd96b10e349944682aea5550",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327160591,
-    "wof:lastmodified":1566664399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karmidanda",
     "wof:parent_id":1092048743,
     "wof:placetype":"locality",

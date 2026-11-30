@@ -29,6 +29,12 @@
     "lbl:bbox":"80.49484,29.61923,80.53484,29.65923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521318763203: \"f242bd17-0b2a-4414-b97f-b9f73c6a40b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7971104
+        "gn:id":7971104,
+        "ovtr:id":"f242bd17-0b2a-4414-b97f-b9f73c6a40b4"
     },
     "wof:country":"NP",
     "wof:geomhash":"8a0ed9110212f754416157090f9f1500",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243095537,
-    "wof:lastmodified":1566670038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paniyu Nayan",
     "wof:parent_id":1092050255,
     "wof:placetype":"locality",

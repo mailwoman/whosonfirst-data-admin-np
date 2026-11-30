@@ -29,6 +29,12 @@
     "lbl:bbox":"81.24021,29.24436,81.28021,29.28436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564737332091: \"badcc859-2fcf-40dc-9480-1e5a8503dde3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7980963
+        "gn:id":7980963,
+        "ovtr:id":"badcc859-2fcf-40dc-9480-1e5a8503dde3"
     },
     "wof:country":"NP",
     "wof:geomhash":"8470222934fc25d1fd698320d399c331",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259616171,
-    "wof:lastmodified":1566671021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marbanda",
     "wof:parent_id":1092048527,
     "wof:placetype":"locality",

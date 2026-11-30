@@ -29,6 +29,12 @@
     "lbl:bbox":"87.43815,27.07922,87.47815,27.11922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120876061919: \"85f7211c-4ce3-48e0-9be4-d4f2247527a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005925
+        "gn:id":8005925,
+        "ovtr:id":"85f7211c-4ce3-48e0-9be4-d4f2247527a7"
     },
     "wof:country":"NP",
     "wof:geomhash":"49f1215e9e0a1b7d542abd5e23ad6736",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310539055,
-    "wof:lastmodified":1566669211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Singthapa",
     "wof:parent_id":1092050137,
     "wof:placetype":"locality",

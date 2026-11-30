@@ -29,6 +29,12 @@
     "lbl:bbox":"82.02744,29.73734,82.06744,29.77734",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179319020153: \"34f839df-fb96-4f24-98d8-b828315e1964\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7951092
+        "gn:id":7951092,
+        "ovtr:id":"34f839df-fb96-4f24-98d8-b828315e1964"
     },
     "wof:country":"NP",
     "wof:geomhash":"dca791998662bf9166a0225b6fe2d5ef",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327362071,
-    "wof:lastmodified":1566663426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nimagaun",
     "wof:parent_id":1092050353,
     "wof:placetype":"locality",

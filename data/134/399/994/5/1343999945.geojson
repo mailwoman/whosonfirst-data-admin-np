@@ -29,6 +29,12 @@
     "lbl:bbox":"87.2701,27.55038,87.3101,27.59038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030680269229: \"66267f91-41fd-46de-984b-8343c0cb85e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7990368
+        "gn:id":7990368,
+        "ovtr:id":"66267f91-41fd-46de-984b-8343c0cb85e8"
     },
     "wof:country":"NP",
     "wof:geomhash":"760ec4912bc01566a59beb56617bd25c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343999945,
-    "wof:lastmodified":1566664630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumbang",
     "wof:parent_id":1092049597,
     "wof:placetype":"locality",

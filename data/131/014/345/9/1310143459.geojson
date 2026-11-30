@@ -29,6 +29,12 @@
     "lbl:bbox":"87.5878,27.37325,87.6278,27.41325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230694429528: \"b117c9c6-9ca6-415e-b997-aa6c0f03d88a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005158
+        "gn:id":8005158,
+        "ovtr:id":"b117c9c6-9ca6-415e-b997-aa6c0f03d88a"
     },
     "wof:country":"NP",
     "wof:geomhash":"b54f0fae5f9144ff0cdf1636019125f0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310143459,
-    "wof:lastmodified":1566669125,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nebeyung",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

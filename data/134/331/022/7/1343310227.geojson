@@ -29,6 +29,12 @@
     "lbl:bbox":"85.47926,27.6674,85.51926,27.7074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850565499496: \"48a77c68-bdd0-401e-94b9-c4c6b7d6ec58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8010306
+        "gn:id":8010306,
+        "ovtr:id":"48a77c68-bdd0-401e-94b9-c4c6b7d6ec58"
     },
     "wof:country":"NP",
     "wof:geomhash":"a63688613857e55d0bd949dbed594ed9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343310227,
-    "wof:lastmodified":1566664502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adhikarigaun",
     "wof:parent_id":1092048853,
     "wof:placetype":"locality",

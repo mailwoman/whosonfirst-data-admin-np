@@ -29,6 +29,12 @@
     "lbl:bbox":"80.45025,29.60821,80.49025,29.64821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328740256669: \"3b06ee8b-ca78-4a41-a9ea-f99f266594e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7940914
+        "gn:id":7940914,
+        "ovtr:id":"3b06ee8b-ca78-4a41-a9ea-f99f266594e8"
     },
     "wof:country":"NP",
     "wof:geomhash":"d02a8770aaa754aff9a7138b45919c1e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193044595,
-    "wof:lastmodified":1566668406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binkhali",
     "wof:parent_id":1092050347,
     "wof:placetype":"locality",

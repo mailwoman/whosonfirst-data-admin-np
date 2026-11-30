@@ -29,6 +29,12 @@
     "lbl:bbox":"87.82062,27.29007,87.86062,27.33007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906483090235: \"28c6c28d-f853-48f7-908d-bebe8a4326e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8005660
+        "gn:id":8005660,
+        "ovtr:id":"28c6c28d-f853-48f7-908d-bebe8a4326e7"
     },
     "wof:country":"NP",
     "wof:geomhash":"414f2ec4d26322b841288089422ba80c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293537683,
-    "wof:lastmodified":1566665639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Phakholing",
     "wof:parent_id":1092049813,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"83.64478,27.9166,83.68478,27.9566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520899062747: \"22e35883-1bc3-450c-b19f-244cdbd62982\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8001224
+        "gn:id":8001224,
+        "ovtr:id":"22e35883-1bc3-450c-b19f-244cdbd62982"
     },
     "wof:country":"NP",
     "wof:geomhash":"ab7afe2599e047650da1713c222ad47d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193084923,
-    "wof:lastmodified":1566668272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barandanda",
     "wof:parent_id":1092050939,
     "wof:placetype":"locality",
